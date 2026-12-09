@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self'; connect-src 'self'; worker-src 'self'; frame-src 'self'; form-action 'self'; base-uri 'self'">
+<title>SENSE ARCHIVES — gennemsyn (demo)</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #000000; color: #FFFFFF; font: 15px/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  header, main { max-width: 1600px; margin: 0 auto; padding: 24px; }
+  header { border-bottom: 1px solid #FFFFFF; }
+  h1 { font-size: 28px; letter-spacing: .04em; margin: 0 0 8px; text-transform: uppercase; }
+  h2 { font-size: 20px; letter-spacing: .06em; text-transform: uppercase; border-top: 1px solid #FFFFFF; padding-top: 24px; margin-top: 48px; }
+  h3 { font-size: 16px; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 4px; }
+  a { color: #FFFFFF; }
+  nav a { margin-right: 16px; }
+  code { font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+  .tom { border: 1px solid #FFFFFF; padding: 12px; }
+  .gitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(520px, 1fr)); gap: 32px 24px; }
+  figure { margin: 0; }
+  figcaption { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  .par { display: flex; gap: 12px; align-items: flex-start; }
+  .par img { display: block; border: 1px solid #FFFFFF; width: 100%; height: auto; }
+  .par a:has(.mobil) { flex: 0 0 26%; }
+  .par a:has(.desktop) { flex: 1 1 auto; }
+  .ios { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+  .ios img { width: 100%; border: 1px solid #FFFFFF; }
+  .moment { margin-bottom: 40px; }
+  .film { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
+  video { width: 100%; border: 1px solid #FFFFFF; background: #000000; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 24px; }
+  th, td { border: 1px solid #FFFFFF; padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { text-transform: uppercase; letter-spacing: .06em; font-size: 12px; }
+  .note { max-width: 900px; }
+  .demo-linje { position: sticky; top: 0; z-index: 10; background: #FFFFFF; color: #000000; padding: 8px 24px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+</style>
+<script>(function(){var R="/sa-a-9f776d07",K="sa-arkiv-demo:sa-a-9f776d07:sw-genindlaest",d=document.documentElement,n=navigator;if(!("serviceWorker" in n)){d.setAttribute("data-demo-ingen-sw","");return}if(n.serviceWorker.controller){try{sessionStorage.removeItem(K)}catch(e){}return}d.setAttribute("data-demo-starter","");n.serviceWorker.register(R+"/sw.js",{scope:R+"/"}).then(function(){return n.serviceWorker.ready}).then(function(){var s;try{s=sessionStorage.getItem(K)}catch(e){}if(!s){try{sessionStorage.setItem(K,"1")}catch(e){}location.reload()}else if(n.serviceWorker.controller){d.removeAttribute("data-demo-starter")}else{d.setAttribute("data-demo-ingen-kontrol","")}}).catch(function(){d.setAttribute("data-demo-ingen-sw","")})})();</script></head>
+<body>
+<div class="demo-linje" role="note">DEMO — PRØVEDATA, INTET ER TIL SALG</div>
+<header>
+  <h1>SENSE ARCHIVES — gennemsyn</h1>
+  <p class="note">Skærmbilleder af hjemmesiden og appen i demoen. Alt er prøvedata. Produktbilleder er mockups, ikke godkendte fotos. Intet er til salg, og intet er godkendt.</p>
+  <nav><a href="#demo">Demoen</a><a href="#mascot">MASCOT</a></nav>
+</header>
+<main>
+  <h2 id="demo">Demoen — 14 skærme</h2>
+  <div class="gitter"><figure id="demo-app"><figcaption>Appen</figcaption><div class="par"><a href="F7/demo/demo-app-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-app-390x844.png" alt="Appen, 390 × 844"></a></div></figure><figure id="demo-app-indeks"><figcaption>Appen: Indeks</figcaption><div class="par"><a href="F7/demo/demo-app-indeks-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-app-indeks-390x844.png" alt="Appen: Indeks, 390 × 844"></a><a href="F7/demo/demo-app-indeks-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-app-indeks-1440x900.png" alt="Appen: Indeks, 1440 × 900"></a></div></figure><figure id="demo-app-kollektion"><figcaption>Appen: Rum 01</figcaption><div class="par"><a href="F7/demo/demo-app-kollektion-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-app-kollektion-390x844.png" alt="Appen: Rum 01, 390 × 844"></a><a href="F7/demo/demo-app-kollektion-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-app-kollektion-1440x900.png" alt="Appen: Rum 01, 1440 × 900"></a></div></figure><figure id="demo-app-ramme"><figcaption>Appen i rammen</figcaption><div class="par"><a href="F7/demo/demo-app-ramme-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-app-ramme-1440x900.png" alt="Appen i rammen, 1440 × 900"></a></div></figure><figure id="demo-forside"><figcaption>Demoens forside</figcaption><div class="par"><a href="F7/demo/demo-forside-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-forside-390x844.png" alt="Demoens forside, 390 × 844"></a><a href="F7/demo/demo-forside-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-forside-1440x900.png" alt="Demoens forside, 1440 × 900"></a></div></figure><figure id="demo-styring"><figcaption>DEMO-STYRING</figcaption><div class="par"><a href="F7/demo/demo-styring-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-styring-390x844.png" alt="DEMO-STYRING, 390 × 844"></a><a href="F7/demo/demo-styring-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-styring-1440x900.png" alt="DEMO-STYRING, 1440 × 900"></a></div></figure><figure id="demo-web-aabning"><figcaption>Hjemmesiden: Åbningen</figcaption><div class="par"><a href="F7/demo/demo-web-aabning-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-aabning-390x844.png" alt="Hjemmesiden: Åbningen, 390 × 844"></a><a href="F7/demo/demo-web-aabning-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-aabning-1440x900.png" alt="Hjemmesiden: Åbningen, 1440 × 900"></a></div></figure><figure id="demo-web-indeks"><figcaption>Hjemmesiden: Indeks</figcaption><div class="par"><a href="F7/demo/demo-web-indeks-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-indeks-390x844.png" alt="Hjemmesiden: Indeks, 390 × 844"></a><a href="F7/demo/demo-web-indeks-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-indeks-1440x900.png" alt="Hjemmesiden: Indeks, 1440 × 900"></a></div></figure><figure id="demo-web-kollektion"><figcaption>Hjemmesiden: Rum 01</figcaption><div class="par"><a href="F7/demo/demo-web-kollektion-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-kollektion-390x844.png" alt="Hjemmesiden: Rum 01, 390 × 844"></a><a href="F7/demo/demo-web-kollektion-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-kollektion-1440x900.png" alt="Hjemmesiden: Rum 01, 1440 × 900"></a></div></figure><figure id="demo-web-kort-gaest"><figcaption>Hjemmesiden: kortet, gæst</figcaption><div class="par"><a href="F7/demo/demo-web-kort-gaest-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-kort-gaest-390x844.png" alt="Hjemmesiden: kortet, gæst, 390 × 844"></a><a href="F7/demo/demo-web-kort-gaest-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-kort-gaest-1440x900.png" alt="Hjemmesiden: kortet, gæst, 1440 × 900"></a></div></figure><figure id="demo-web-kort-keeper"><figcaption>Hjemmesiden: kortet, KEEPER</figcaption><div class="par"><a href="F7/demo/demo-web-kort-keeper-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-kort-keeper-390x844.png" alt="Hjemmesiden: kortet, KEEPER, 390 × 844"></a><a href="F7/demo/demo-web-kort-keeper-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-kort-keeper-1440x900.png" alt="Hjemmesiden: kortet, KEEPER, 1440 × 900"></a></div></figure><figure id="demo-web-laesesal"><figcaption>Hjemmesiden: Læsesalen</figcaption><div class="par"><a href="F7/demo/demo-web-laesesal-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-laesesal-390x844.png" alt="Hjemmesiden: Læsesalen, 390 × 844"></a><a href="F7/demo/demo-web-laesesal-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-laesesal-1440x900.png" alt="Hjemmesiden: Læsesalen, 1440 × 900"></a></div></figure><figure id="demo-web-stykke"><figcaption>Hjemmesiden: Stykket</figcaption><div class="par"><a href="F7/demo/demo-web-stykke-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-stykke-390x844.png" alt="Hjemmesiden: Stykket, 390 × 844"></a><a href="F7/demo/demo-web-stykke-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-stykke-1440x900.png" alt="Hjemmesiden: Stykket, 1440 × 900"></a></div></figure><figure id="demo-web-styring"><figcaption>Hjemmesiden: DEMO-STYRING</figcaption><div class="par"><a href="F7/demo/demo-web-styring-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/demo-web-styring-390x844.png" alt="Hjemmesiden: DEMO-STYRING, 390 × 844"></a><a href="F7/demo/demo-web-styring-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/demo-web-styring-1440x900.png" alt="Hjemmesiden: DEMO-STYRING, 1440 × 900"></a></div></figure></div>
+  <h2 id="mascot">MASCOT-rummet</h2>
+  <p class="note til-dom"><strong>TIL DOM — intet godkendt.</strong> Svar Ja/Måske/Nej pr. billede. Et svar er aldrig en tilladelse til at gå live.</p>
+  <div class="gitter"><figure id="TIL-DOM_demo-mascot-rum"><figcaption>MASCOT-rummet</figcaption><div class="par"><a href="F7/demo/TIL-DOM_demo-mascot-rum-390x844.png"><img loading="lazy" class="mobil" src="F7/demo/TIL-DOM_demo-mascot-rum-390x844.png" alt="MASCOT-rummet, 390 × 844"></a><a href="F7/demo/TIL-DOM_demo-mascot-rum-1440x900.png"><img loading="lazy" class="desktop" src="F7/demo/TIL-DOM_demo-mascot-rum-1440x900.png" alt="MASCOT-rummet, 1440 × 900"></a></div></figure></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,1867 @@
+{
+ "build": "fcb051f-aba2db6d",
+ "app": "demo",
+ "mascot": "vaert",
+ "filer": [
+  {
+   "f": ".nojekyll",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "f": "404.html",
+   "sha256": "5b76bfb6f6bf37e342daffd9e398f06932c524ccde8512ba0bc0552a75335c9c"
+  },
+  {
+   "f": "app-ramme/index.html",
+   "sha256": "c5a663fea8a77bf8c2618f5651d6ffd5a38c493e3cd9b82dc9a3424b3a84ca37"
+  },
+  {
+   "f": "app/_expo/static/js/web/+not-found-8e89676dae10445881fbb8a17f19b245.js",
+   "sha256": "27d29cb9b483fb5356ba534f60ddfe3d4c887c205e5eef241c3e4396c0d6c797"
+  },
+  {
+   "f": "app/_expo/static/js/web/[slug]-3c55765cb4baa0b9cb6d55bb64ec1196.js",
+   "sha256": "85a504e88059f6d96c29c06d5d94859198292da72a91b41d27865e7632c20b45"
+  },
+  {
+   "f": "app/_expo/static/js/web/[slug]-dc20fc2f43b1e9167771748a49ade14b.js",
+   "sha256": "34e6e4af308f425633a74e350f9157ecf301bc83d817879d1cfa6aca49083f84"
+  },
+  {
+   "f": "app/_expo/static/js/web/__common-c2c672a2af6a09bc87415e5318a93437.js",
+   "sha256": "5450e1dd16de6e9cc4af6683a1e8acc6f1f22b98c6c26f38788c74d167eab2c9"
+  },
+  {
+   "f": "app/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js",
+   "sha256": "ae837200601452318d5dabbc5b7ac29d3aba21da113d8a33c54eb18dde2fa800"
+  },
+  {
+   "f": "app/_expo/static/js/web/_layout-5546d83ce548e7207e22bd61da756ed2.js",
+   "sha256": "a3917f9d4dff623a67f70ded3feeab38a249be5f7e00f3c821dfdf6480488e10"
+  },
+  {
+   "f": "app/_expo/static/js/web/_layout-5960df81789b2fb570b3069758b5d798.js",
+   "sha256": "086928739b56f451039cbc900273f4e980b2408e5e04f8b2c4aedebf687ee5b1"
+  },
+  {
+   "f": "app/_expo/static/js/web/aabning-5a6fb7da0ea110255bae694b06ce0e0d.js",
+   "sha256": "3345827b1296d78f3dbd2dbf77ef42258dc454e7960242799df116bc410f7eee"
+  },
+  {
+   "f": "app/_expo/static/js/web/arkiv-951b7a2ea91b451b59e80cefa6c389e5.js",
+   "sha256": "7ba2e8de030088825c7f419e996391bd234132c33487f29992cc5e74c7ee6e25"
+  },
+  {
+   "f": "app/_expo/static/js/web/bekraeft-d0fbf1ba3ee26392cb97920a476232f2.js",
+   "sha256": "d4696f9d1213eb285e183651aa448d4a86147673636bb28d0107362832791518"
+  },
+  {
+   "f": "app/_expo/static/js/web/besked-33c8f08c8ac2bdb7c3f15affa53e3c12.js",
+   "sha256": "72e7a2f3f45970f0a12b80555f56ff08c140259143e8982599edb2b96be746d4"
+  },
+  {
+   "f": "app/_expo/static/js/web/index-5150302c8a747ad9c5c87fa49c73139f.js",
+   "sha256": "06de24fdfc23536571d21def22ccc9d909fc143c5da31560832a7823ae7be4e2"
+  },
+  {
+   "f": "app/_expo/static/js/web/index-ae500ca69223b4d4ac7477465b3a2407.js",
+   "sha256": "20ec8775ac47a2de8b522e238a76c2708bf97348d5a24e23599d9a155c3898e5"
+  },
+  {
+   "f": "app/_expo/static/js/web/index-c659ffb2ad9f1fc3d680a7f1e0b96fea.js",
+   "sha256": "e2e8cb114f358c36365ca58aa96dd1f1ff2007ca86773448a50adcea8373c969"
+  },
+  {
+   "f": "app/_expo/static/js/web/index-c7a2299f33bfb227bcd6092a523209e4.js",
+   "sha256": "c35a0d06d8ecc486a3f336100685c393ef9085ee3c16dc7061f72557de272820"
+  },
+  {
+   "f": "app/_expo/static/js/web/kollektion-acdcae4c967f7a869c4db93d1fd15622.js",
+   "sha256": "44ba667173e608ac961e19e22818eae23b33174db1bd28da74e2d5598bf689f2"
+  },
+  {
+   "f": "app/_expo/static/js/web/kort-e82cbd2fe625b11c7ed03b876d72c7e7.js",
+   "sha256": "496f3e2b2fe27192b6bb4c9494f195da0ebf1fff19ffb7ddfbb8552cdfd8e3e9"
+  },
+  {
+   "f": "app/_expo/static/js/web/kurv-e2f31102558b9efa7fd645a7b7f1740d.js",
+   "sha256": "e5b8b7138a32d31e2c7f03bea672ddb6e4ebfa8318bd91c56d1f239c72ef7690"
+  },
+  {
+   "f": "app/_expo/static/js/web/kvittering-5775dacd81b064c9f67f24c6a1a5b6b6.js",
+   "sha256": "18f00cd731bdfef66dd3be2c7bbe0bc6af507dea6ff16abce5c9b5d1049bd4bb"
+  },
+  {
+   "f": "app/_expo/static/js/web/log-ind-6751c89f634c1b67cb456f1cef36d2ff.js",
+   "sha256": "ff488cf3a4c1e628bec406510d8b0b2b32dfdcd30a53ad13d31c4e00cbad8e94"
+  },
+  {
+   "f": "app/_expo/static/js/web/mascot-a6420f61a939a6cfab681dbd50ff2d6c.js",
+   "sha256": "57ffea27b463b2b3d72407e935fed7b13853bb2554ef52bd7fc93f95c5f1fbca"
+  },
+  {
+   "f": "app/_expo/static/js/web/opret-91dbaa9dc895764094c06127c5b15bd9.js",
+   "sha256": "7058d53edd9737525b28ad0fc7824a326b8755cfaee30d1dcb685dbdd385c84d"
+  },
+  {
+   "f": "app/_expo/static/js/web/slet-fb69c13f3d2ff0a964ae8b71d280f7cb.js",
+   "sha256": "aa4ba04c4446226ba03c5d534e751a8180d5eb64bfb7d13539f096935d65f35c"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/100Thin/Archivo_100Thin.1fd0cce4da5f648a58b17793756c09dc.ttf",
+   "sha256": "d60d430602bd9d32898b3ca91500924376a6087e294d7fd9104f583059ff5716"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/100Thin_Italic/Archivo_100Thin_Italic.098424aea64ef00b1b7f2d0c362253f2.ttf",
+   "sha256": "3c3c5ce15d4a2070d17f2aab2050cad73dacb3912ad5316bdbfafce5875cc15f"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/200ExtraLight/Archivo_200ExtraLight.e26ffdac4fafd9ea51aa0c79b423c363.ttf",
+   "sha256": "1350adcea66ff873ff5b58b1caeacc752b0d8a07bd5ecfe8d50373b62e9ffcda"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/200ExtraLight_Italic/Archivo_200ExtraLight_Italic.9e504079968abe0371f5e815036d9d0b.ttf",
+   "sha256": "09b499c0f01cd6b25303b6b527d5d7001190f39f01693c210f2b0766395bf1d3"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/300Light/Archivo_300Light.5e3c6c79cb21b7e27581339db3d18dfe.ttf",
+   "sha256": "a3bed7dd8acff2490de05ab7235883ef12f7e904fe5f1370873ad07c036abb7f"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/300Light_Italic/Archivo_300Light_Italic.db98699a22024530cc06c23451cbcb0d.ttf",
+   "sha256": "f765fe97c5e0c241cb1d7504555485c9fe997c025f13e45f0fcb440b2eb02470"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/400Regular/Archivo_400Regular.2a090e6093b26aa1cc35e899393ca6ad.ttf",
+   "sha256": "36ce8e83756505d014a7353ae332abc19740448fba9a67007b54923ed2899bfd"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/400Regular_Italic/Archivo_400Regular_Italic.488eb9d45f91068a3c6c302ed9fcaef5.ttf",
+   "sha256": "1be58ca0317e6244a1213263f6ba8d98a855f59238a4561acd10066bc523fc1f"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/500Medium/Archivo_500Medium.3bd73ab34a70fb017c3e139e1c4057ae.ttf",
+   "sha256": "b044b2cd6831a5671bd86e98a87912b5754314d8b2bda279abb3a91ca794e1b1"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/500Medium_Italic/Archivo_500Medium_Italic.9bead5ad955af8aa52d9abdfa284ca00.ttf",
+   "sha256": "18410318f21ff97d7f6a69ad47015e42c9f885b0f9707fa0c73d2e6676c2e47c"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/600SemiBold/Archivo_600SemiBold.68850ad2114e2b7fb5edc12aa4bdda68.ttf",
+   "sha256": "6e897cf60256b823bd1c69d62aab9c2950a5ad08ca4f4effd47cc911ce7b54c4"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/600SemiBold_Italic/Archivo_600SemiBold_Italic.ad0dafe7ac1372746ee2fb74b7f3f664.ttf",
+   "sha256": "0fb404c51cef1e1768eb81e91ce98c7c86556b6d36fa955e8e7ef96530022288"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/700Bold/Archivo_700Bold.05670a2716518402b517d63a9e8d3413.ttf",
+   "sha256": "fb0d3a7cf205466ed1147911f81dc80788b8e42b8b3b7602f25937a9224654f6"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/700Bold_Italic/Archivo_700Bold_Italic.46401db0d273d24a24b77aa950f0ebb8.ttf",
+   "sha256": "29dc94dabc4f8c6a3347f1ab207972025caed33394723aaf4292c2ff50e160ef"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/800ExtraBold/Archivo_800ExtraBold.2a3f365320f15aeaa2b006ad720e5a40.ttf",
+   "sha256": "5c1ec76c6dfe0a41da6720bb0d26584cf59ee134aba61fa01e12736d2f2e94b8"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/800ExtraBold_Italic/Archivo_800ExtraBold_Italic.282e7cc9d181e850fddfd936eca54fb0.ttf",
+   "sha256": "73e3e63c29283e3dc7e729c68d7114e31447fe3a67e78778480d8768ed5571ee"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/900Black/Archivo_900Black.0631e43c32c2930ef466fbf6a053844d.ttf",
+   "sha256": "da5bbe6b46a9d1e47128a4b2f3956b7867832902b337884d96080745f785fc7b"
+  },
+  {
+   "f": "app/assets/__node_modules/@expo-google-fonts/archivo/900Black_Italic/Archivo_900Black_Italic.88122409da770918a28e7da8b751f699.ttf",
+   "sha256": "c0f108ef95d3f01256e7dea6b0193a3c4200d0364880ffc6ab169f5d349d24b7"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png",
+   "sha256": "6deca32b56b97fa1fa87facd6996b46cc45190a553400e7febdf1d2093099b57"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/error.d1ea1496f9057eb392d5bbf3732a61b7.png",
+   "sha256": "c15ec72a74d13957211808313d5c35deb7f7606c6d22dbddceb0000d4e0547ad"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/file.19eeb73b9593a38f8e9f418337fc7d10.png",
+   "sha256": "a69a2edb5b6c60b8433d5b6d23c69f520ccd8a602f3f60e7996e489718bc175c"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/forward.d8b800c443b8972542883e0b9de2bdc6.png",
+   "sha256": "708a79cf561b8a2a4850ce0254584d3a5231046be08fb7fadf4b6edfdb31178b"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/pkg.ab19f4cbc543357183a20571f68380a3.png",
+   "sha256": "27f4d229d440925bf7212d5dfffa45d596b2c7b3bb2905c96b839b2081a1dbeb"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png",
+   "sha256": "9adb8c5efca932e2b732b293da813bd2e31952263056bce9e2517fec0f0b6a76"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png",
+   "sha256": "84cf5eb3b20250f69e0e4733beb4da5f417f0682892a5ad1b5e62570753c21b1"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png",
+   "sha256": "d03a5cd7a66ef10c5147916f9d5878b2d0a0a5ad46f405a31cd9967efaa55afd"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@2x.png",
+   "sha256": "ab5613d2ce70fa67c5926e831353664945199fc195fa6fe76c5fe3cec452e31a"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@3x.png",
+   "sha256": "c4e54e6a0a7de636aa153378fbc62ea4a41695bfedf807f90df7b18ffd733f67"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@4x.png",
+   "sha256": "c86bb485eee687e06c500fc4234f51a6784b4530c2ae11d0c76481110bce3105"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7.png",
+   "sha256": "b1bc1810ca23e2c38cd76971c43591d726161061240d8b792b05757196ddb528"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@2x.png",
+   "sha256": "cbdf9213e55f65c48d076acd8423b7c9aee4f1b81101ff6c95a38c4cd8a86461"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@3x.png",
+   "sha256": "d05c9d30d79f45a78e5585a2e7ec67c6a06a883dd9137e1d5059e8c87b33ce76"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@4x.png",
+   "sha256": "2325c53a73e54c438cbbc60dffdd8b513d471ba42e2f56713ef404b95e0ca1fc"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/react-navigation/elements/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png",
+   "sha256": "5d075e0c287c4f4441b5b5c8fc7ea5cd27c11bb617ecea09755955bcb1889083"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png",
+   "sha256": "acf691957a3bcce7d195856dce98a5cf14dce10bea28aa5c10b3550c078e23b5"
+  },
+  {
+   "f": "app/assets/__node_modules/expo-router/assets/unmatched.20e71bdf79e3a97bf55fd9e164041578.png",
+   "sha256": "efc79da3c4c97dfb1571bff6202958ab0529c5aa31e8392600578b3e359d1447"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/brand/sa_monogram-512.bc267990700e7f25ffdea69b558c0953.png",
+   "sha256": "4aa2f0a01bf672f78bcb66d74fb22d6cc7b8d534349f050158539e6699f6ce2c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot/vogter-600.9434ab67317731940e3380ca08dcb19a.png",
+   "sha256": "ff77d42056af0780b0310efaa21dcaba5deb643f2e1b920dae8ee3b66267a86e"
+  },
+  {
+   "f": "app/assets/__packages/assets/official/brand/meander_tile.2d8165c241665f7b8e13fb6ce7e354e3.png",
+   "sha256": "49c843ea6f807f6de606d120ba97ae93ef98d66e91aa39192e4ac2638c6bd776"
+  },
+  {
+   "f": "app/assets/__packages/assets/official/brand/wordmark.eb552a06542ddb2a85858ae767c85463.svg",
+   "sha256": "9eef6ae05878d80cc163eb92a51599112dc8f65e918ee9e7b4416ced6fe1655a"
+  },
+  {
+   "f": "app/favicon.ico",
+   "sha256": "e51f5edeac3f229adc1de4178364493c9d450a617796c2996e176710f7753561"
+  },
+  {
+   "f": "app/index.html",
+   "sha256": "251f11a0babd3335dcd18cc8e0c68fa72bf80b96129bb675ac9ba5790fed0f84"
+  },
+  {
+   "f": "app/metadata.json",
+   "sha256": "aa5f19cc84d41c0f8c70ececb2bc82e863227ea1e121632aca879eb616056991"
+  },
+  {
+   "f": "assets/brand/meander_tile.png",
+   "sha256": "49c843ea6f807f6de606d120ba97ae93ef98d66e91aa39192e4ac2638c6bd776"
+  },
+  {
+   "f": "assets/brand/sa_monogram-512.png",
+   "sha256": "4aa2f0a01bf672f78bcb66d74fb22d6cc7b8d534349f050158539e6699f6ce2c"
+  },
+  {
+   "f": "assets/brand/wordmark.svg",
+   "sha256": "9eef6ae05878d80cc163eb92a51599112dc8f65e918ee9e7b4416ced6fe1655a"
+  },
+  {
+   "f": "assets/mascot/vogter-1200.png",
+   "sha256": "9cdb067d221c22c5cd5be9675f8d64a4ad6356ae8b04705cf91c42f7ff83b94d"
+  },
+  {
+   "f": "assets/mascot/vogter-600.png",
+   "sha256": "ff77d42056af0780b0310efaa21dcaba5deb643f2e1b920dae8ee3b66267a86e"
+  },
+  {
+   "f": "assets/products/booklet-1-1800.webp",
+   "sha256": "d0b27618817963a2e2eba2c8fc8a0eb3cf0f51c5dbd3f7d9b2f02b707e2ccaee"
+  },
+  {
+   "f": "assets/products/booklet-1-900.webp",
+   "sha256": "7c65391d09bca6bbf1d618d5759aa1c7e5fe4d476cfc912cf7889f205e421d7b"
+  },
+  {
+   "f": "assets/products/booklet-2-1800.webp",
+   "sha256": "aae73a28433ed5066644f23e822cfab67c17a5e3f3a1e4b5cd73fcdee0830a00"
+  },
+  {
+   "f": "assets/products/booklet-2-900.webp",
+   "sha256": "5a105190545ea15ee9590b22e4d39f436deed21a30c8bb0de0b0908b42fc352c"
+  },
+  {
+   "f": "assets/products/grinder-1-1800.webp",
+   "sha256": "cc7b3ac8cd0f5ad8e23bae3462f243b39e9049e8fd71949daf9e269c2f7dd557"
+  },
+  {
+   "f": "assets/products/grinder-1-900.webp",
+   "sha256": "f0ea57bad65d86029ead21c6efcd43227bc7ad9b2b92b48a1726416de62f581d"
+  },
+  {
+   "f": "assets/products/grinder-2-1800.webp",
+   "sha256": "7556ce3b70ef5069592cbbf87fec32fd18545521ac31f98858aa0f3af8e7b5b5"
+  },
+  {
+   "f": "assets/products/grinder-2-900.webp",
+   "sha256": "5c291ea6b4d5895fc2b51289002e2f79ed8972c3c86721330f2ea6240ccfed15"
+  },
+  {
+   "f": "assets/products/grinder-3-1800.webp",
+   "sha256": "0b1a20ac1c69ac2a9f2185dbae50d4582ce55b5c3b3b248a71fa87dad440c601"
+  },
+  {
+   "f": "assets/products/grinder-3-900.webp",
+   "sha256": "fc3e4b1f27cac5ea67438e864a0b81dcc586101e80d9c0fcb7837f7e824984a2"
+  },
+  {
+   "f": "assets/products/grinder-4-1800.webp",
+   "sha256": "c3bf43a3365fa97861f0a7fbb163c34f8a7d807af3904faf192ea9c1da0db08b"
+  },
+  {
+   "f": "assets/products/grinder-4-900.webp",
+   "sha256": "5d2b4a982a73ded20a3fd8b1d8d51b0ce8ddb5805ff5cff6d9318d351216b5fe"
+  },
+  {
+   "f": "assets/products/hoodie-1312-1-1800.webp",
+   "sha256": "4cd1d4a4c7d8aafe1838bdef02116f47a73b5157330ccca3162f2de6de932f61"
+  },
+  {
+   "f": "assets/products/hoodie-1312-1-900.webp",
+   "sha256": "9a696da7e6a8e6bca29049d4e4d4457646afbc4fda6d485b9053a7726ca88bd9"
+  },
+  {
+   "f": "assets/products/jeans-1-1800.webp",
+   "sha256": "c5090edfce388e79cf5812539a515c79be1a0351eb3cf0e1264a4ff249c2e3be"
+  },
+  {
+   "f": "assets/products/jeans-1-900.webp",
+   "sha256": "520c2b83295b4e23241f9fe3e7fdb00b9201e0863a6a9544f5b8b28a50f6e9ce"
+  },
+  {
+   "f": "assets/products/jeans-2-1800.webp",
+   "sha256": "e668528475f0e1609aaee4f4513fc097a0f2f528ff663e9a0fc728b593959152"
+  },
+  {
+   "f": "assets/products/jeans-2-900.webp",
+   "sha256": "37f7b59f48b1b7c57a1f553c7a8e97e73dc461d6db9e06ade957bd85c513f859"
+  },
+  {
+   "f": "assets/products/lighter-1-1800.webp",
+   "sha256": "bfe0633f37bbc7f2e6cf590034993bb2087742b2c8593b9e87604925e5d2e6b2"
+  },
+  {
+   "f": "assets/products/lighter-1-900.webp",
+   "sha256": "3b2f0c9fdbdebd0a723396cc50165aee8cad173d02b027445bcdd7b3f1f74a07"
+  },
+  {
+   "f": "assets/products/stickers-1-1800.webp",
+   "sha256": "04b74b974d70127fd40193993ad1b680740406ad1aa44cbfaaaec65540ad3b9a"
+  },
+  {
+   "f": "assets/products/stickers-1-900.webp",
+   "sha256": "be37a07da538bf9cf9e7c51fec3b5e4987177926745690920179eae924184d86"
+  },
+  {
+   "f": "assets/products/stickers-flise-1800.webp",
+   "sha256": "a6a833aef7e86a207e8b410d5da8144187444555bf44e53717170019ed4d3084"
+  },
+  {
+   "f": "assets/products/stickers-flise-900.webp",
+   "sha256": "6b9b45b2e22a0c9d26fb0ea3c6c3026e5956872ff8040534651c3b81de289a3d"
+  },
+  {
+   "f": "assets/products/tee-1312-1-1800.webp",
+   "sha256": "8ab4ddaa700f7482253dbaf792e7709954d104bddbd5c3af0e3d1cddbcfc22fb"
+  },
+  {
+   "f": "assets/products/tee-1312-1-900.webp",
+   "sha256": "122e5ce4e92bc535e519c831990049ea09f44bfaa3516d21821ef778f043f548"
+  },
+  {
+   "f": "assets/products/tee-1312-2-1800.webp",
+   "sha256": "046969242a6ce7e47c0c43e2c14a492abde96186fb67d0584b786ec9af98f034"
+  },
+  {
+   "f": "assets/products/tee-1312-2-900.webp",
+   "sha256": "5c87baa0afa570aef854088b583bec2a0d6106fa604233b60a3318791b5a6ecb"
+  },
+  {
+   "f": "assets/products/tee-corner-1-1800.webp",
+   "sha256": "35b89961d42f6b8ecdb288ead4c1e18e150b5b3f0314e615fa7e91049a75c0c0"
+  },
+  {
+   "f": "assets/products/tee-corner-1-900.webp",
+   "sha256": "f6d44236d1d12fe5f1066cf383d102a9a44ee8a4b24caa31692a55446e07b083"
+  },
+  {
+   "f": "assets/products/tee-maskot-1-1800.webp",
+   "sha256": "8cad92af82bb44499fcfe22ae890dc39cc786a8c8869259f7ca4dbc0306c8657"
+  },
+  {
+   "f": "assets/products/tee-maskot-1-900.webp",
+   "sha256": "21c4999b486697ab95d87f5977662c72b8e941bf2bef1b5b9b877afd4de79288"
+  },
+  {
+   "f": "assets/products/tee-maskot-2-1800.webp",
+   "sha256": "09e9c8c4c58b6699f6a5e28e29aeaad72855dad5b7ae1583a5e144c6b2e41e3b"
+  },
+  {
+   "f": "assets/products/tee-maskot-2-900.webp",
+   "sha256": "010ae3a047b95da859a34f15883c3de99a7a4e0a272325d54cf175a97680a3ed"
+  },
+  {
+   "f": "assets/products/tee-rrr-2-1800.webp",
+   "sha256": "39a2987242cafcba4a14f00002bc19e6b48c032385c6ad7655b685e464ae4815"
+  },
+  {
+   "f": "assets/products/tee-rrr-2-900.webp",
+   "sha256": "f0b1297e59e071df0781c464a9d5ef7cee78b55ef1e31cfa20f07e1dd2e98940"
+  },
+  {
+   "f": "assets/products/tee-seen-1-1800.webp",
+   "sha256": "3834f90b9c70c0384c0dd36d33a236d197c62b051bddbef53717ed7cbcca1fab"
+  },
+  {
+   "f": "assets/products/tee-seen-1-900.webp",
+   "sha256": "ff097512a1181734ff509b40f0861bdfedf14cb7b94e4fd361123d0e0749fa67"
+  },
+  {
+   "f": "assets/products/tee-wellpaid-1-1800.webp",
+   "sha256": "dcb5bf3302f98eba060c58261ade965b6460fb08c4479f1c8e931b5dd612a1e9"
+  },
+  {
+   "f": "assets/products/tee-wellpaid-1-900.webp",
+   "sha256": "fc48e66b6d6152c8cf4b1ddca6830c71560483f43ae6b5e9e6d8de510f117203"
+  },
+  {
+   "f": "assets/products/trap-hoodie-1-1800.webp",
+   "sha256": "6e313faaebb431f5afae438d4be4df1dfa53342ed2e9fb6c7e6e6b902b29504b"
+  },
+  {
+   "f": "assets/products/trap-hoodie-1-900.webp",
+   "sha256": "fdbe1ab03c9aad242544204c63c8ac583eb72b1c232f541f65ef4534e08a2de6"
+  },
+  {
+   "f": "assets/products/trap-hoodie-grey-1800.webp",
+   "sha256": "24857209c8d0c3202cc2a648eac7432f013b47eb75f9231e6e032b5562d36950"
+  },
+  {
+   "f": "assets/products/trap-hoodie-grey-900.webp",
+   "sha256": "c9d0dee3f62230b8b344dfc45b87c4b2a0de4d735c8c32c233de8a46dabddb6e"
+  },
+  {
+   "f": "assets/products/trap-hoodie-lilac-1800.webp",
+   "sha256": "be6e9426ef4957c238fca96fccb2ddbf55f633df702a31b82b24da642b8a73e2"
+  },
+  {
+   "f": "assets/products/trap-hoodie-lilac-900.webp",
+   "sha256": "6f36c33963e9fadc340968d345b27aa53141bfe01bbd29d3019057881c944143"
+  },
+  {
+   "f": "assets/products/trap-hoodie-orange-1800.webp",
+   "sha256": "7633466cfd56ac03d9770dd140ef2f5445ff9649fba410e9dfb3cf0db1e911cc"
+  },
+  {
+   "f": "assets/products/trap-hoodie-orange-900.webp",
+   "sha256": "bffcbd7ba88caf2956bf7dd71f5e8f50cd1cc14714f00652ef405581d1e1f485"
+  },
+  {
+   "f": "assets/products/trap-hoodie-red-1800.webp",
+   "sha256": "855709e26658cb222e1c4007343a472783f19cc2145d07649f04720891c4ea5a"
+  },
+  {
+   "f": "assets/products/trap-hoodie-red-900.webp",
+   "sha256": "3836054aef46f39ea4dc766e595a3e67049b1c953f6471576498403cbfd26f2d"
+  },
+  {
+   "f": "assets/products/trap-tee-1-1800.webp",
+   "sha256": "8a1411452e122a9df2a95beeadc4893c06a2509cd285ebe076b4610552293c2e"
+  },
+  {
+   "f": "assets/products/trap-tee-1-900.webp",
+   "sha256": "4418c08f540b69c32b6451df29190915e8bcab6c14a4da1f38324d766bbfeb0d"
+  },
+  {
+   "f": "assets/products/trap-tee-graa-1800.webp",
+   "sha256": "059695d1fd04c10470fe4146cc3300e10c0173d66b2700bd004b0882a2e28b51"
+  },
+  {
+   "f": "assets/products/trap-tee-graa-900.webp",
+   "sha256": "0880104fc87729bd53266bba737272dbfcdba0c8f117b52e978dd969943b92bb"
+  },
+  {
+   "f": "assets/products/trap-tee-hvid-1800.webp",
+   "sha256": "0bd5cfef016dfa777d39a326d19648a495158aef1a85404bde59d3651b0154c9"
+  },
+  {
+   "f": "assets/products/trap-tee-hvid-900.webp",
+   "sha256": "7f45956c33f7460661e3e932a4bf0507cdc6d0378e4ba1efbff99ca91b41ea70"
+  },
+  {
+   "f": "assets/products/tray-1-1800.webp",
+   "sha256": "50460ed2cb429361adfeb76eb7dddc703f08d3ffa8cb9cd3f25961a189eb6d16"
+  },
+  {
+   "f": "assets/products/tray-1-900.webp",
+   "sha256": "4a43c8f0ab54086efd1caacee6f392be5f9296d1db5ecdf4dee11cc67a1f2fd7"
+  },
+  {
+   "f": "assets/products/trio-1-1800.webp",
+   "sha256": "787c2e766e9d84bc284a8d17c3bb724bba8da173f1b48918ea447a5b26a7a4d4"
+  },
+  {
+   "f": "assets/products/trio-1-900.webp",
+   "sha256": "b1bddc2b2646c3104b2e3b1fc1d66b20483a26eb46538d9b1cb456964cfe144b"
+  },
+  {
+   "f": "assets/products/trio-2-1800.webp",
+   "sha256": "b2a0060989eed1b40a2f7403aef796f38144fd02c90010f66832001a729588f1"
+  },
+  {
+   "f": "assets/products/trio-2-900.webp",
+   "sha256": "848085a0e2d9a2e56e4fc72126ef907113511b174b5fc3f8725d81b7f3b9e17d"
+  },
+  {
+   "f": "assets/products/trio-3-1800.webp",
+   "sha256": "b6d15cf8d54566f80362529c718f73b8745456420eb7ba02cef21c84d2e80f17"
+  },
+  {
+   "f": "assets/products/trio-3-900.webp",
+   "sha256": "835628490b03fffac282eca9eceede5403dd09777ffe1da9a7090ae11dca6a1d"
+  },
+  {
+   "f": "assets/products/trio-4-1800.webp",
+   "sha256": "19171bbb4c3ed24ab309e8bd72e902b3330497c21d93591d93d7a93b4b9951f4"
+  },
+  {
+   "f": "assets/products/trio-4-900.webp",
+   "sha256": "65a560bba6c254d1a5dfc617023d119a930ba9ce7cf1d982f95587def3ae054a"
+  },
+  {
+   "f": "assets/products/trio-5-1800.webp",
+   "sha256": "cdac7bf6d722208020af06a9ad2e28bac517e3b44d8207d40284cba646e000ba"
+  },
+  {
+   "f": "assets/products/trio-5-900.webp",
+   "sha256": "fe728cdd44c2692feafc8a8dddfeb01df7f7cb8d7960b9b63c1b6412a22ff83b"
+  },
+  {
+   "f": "assets/products/trio-6-1800.webp",
+   "sha256": "09456291cf3c2604460a792242773b33a0cfc4c0f8a6d5954e6d7f4fd6a5dd57"
+  },
+  {
+   "f": "assets/products/trio-6-900.webp",
+   "sha256": "afaca7ebf389268248859f8e692a52f5a30f653824cfea7e15ea2313cecf895b"
+  },
+  {
+   "f": "assets/products/trio-7-1800.webp",
+   "sha256": "b4a1ce533d1a5be7f15d4eb58e0fd8177427d1be5152d3a46460be725e2d2729"
+  },
+  {
+   "f": "assets/products/trio-7-900.webp",
+   "sha256": "4f34dbedc1aee4d5818afb1fa771edb7a6de1005a8d87d4bb8789e6bcd6fe097"
+  },
+  {
+   "f": "assets/products/trio-8-1800.webp",
+   "sha256": "aad234e78c975dfce09d0dc8dad7688ff9146886ef8dbdf9e1136c821dc8d469"
+  },
+  {
+   "f": "assets/products/trio-8-900.webp",
+   "sha256": "66d6cbd41226fdf7cc4b7e01b0b56dcac3f5c3a3a8c753bfff0f9b33695ec78d"
+  },
+  {
+   "f": "assets/products/trio-flise-1800.webp",
+   "sha256": "ae35ef8e3f91f936258c025cd168c8e77590deb18e40e9bc6af70b2aa9d917c7"
+  },
+  {
+   "f": "assets/products/trio-flise-900.webp",
+   "sha256": "20136be30d14c6e35218641b1dbb288941b34e8900932ccfd094cc9bf27b19ae"
+  },
+  {
+   "f": "index.html",
+   "sha256": "c1730087085aea02d208bfce7e3d2c05dab0c7434e7550aa42725a5af10600c0"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_1312.png",
+   "sha256": "e88c68075d81e0b38b62109c82100b0be1bc3d9db58f3d33a6ddf5196201d40f"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_flag.png",
+   "sha256": "a4f7746f2f6232686e3b5cd12291932db83d37e58bd677d5b89f1b0bbf0e1884"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_rrr.png",
+   "sha256": "772c6112b6824f80d9c10960bdfdd4e76d394eea5a0df88a0affec8eca90515d"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_sa.png",
+   "sha256": "26548b547780f1d61020c725b1f7bcdb4ab5a1586f24642d6371911d1da28a45"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_spray.png",
+   "sha256": "19c99e6ab3f3ef198beba09a3c0247a394c37f4566981349a4a859ee21e5f0b2"
+  },
+  {
+   "f": "mascot/assets/graffiti/g_vitruv.png",
+   "sha256": "d9fc430eba6b45c47b345b792b0c6e4086963149e0c36558afdafd4bb3411511"
+  },
+  {
+   "f": "mascot/assets/icon-512.png",
+   "sha256": "f6faa71208b781a52d7acf0f862967e92bcf47583847ec890a916d853a3b71ab"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/cheer.webp",
+   "sha256": "f6a77581f10edd588de24df87a78e7ba4b3dff0433e7cfbf5215ea680ef33363"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/dance.webp",
+   "sha256": "169911e41fd19f1b4848f26c64a8b405da65a707e008b311d66a5b2e40271822"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/eat.webp",
+   "sha256": "8994b7ac28b037875b27840d480a1dd1a53dab29c80d038c12ba3f37bdc6c508"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/hatch.webp",
+   "sha256": "a88e85568ce2bcc8b5943ee59ac799d58fd28299e4ea45754ad0209fe7aa02fd"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/idle.webp",
+   "sha256": "f440dd99582028d6de93f96585ae9fde6b437ecc1919fe0ee2e7f2a552cd583f"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/love.webp",
+   "sha256": "5a15a37a7675de34012cb9ea7e62f0ea3cbf2083aa6ad2f5bc256b68f96301c8"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/sick.webp",
+   "sha256": "f6d68c93a7f2e2ec11d0436c7ecf5e1dfc69788cc0f1ddae699a14b250ada31d"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/sit.webp",
+   "sha256": "027284399994f7bb079fa42c6db42bcec4157937a2a5ed1d061bbceaea5eaf12"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/sleep.webp",
+   "sha256": "4fedbe2177b3ba56488515ad911bd46a7f40f3d0c0e3df947933d729ff86c3f1"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/sleepy.webp",
+   "sha256": "193d7975fd505e5205304a40a89a1736aa083be45d55a2923f80de1b42dffb85"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/walk.webp",
+   "sha256": "35aaed5f26a1ee140efb0c5f1a312e7cd63552e95042ba88677883f3ec9434ce"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/wash.webp",
+   "sha256": "a9b5e3b755cce9c78dcca9a0755a429d3d6a514440c8bf1846a3d16c4503e20d"
+  },
+  {
+   "f": "mascot/assets/legacy/atlas/wave.webp",
+   "sha256": "5ddd6cf07684857939d748eac901172f75e1b790532ed75dc3be83a57f755056"
+  },
+  {
+   "f": "mascot/assets/legacy/meta.json",
+   "sha256": "ea0638cb5bb9ddbe7e2cf507a1e210f674480d9524521f4c678d857f5448e7ec"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_angry.webp",
+   "sha256": "09ecd6d1b3a285d7d0aacd17a0779c6679ef9c4db3f03ebe9e3ccc3636d02715"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_bored.webp",
+   "sha256": "a9d2da149f291b7fa0ce5b8a08b1fcd24b2cae2749dc1cc49145b53e434314de"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_critical.webp",
+   "sha256": "8f5757d3ac1fb712dbcc43555bd20ef5fc5145771f0962322219fc20c8e0b69e"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_dirty.webp",
+   "sha256": "6f37b1f72ead0358172a6803b000599f980edd570a3b38e52d42c28638436f5f"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_happy.webp",
+   "sha256": "ec39074ac054f56c3689e83e481f6e6cd0ec0fb09151505f2cd70ef170a9d761"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_hungry.webp",
+   "sha256": "29e3af85abddac842fc1b7b69f374f923cb4d3586f432d9c648c49786f9cd3d5"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_love.webp",
+   "sha256": "3b6bf50782255d0a06891467ce5274fa6e0bd87b21be4426fca1a6b8eca6cc0f"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_neutral.webp",
+   "sha256": "c9e243a0e8891e039bb8937af2b41043092b44c1d9b2fb2bceda77dea6f07401"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_sad.webp",
+   "sha256": "eff5304ab0c49b9ab83acf21e16848cb7e04e71aae1cdf4eaf09d717d2eb9389"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_sick.webp",
+   "sha256": "710251ef2b95e1c2199b77874ec381b76bd117f89255cf03bf75f786482aa35d"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_sleepy.webp",
+   "sha256": "c4dc6c8bc0fb704824647ecea4789eb556809d2d09af9b28111eaa14af923f48"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/expr_surprised.webp",
+   "sha256": "2df0e54f3254c2f01fb8323d567238d21fcdd88e5ce7a665888839fff31ef692"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_cheer.webp",
+   "sha256": "4f0d82bd2ff0d5d0fffbfb4b3fec6895788933728dc205f34f3d4050498fb914"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_dance.webp",
+   "sha256": "6d7afc70ba458a76c6a32953aeeb75993cda746da9e23896e480c3ea41032934"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_eat.webp",
+   "sha256": "4dc2521b2f50a4f541ff048fe06c20be76d24b3247a789a63c83035bdf620923"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_hatch.webp",
+   "sha256": "dbfdd199b1a9f5339c687bf40bf122c600f4876af2590279c142eb43379a3cea"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_idle.webp",
+   "sha256": "538569cc2fcaf260eecccb586f731f159a7efc891a1cda2edb02d67ca542dd4d"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_lookup.webp",
+   "sha256": "8fe383ff7510cc24d20b3cd2a3ad3dd089bdd9a82b89b309cfca87780937d0eb"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_sick.webp",
+   "sha256": "0f86667e5c93348b12cbc129a84449e6db996f6bab6a7c1a7ef0ee68b3708591"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_sit.webp",
+   "sha256": "83f3c01add8f819b00de2295880dc74447d9df7cac74dd9cd0197ff619881873"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_sleep.webp",
+   "sha256": "39541e1994523dc48e68ebc73de9f691b0599ed5bf145fb9b0ccd75da5d5eb34"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_walk.webp",
+   "sha256": "940ba1627731959aec96a536eee8565cbd64f1d39fac408e767a133a2a446386"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_wash.webp",
+   "sha256": "f66cfa555d848f1fc557d23ca924015c512a9f599c52bc33eee50b2906e923b3"
+  },
+  {
+   "f": "mascot/assets/legacy/stills/pose_wave.webp",
+   "sha256": "044240bd890e36aa7a7847dcf2f83507b039720c32697451c33d099e968f6920"
+  },
+  {
+   "f": "mascot/assets/rewards/ladder.json",
+   "sha256": "c713fbc9841c62d0c46e8b25d08c685cbf4db4d0a3ffd0b8ad0a8bbcd457249e"
+  },
+  {
+   "f": "mascot/assets/rewards/pieces.json",
+   "sha256": "f63a095e604769eab303403ab770bad57bddbf3e6c77abd88321989ed000fcbc"
+  },
+  {
+   "f": "mascot/assets/rewards/pubkey.json",
+   "sha256": "a4d074fdfcdd29d1525e782099c3504cb86534d068ea32bc96a9cb0137d6eebf"
+  },
+  {
+   "f": "mascot/assets/rewards/rooms.json",
+   "sha256": "fe9b6408987b22298ff9e60ea3b2d46e20a5d4848838b3e4ff8dcb2542a3f1fb"
+  },
+  {
+   "f": "mascot/assets/rig/rig.json",
+   "sha256": "79cf7eb7d2191ad74c7da2f3ec9d7e39864deef4a654618f56eb811ce8baa2c2"
+  },
+  {
+   "f": "mascot/assets/unlocks.json",
+   "sha256": "5bcf86d1e15c21306b398cf91a4b62b15113eb4f472d829cdbffbc65dd4d94d3"
+  },
+  {
+   "f": "mascot/element-BpJyMtIR.js",
+   "sha256": "ed44c12dd5ee261d768d704fd97b916abbc3dd55868f9e9be292e85dda7ad6ae"
+  },
+  {
+   "f": "mascot/react.js",
+   "sha256": "e2cdc402b0db3b75222be98c9ed58a6b94c093b221f9c32f622b69bfe321755e"
+  },
+  {
+   "f": "mascot/rum.css",
+   "sha256": "6c8235f6537a18e633eedd49419b8c7c983cbed1edd96a1d3dfbbef487a2b579"
+  },
+  {
+   "f": "mascot/rum.html",
+   "sha256": "3258fc6b535bdb9ecaaab19e554e3b70823700cb8cb84341834630c41b2ebd8e"
+  },
+  {
+   "f": "mascot/rum.js",
+   "sha256": "73dc9f18d62af2dde58fd30ce0d63ad0af7007a442271da1bcd43e0dbebacefe"
+  },
+  {
+   "f": "mascot/sa-mascot.js",
+   "sha256": "acf802d414f634be11d1fb3a2db69fe6e5803c95acc36568f6103f5912735c8a"
+  },
+  {
+   "f": "review/F7/demo/TIL-DOM_demo-mascot-rum-1440x900.png",
+   "sha256": "7997102121001ab6fbad6b1b42ec3eef359bc203ed0a2b5b5225bdb30634dcd3"
+  },
+  {
+   "f": "review/F7/demo/TIL-DOM_demo-mascot-rum-390x844.png",
+   "sha256": "32de1b8ef79b830db1f2dbe6da1a3667ca84ba9c7f7e4d921bc73661614b1d85"
+  },
+  {
+   "f": "review/F7/demo/demo-app-390x844.png",
+   "sha256": "24844e33bf64abb36d790de2fd1403429df8cc29f19942b09dca91e3a9a18db4"
+  },
+  {
+   "f": "review/F7/demo/demo-app-indeks-1440x900.png",
+   "sha256": "37bb10cce0bea384b1ead2db9b071fffed337c7221f017280fc90ae28b6f5e71"
+  },
+  {
+   "f": "review/F7/demo/demo-app-indeks-390x844.png",
+   "sha256": "24844e33bf64abb36d790de2fd1403429df8cc29f19942b09dca91e3a9a18db4"
+  },
+  {
+   "f": "review/F7/demo/demo-app-kollektion-1440x900.png",
+   "sha256": "b2ff6ccbc25eae7a552e4419e1feaeba19dfbdbee975509d2aabb0a3cbf4adbd"
+  },
+  {
+   "f": "review/F7/demo/demo-app-kollektion-390x844.png",
+   "sha256": "27802e802d15879cacd54e7298847e3e31657e4343565495dbe1324bc58534f7"
+  },
+  {
+   "f": "review/F7/demo/demo-app-ramme-1440x900.png",
+   "sha256": "417e626ea3a47f61017e21434d5c04ab9541afba5e83a86bc9b1ae6b0e082ed6"
+  },
+  {
+   "f": "review/F7/demo/demo-forside-1440x900.png",
+   "sha256": "b777ef5f7cc1fb72ce5e7f54343c86301801522c401b8930d3d44dce7a4c08a7"
+  },
+  {
+   "f": "review/F7/demo/demo-forside-390x844.png",
+   "sha256": "57c2456d795b0b37b01365561848d5b43a349c9bdaa40071cc6b95464e399156"
+  },
+  {
+   "f": "review/F7/demo/demo-styring-1440x900.png",
+   "sha256": "561d447d2ca75ec4fdf6a238b330d019a3e4cb204bee0e8780188e7b2140b830"
+  },
+  {
+   "f": "review/F7/demo/demo-styring-390x844.png",
+   "sha256": "05ae0a0fff029e461f7e08926ca26a9f89bcd38a1f25cfd5f44348fcbf95f3c5"
+  },
+  {
+   "f": "review/F7/demo/demo-web-aabning-1440x900.png",
+   "sha256": "b4693cd66723f01739682dc4071302e7b3c4c23cd0ef7e081890fe3043321c76"
+  },
+  {
+   "f": "review/F7/demo/demo-web-aabning-390x844.png",
+   "sha256": "146fa2762c98daa16045cb35c09bd7c133a32940669e5d0ec74d62f96e172ac0"
+  },
+  {
+   "f": "review/F7/demo/demo-web-indeks-1440x900.png",
+   "sha256": "6481a05c9a8784c1257e2da5744d7befc364fd50e454b12c2da93ccfef0d6946"
+  },
+  {
+   "f": "review/F7/demo/demo-web-indeks-390x844.png",
+   "sha256": "f9e2236a110e7ae32d90cff6a7689fb6732eafc7628c33211120708480e8e2cd"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kollektion-1440x900.png",
+   "sha256": "7893bf12ccb4f0947e14f947f67484e9e954f7e5cd576500bfcc424272515b7f"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kollektion-390x844.png",
+   "sha256": "3771a44cdc2827002584606201cb5a83d090d955a19c17012a13350e20510398"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kort-gaest-1440x900.png",
+   "sha256": "c10301edee9007f26b6213fb0751a94746eef5a1b0cc1fdadf0246b8e32d8561"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kort-gaest-390x844.png",
+   "sha256": "92ad3e8a9a9ddb43fa4fa8bb43d61ecf03cbcaddb86ab5e5d81d8283364e481c"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kort-keeper-1440x900.png",
+   "sha256": "2e8efc2e50c81330bdced0928a181ec1d4acb23ae562ff32e8e2bacee725e4c3"
+  },
+  {
+   "f": "review/F7/demo/demo-web-kort-keeper-390x844.png",
+   "sha256": "9d95122a84408d7d5e765011418fb1fd692e43d8e278c0188e2fd1354f99d47d"
+  },
+  {
+   "f": "review/F7/demo/demo-web-laesesal-1440x900.png",
+   "sha256": "72c84e44d808a6d5056541172d42481c09c3128b2f189b313f4a29147d9b322d"
+  },
+  {
+   "f": "review/F7/demo/demo-web-laesesal-390x844.png",
+   "sha256": "8396c79a77d7037d0906fdc4272624cdffda1e486bb74c3021a68ed22e520a39"
+  },
+  {
+   "f": "review/F7/demo/demo-web-stykke-1440x900.png",
+   "sha256": "8e4e54260dd69c2e232840f318be55fcd9073f5b9c919beccccb4833964e3a81"
+  },
+  {
+   "f": "review/F7/demo/demo-web-stykke-390x844.png",
+   "sha256": "00aed448a503bb26227de47c1411d81c40a25fe6a89e44af55b621a9510d1f5f"
+  },
+  {
+   "f": "review/F7/demo/demo-web-styring-1440x900.png",
+   "sha256": "c22388003c03019c16ff94912caf6c7edd405bac1060bbe610794aac48251e1c"
+  },
+  {
+   "f": "review/F7/demo/demo-web-styring-390x844.png",
+   "sha256": "146b52378e052b149da513a81ae866e23f297590df6e5015ba9e1f4012d87f5b"
+  },
+  {
+   "f": "review/index.html",
+   "sha256": "9627e3ca976b81dd933e5f6cdf9dccf77346ec01dd35946ddca00a9ba67772ea"
+  },
+  {
+   "f": "robots.txt",
+   "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  {
+   "f": "styring.js",
+   "sha256": "0dee4b88f49807b1f9a1db4fde1265e0a7dc3fbf90a36d211a6b5487854ef7e1"
+  },
+  {
+   "f": "sw.js",
+   "sha256": "53831666950ba8f9ced9d225d066411aa269d7b27b55328b8af6930ce254b97b"
+  },
+  {
+   "f": "web/404.html",
+   "sha256": "64d91a81b7d2f06a905dd803965c44816028b08017d80de221b1a79e2aaa29ff"
+  },
+  {
+   "f": "web/404/index.html",
+   "sha256": "64d91a81b7d2f06a905dd803965c44816028b08017d80de221b1a79e2aaa29ff"
+  },
+  {
+   "f": "web/__next.__PAGE__.txt",
+   "sha256": "45ccbf0681f8a1349a195c13ae80e9807c6b489f133e7fc6dd0fe36eb7a75f45"
+  },
+  {
+   "f": "web/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/__next._tree.txt",
+   "sha256": "5a2c92d751f4a3ddedaf0c4d64ddad5014d56bd38199a3d4dd22aeb06e22855b"
+  },
+  {
+   "f": "web/_next/static/chunks/0al2ypry157_5.js",
+   "sha256": "473daf966280b18472713f956973af7407d4badf022ff885cf8e3f8aaa501630"
+  },
+  {
+   "f": "web/_next/static/chunks/0bloje4g0dmur.js",
+   "sha256": "73321569c6b4730710ebbc7bfa0b615d47d2e600b9d888051e5542f59949e500"
+  },
+  {
+   "f": "web/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+  },
+  {
+   "f": "web/_next/static/chunks/0wxpcur415rdc.css",
+   "sha256": "75ee78a27f16f3be6abefdfa4b4b92d7dd1cf47e84015716852b569a37974cfe"
+  },
+  {
+   "f": "web/_next/static/chunks/12zzghlqdi8c5.js",
+   "sha256": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43"
+  },
+  {
+   "f": "web/_next/static/chunks/2ht_-q56vg4ch.js",
+   "sha256": "bc593a28b857bbe6eec01f66eb87465759d1776298677019159f6302b49b6794"
+  },
+  {
+   "f": "web/_next/static/chunks/3b2e2hlmp0878.js",
+   "sha256": "035975d46758e2d7e5652cdf665565a0fd9656b40e35012da76be4c077308a93"
+  },
+  {
+   "f": "web/_next/static/chunks/3f59deov-4q1z.js",
+   "sha256": "49677e34a6803bf45781ad4140be2372b9f98011a79b75be159787c93ae2c3f5"
+  },
+  {
+   "f": "web/_next/static/chunks/3ib2jq19557-l.js",
+   "sha256": "5f5d1b2546dc47e1b69b33979128253308a98d3ad2a9745ec72fbfaa92fbdebe"
+  },
+  {
+   "f": "web/_next/static/chunks/3v4c64gvfp-f2.js",
+   "sha256": "2c16b5cc47caeb580e1b6b969e0d06d98f58e1dbcbeb5f7d7be6f46b30385754"
+  },
+  {
+   "f": "web/_next/static/chunks/40k4_qi_sfb_2.js",
+   "sha256": "40ab365e830a30f9d151f3d6a02fa4a19a8805f29fbe599b34534710a6ff8ded"
+  },
+  {
+   "f": "web/_next/static/chunks/turbopack-43dhv7x2zl15c.js",
+   "sha256": "1731654362348cf7aa8829d5c03832e347b44f87a272ba79f57649a593b26044"
+  },
+  {
+   "f": "web/_next/static/lTwDF4ojZZiuPA4MzAj4p/_buildManifest.js",
+   "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+  },
+  {
+   "f": "web/_next/static/lTwDF4ojZZiuPA4MzAj4p/_clientMiddlewareManifest.js",
+   "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+  },
+  {
+   "f": "web/_next/static/lTwDF4ojZZiuPA4MzAj4p/_ssgManifest.js",
+   "sha256": "7e348697349f7fbc261a5c900f6e6752ccb0978d82b362a9383ffe0cfe53c0cd"
+  },
+  {
+   "f": "web/_next/static/media/archivo-latin-ext-wdth-normal.27soo5q86xy9f.woff2",
+   "sha256": "5717f37059660ca5c899bad6c48ee22c3ac55cb3c484055241689d0f905a1a86"
+  },
+  {
+   "f": "web/_next/static/media/archivo-latin-wdth-normal.1h4hl0m83hjjz.woff2",
+   "sha256": "e3a28eade21a900c7155a247757f4b2834c07bb7ef07ad7efa55cebaac1e8f5e"
+  },
+  {
+   "f": "web/_next/static/media/archivo-vietnamese-wdth-normal.38-z0iikg-fbe.woff2",
+   "sha256": "332e6f66de84927cdffc60894e4e186ced783f5cb4b3e88200f45b7c1d306810"
+  },
+  {
+   "f": "web/_not-found/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/_not-found/__next._not-found.__PAGE__.txt",
+   "sha256": "e617335d5796a01ef58a2d7cb485450ce0cfc7c480f0465caa171ca40c429751"
+  },
+  {
+   "f": "web/_not-found/__next._tree.txt",
+   "sha256": "5777cc71bead7cb030593acb47cd63db72b6b9353281d1c941951146b57ff180"
+  },
+  {
+   "f": "web/_not-found/index.html",
+   "sha256": "64d91a81b7d2f06a905dd803965c44816028b08017d80de221b1a79e2aaa29ff"
+  },
+  {
+   "f": "web/_not-found/index.txt",
+   "sha256": "d8d5e5dac86c9205a59ac451ef3c58696e726a41a5c45789c346e45641e1f3fc"
+  },
+  {
+   "f": "web/aabning/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/aabning/__next._tree.txt",
+   "sha256": "298ac8bce8b38194085abeaaa941c3f108e6d31ab7696c3abcbed25f0ef5dcf0"
+  },
+  {
+   "f": "web/aabning/__next.aabning.__PAGE__.txt",
+   "sha256": "e2954ffdf504862fa66beecd191557726a9dbcc4dd43d39e955cd7d8a786f4be"
+  },
+  {
+   "f": "web/aabning/index.html",
+   "sha256": "0d103bcc6f2aada8847089a181273103c5f7ccb8a0aee57afbd0fb340508504c"
+  },
+  {
+   "f": "web/aabning/index.txt",
+   "sha256": "62f7709fd43d6b7c42ed1b8d5aafc2ad4ddbdf421921ac757b7b7915483f17c1"
+  },
+  {
+   "f": "web/aabning/test-aabning/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/aabning/test-aabning/__next._tree.txt",
+   "sha256": "dece3eca4879122995dbb9e35bb0fcd4c41f449fd376f04fd69f9d9f8f69bb5b"
+  },
+  {
+   "f": "web/aabning/test-aabning/__next.aabning.$d$id.__PAGE__.txt",
+   "sha256": "3a420cf7996bf969b144141ff3ff7c56e92f6ea9c09e2540887f53937b6122db"
+  },
+  {
+   "f": "web/aabning/test-aabning/index.html",
+   "sha256": "1456886dcece16d1b7bb50d2847c457c2e8999f606a9b92fb0342484de441343"
+  },
+  {
+   "f": "web/aabning/test-aabning/index.txt",
+   "sha256": "7c1ab858534ae0152c0ad44cb7df0b5337e889e5363b7a8a4e3f7dd0449c05dc"
+  },
+  {
+   "f": "web/aabning/test-privat/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/aabning/test-privat/__next._tree.txt",
+   "sha256": "a2d135cc666431e4a8f36858ec291f7dc019d07bb34a84eb901c5719b95db2fd"
+  },
+  {
+   "f": "web/aabning/test-privat/__next.aabning.$d$id.__PAGE__.txt",
+   "sha256": "94712e93be1a767a9a4f4434d08888dc5aa540ac2d302c9af77a971fa79ae4f8"
+  },
+  {
+   "f": "web/aabning/test-privat/index.html",
+   "sha256": "d8574eedfdec2896c202a125780591f09d73c66c28c04bdc22c8f5ffc93d7d05"
+  },
+  {
+   "f": "web/aabning/test-privat/index.txt",
+   "sha256": "903800021069421830e3d68152d0e0985446554073aada9332e94e0bbe3b3b37"
+  },
+  {
+   "f": "web/arkiv/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/arkiv/__next._tree.txt",
+   "sha256": "4552bb09e4156e6f192ce3ec74625be6a0e2af07894f80469aac85cdb791e741"
+  },
+  {
+   "f": "web/arkiv/__next.arkiv.__PAGE__.txt",
+   "sha256": "12c04d32f6b2e2c474b34aba735baae1dc9c03ac49a55e18334404ab419227ee"
+  },
+  {
+   "f": "web/arkiv/index.html",
+   "sha256": "e97a95e2ac4061156480528aeadfcf0a2d1c31409fd7d1f0052b91da749cafba"
+  },
+  {
+   "f": "web/arkiv/index.txt",
+   "sha256": "1c0d72ed8a0c191bd85ea08aa9421594efa8e6bf1af9c4c67a34be0fbeb52f66"
+  },
+  {
+   "f": "web/index.html",
+   "sha256": "72d7df190f6de2b8467046913de98d4d52db9597d2691373d9c1c382e0c30999"
+  },
+  {
+   "f": "web/index.txt",
+   "sha256": "d48f1e187a9220ec01f73ede65741c4e69e138ab82e68259affa532328320a3d"
+  },
+  {
+   "f": "web/kollektion/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/kollektion/__next._tree.txt",
+   "sha256": "b96e0f32f57c4c5b5e445a17e1f6dba05e760ed0caa3b1b6f1974baa3045312f"
+  },
+  {
+   "f": "web/kollektion/__next.kollektion.__PAGE__.txt",
+   "sha256": "461d45dcab670bebe8e77b9b3a133e7b7fbeb33d35f0f48b2163d86f6e7655b5"
+  },
+  {
+   "f": "web/kollektion/index.html",
+   "sha256": "200ff68d22dafc201b5ed928d6467e736d2cfa6741a67ebf8333678303b41564"
+  },
+  {
+   "f": "web/kollektion/index.txt",
+   "sha256": "499cdde121d8ccbd8476b7995d6a5ea962f862b3636132a5b6008b4d22f3c8da"
+  },
+  {
+   "f": "web/kort/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/kort/__next._tree.txt",
+   "sha256": "3a5b483c7300f180df246482dd79936b1f8d58f7ad0b8c9ee342b9c8a53066b6"
+  },
+  {
+   "f": "web/kort/__next.kort.__PAGE__.txt",
+   "sha256": "ea45e547bad8fd91ed0a073c08a2866ed7e62098a345cd4075d4932f4a2938d5"
+  },
+  {
+   "f": "web/kort/index.html",
+   "sha256": "4efee4723a088892dc28f3dcead5bfd7e2e010cf4d81ef1d3d2dbb21e4f24693"
+  },
+  {
+   "f": "web/kort/index.txt",
+   "sha256": "9ede639459df3bdebcd6ba1af9c0ec1fd126c8eb70c333a92d7276e8496cdd3e"
+  },
+  {
+   "f": "web/kurv/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/kurv/__next._tree.txt",
+   "sha256": "185e173f20ac8f5c58c06eb8c1e23dd77aac652435d40cac95d410435c001dfb"
+  },
+  {
+   "f": "web/kurv/__next.kurv.__PAGE__.txt",
+   "sha256": "0a40c87a6e6cd8b630adf42ffcb319163fb727be6e86fe8908848cfca8a11c04"
+  },
+  {
+   "f": "web/kurv/index.html",
+   "sha256": "87a4723f251ad09aa592b1626903f671d30ad0fac6ad34a26838ecc549c142fc"
+  },
+  {
+   "f": "web/kurv/index.txt",
+   "sha256": "91bba18d3f416806236f8c908b3ff850fc501594057cd8b35bde823aad72ea29"
+  },
+  {
+   "f": "web/kvittering/_/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/kvittering/_/__next._tree.txt",
+   "sha256": "0791498c0a2ddcadb27e17a579e2ef02e7682dbd57c5024e5d8713a4735fe58c"
+  },
+  {
+   "f": "web/kvittering/_/__next.kvittering.$d$id.__PAGE__.txt",
+   "sha256": "a42de0b5823725eed5eab49d32458f5cc81c5608addaec6d9b3fe87e88586a22"
+  },
+  {
+   "f": "web/kvittering/_/index.html",
+   "sha256": "6d83d2e1ddc4e8f871a8bfd647f2cf310b0a39ff1ed41f7fc20a9c9bfb1f6b8c"
+  },
+  {
+   "f": "web/kvittering/_/index.txt",
+   "sha256": "0ab285f1717121ba08ddbf32b8cab3fc9c5340192a908e887dc3ff629b7423b8"
+  },
+  {
+   "f": "web/kvittering/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/kvittering/__next._tree.txt",
+   "sha256": "ceb943beb822ef3cc16e2ef171b4450fd1b105f17bfd74a29ccd5cdbf5bbea15"
+  },
+  {
+   "f": "web/kvittering/__next.kvittering.__PAGE__.txt",
+   "sha256": "9686f3754609c2576ab00729d659fe6ae2a86562cd3b42551b4e8856df9f7752"
+  },
+  {
+   "f": "web/kvittering/index.html",
+   "sha256": "11d697062661eaf85fd07c4cf00489bc2d624fd0fa51a19537b80ddd6ad538b2"
+  },
+  {
+   "f": "web/kvittering/index.txt",
+   "sha256": "5cae4e000480de2a6d30dc8960f072e7fdc74a75f13a7d215b8c22f3b120b740"
+  },
+  {
+   "f": "web/laesesal/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/laesesal/__next._tree.txt",
+   "sha256": "e91e24415377c89d777759cfb9f242dab0029a0a5863bd04d23a02e916079d3d"
+  },
+  {
+   "f": "web/laesesal/__next.laesesal.__PAGE__.txt",
+   "sha256": "80e0b00a81c18408d59856dcd6b6b61bd1cf2bd1a5ab55081c2b1bb35b5041b5"
+  },
+  {
+   "f": "web/laesesal/index.html",
+   "sha256": "e889c1a52c67dc528c99ffac3e0015154e418436a49cf5e521d4aa2767c34fda"
+  },
+  {
+   "f": "web/laesesal/index.txt",
+   "sha256": "44e687fe823494e0f0e15406755582007df537b6b31731ac74410f3989b44bc0"
+  },
+  {
+   "f": "web/laesesal/proeve-01/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/laesesal/proeve-01/__next._tree.txt",
+   "sha256": "5630b637358540c25aa5751f40b157ff018d7e3d577f3bbffe76c07529586de2"
+  },
+  {
+   "f": "web/laesesal/proeve-01/__next.laesesal.$d$slug.__PAGE__.txt",
+   "sha256": "b8b77b0b515aa91ac3aed92ba3a18657e5d6f296d00d6efc59045ed5bf0d1d7c"
+  },
+  {
+   "f": "web/laesesal/proeve-01/index.html",
+   "sha256": "28a5bccde3edebbba7a488ab9aad00239bbb057f0c1f396c1f7f2cbcb81833d0"
+  },
+  {
+   "f": "web/laesesal/proeve-01/index.txt",
+   "sha256": "1338c945873fa233150c24d4764a65a4bd06f558474e8cb9f50095b040214fbb"
+  },
+  {
+   "f": "web/laesesal/proeve-02/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/laesesal/proeve-02/__next._tree.txt",
+   "sha256": "adbb1b3563a3a66edbabe580f165d8f3e9218791ebb837271adcd2e934626689"
+  },
+  {
+   "f": "web/laesesal/proeve-02/__next.laesesal.$d$slug.__PAGE__.txt",
+   "sha256": "ab2192aaedde83cbdf188613ccb8cb5dc6aa6d743d4585d5477f7d52dd9697af"
+  },
+  {
+   "f": "web/laesesal/proeve-02/index.html",
+   "sha256": "aaa616e1b1f0a9dc6a5982ce9b115b8dd3c3ac831a882b9982719b3e0e0ff9ae"
+  },
+  {
+   "f": "web/laesesal/proeve-02/index.txt",
+   "sha256": "623087db7f8c6da6ba504388b802d86b9820ed17393361986a273af7d34fc423"
+  },
+  {
+   "f": "web/log-ind/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/log-ind/__next._tree.txt",
+   "sha256": "d8026ce551821b6ab522241041fa5fe5f42599b72b3afc11d75f55a00a815640"
+  },
+  {
+   "f": "web/log-ind/__next.log-ind.__PAGE__.txt",
+   "sha256": "3c0635b74b68d62b35548b8246407c9fc99698f03ee17acafe70727e114dc8b2"
+  },
+  {
+   "f": "web/log-ind/index.html",
+   "sha256": "bc5599ec2d7c7523b59e9cdc4d0e21e3189fd6606f0448b0d35a5394083c5194"
+  },
+  {
+   "f": "web/log-ind/index.txt",
+   "sha256": "06e7f3f0364fcf016cb7d0477cf5cf5cae491a100f16ad539ed503e69b8df426"
+  },
+  {
+   "f": "web/mascot/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/mascot/__next._tree.txt",
+   "sha256": "dec16e6d114de4c60b49dd393e556e194cebcb0c12cdcafeb4363a7dba3cacc4"
+  },
+  {
+   "f": "web/mascot/__next.mascot.__PAGE__.txt",
+   "sha256": "59fe9a13ee1397c1da3cc67e63849fc808c921a1cde9a74fd8082f46ec753e90"
+  },
+  {
+   "f": "web/mascot/index.html",
+   "sha256": "adecb5e7b4acf519a66922b9f0beba2d1fc655a61915ef953aaa99290512e890"
+  },
+  {
+   "f": "web/mascot/index.txt",
+   "sha256": "db59037755c27d7d5d92bb45ee9a31f6e37af22ce2d26f4ebbd1d3fb85b7e141"
+  },
+  {
+   "f": "web/opret/__next._index.txt",
+   "sha256": "3f1e7a360c87c4d58bc3d4f905bc107cb91f356065056a2bb6c41bd776a889ae"
+  },
+  {
+   "f": "web/opret/__next._tree.txt",
+   "sha256": "6715066a77b02a2803132f77eb63aa98993697d488fbfefb7cd7e061e53a3e70"
+  },
+  {
+   "f": "web/opret/__next.opret.__PAGE__.txt",
+   "sha256": "81b2891214029d89ebbb6fa9d7efaebfa09e65a83dc7a8a57e592090b7a41d14"
+  },
+  {
+   "f": "web/opret/index.html",
+   "sha256": "eb85fd6566148d18f14136cfc96b7540b505d69f854747cc4562a144ac05772c"
+  },
+  {
+   "f": "web/opret/index.txt",
+   "sha256": "a86abcc9fcfba57f939f130041f2fccf939395698877db0e1e152e32a6a9dce3"
+  },
+  {
+   "f": "web/stykke/1312-hoodie-sort/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/1312-hoodie-sort/__next._tree.txt",
+   "sha256": "6131aaad4426282e1e6f04b71d0a1559c50993a9764fcd718d1e34f2bffcb602"
+  },
+  {
+   "f": "web/stykke/1312-hoodie-sort/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "67f20d0fabdfd04effad67b401b5b05dcf0f514d673bf3675c3a521f11415137"
+  },
+  {
+   "f": "web/stykke/1312-hoodie-sort/index.html",
+   "sha256": "17ad49e59d6605d7cddf20090172dcc45d9a6234eff5bf9a1964d7f6441cd78b"
+  },
+  {
+   "f": "web/stykke/1312-hoodie-sort/index.txt",
+   "sha256": "3199d2e903f24199a931b7f7541523021da669f77432e20fa9e522a31739aab8"
+  },
+  {
+   "f": "web/stykke/1312-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/1312-tee-hvid/__next._tree.txt",
+   "sha256": "da5a32fd97d9d89d00b914abf6b457bb4eacf79520499e9d3850a007cd810d85"
+  },
+  {
+   "f": "web/stykke/1312-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "79ce778a8605c1ccdc4d3434fea3f438ca263e3d2e1f4128f1c5c62551486406"
+  },
+  {
+   "f": "web/stykke/1312-tee-hvid/index.html",
+   "sha256": "697d73e49c031c5e82017c9dbe814bb47528f096b317796f3bfe32e8b14a5d5c"
+  },
+  {
+   "f": "web/stykke/1312-tee-hvid/index.txt",
+   "sha256": "cf7ba13ea5bc77b3a60017664a34c01754497bf86e70750979a6d47c1b2d2d60"
+  },
+  {
+   "f": "web/stykke/1312-tee-sort/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/1312-tee-sort/__next._tree.txt",
+   "sha256": "814bdb4cf520dff7a2e5a8ef52fa2c2fd2002fd2b6622314527c759eb10301d1"
+  },
+  {
+   "f": "web/stykke/1312-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "294741e8a8b14eeaf608cb760540a729541ee60b98b23407765b113c37c8b8aa"
+  },
+  {
+   "f": "web/stykke/1312-tee-sort/index.html",
+   "sha256": "36a86fefa60e4650ec04904a8c1531d2a1f186ed93fe75fe1cbf2d768b7c79f8"
+  },
+  {
+   "f": "web/stykke/1312-tee-sort/index.txt",
+   "sha256": "37cc7e5b350b7de3dd8e5d04005760b88e0f0e0bb4db3124ea16d06653eee202"
+  },
+  {
+   "f": "web/stykke/ceramic-grinder-square/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/ceramic-grinder-square/__next._tree.txt",
+   "sha256": "f8d60747451998d7b451ad50d43edd52d50f8f5a919291c36c8465fe13dd2dd2"
+  },
+  {
+   "f": "web/stykke/ceramic-grinder-square/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "4196a656a47c6925f8e5f9abbcfe7672e2937c8e8931632e93f443d5f7eaf443"
+  },
+  {
+   "f": "web/stykke/ceramic-grinder-square/index.html",
+   "sha256": "51d88ee6c70e5a061ab7dd96fe1d9da465a1b2d477ae82c23918a07fb91a5565"
+  },
+  {
+   "f": "web/stykke/ceramic-grinder-square/index.txt",
+   "sha256": "bb54bdc0f6664b83643ab39f2a7694fd678cea091be17c5e5ae41e95db6ec53b"
+  },
+  {
+   "f": "web/stykke/combo-booklet/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/combo-booklet/__next._tree.txt",
+   "sha256": "86f696913db12edd078744763bc983dba4eef9f774b22b2761b8daa12a39413d"
+  },
+  {
+   "f": "web/stykke/combo-booklet/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "b5bc8a250eef3b4919dc68e532777b4bcf0030a541ef93830e577a6f91927973"
+  },
+  {
+   "f": "web/stykke/combo-booklet/index.html",
+   "sha256": "07bfd934ab62a3e7052fa11cdd0d61ad24b6aca5fd1777e15e2d022b1c92a17f"
+  },
+  {
+   "f": "web/stykke/combo-booklet/index.txt",
+   "sha256": "9411896672f863c456440ab7595457bb657ed96d0162199058e82c56e1d8a3f7"
+  },
+  {
+   "f": "web/stykke/jeans-sort-denim/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/jeans-sort-denim/__next._tree.txt",
+   "sha256": "bad202ea39f7d28621eb8998315f70bcecf0833dfac5e94c401be3df0e94e2d0"
+  },
+  {
+   "f": "web/stykke/jeans-sort-denim/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "474ebc32f463250753d1742e91f123522f7c67bbfaebe5d9b7e7388ccc42d1b9"
+  },
+  {
+   "f": "web/stykke/jeans-sort-denim/index.html",
+   "sha256": "bbaf95dc680a28413a2379977159d914c9b02879d467e29623e0bf043ad8ae46"
+  },
+  {
+   "f": "web/stykke/jeans-sort-denim/index.txt",
+   "sha256": "76643b4f8e09a1e3ed71ca3f239bafb1f639d29d1df8229a62ddda9e11e43b7c"
+  },
+  {
+   "f": "web/stykke/lighter/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/lighter/__next._tree.txt",
+   "sha256": "d6d320bacdbd561170cea7bf06e65acaf501b4dc9b89d2ba34ff58a5bdbff911"
+  },
+  {
+   "f": "web/stykke/lighter/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "c09bb91880224d553d643ebc860449f8d95b2715f4413edcde207f06410c8821"
+  },
+  {
+   "f": "web/stykke/lighter/index.html",
+   "sha256": "5e881923d8c0ede08569cc2507a1c6f85865b4edd120d3e7362ce2ea076a04ac"
+  },
+  {
+   "f": "web/stykke/lighter/index.txt",
+   "sha256": "e72416c21923ae3ac93908d20d48f08320ab05f9cbaf4abe34815c64d94d5215"
+  },
+  {
+   "f": "web/stykke/mixer-bakke/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/mixer-bakke/__next._tree.txt",
+   "sha256": "3d4166f556189026854a84abc1fdc35cc454eb0727848ec575f5527ff86d09b5"
+  },
+  {
+   "f": "web/stykke/mixer-bakke/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "f57f7ad4fa762c0dc0bc8a34f52e6b9d914bdecbda32bd1782866abefb7e7283"
+  },
+  {
+   "f": "web/stykke/mixer-bakke/index.html",
+   "sha256": "e1587df11d58fd804a9d2eb74dd35570330ddfb201f666e6f68bf9a2356b7ec2"
+  },
+  {
+   "f": "web/stykke/mixer-bakke/index.txt",
+   "sha256": "ce57552e8e80970b94f0246cf8dce128c7f065ca5f962e6bd8002e53dd11d3f0"
+  },
+  {
+   "f": "web/stykke/paper-trio/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/paper-trio/__next._tree.txt",
+   "sha256": "3657bca6700bdd597c07db31e23b7851b6f55b4017336eb78f1d90707602472b"
+  },
+  {
+   "f": "web/stykke/paper-trio/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "c02fbbc9491cd21055aed2913a8a24a262243e720a31cde33e8528f99626233d"
+  },
+  {
+   "f": "web/stykke/paper-trio/index.html",
+   "sha256": "700dde7bebfbbe38d2b838e02a6c0eb427b66a4bb838856fe453c4941c0cf16c"
+  },
+  {
+   "f": "web/stykke/paper-trio/index.txt",
+   "sha256": "e488864ab560fcf16802d46eeb2912ed00d917fed2c8276db22812250a372e4f"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-hvid/__next._tree.txt",
+   "sha256": "ee58794679ce5da1eec7f4dce569900fb927ed2bfd7af3169a47ce932ea044fc"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "d470365a58cb4d1c67c290b9343bd70e688c779d38389b7ace938f9cbe3615cd"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-hvid/index.html",
+   "sha256": "e57c82d0683666bc248de783d438f773773186c97487a68b3b1dc6fff7115cd0"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-hvid/index.txt",
+   "sha256": "e3817c937083f5174cd8fdd968a035b6ee913fb3d3903dc783fcd09a06e5b34a"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-sort/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-sort/__next._tree.txt",
+   "sha256": "abcd710de5999ed55b76b91d84b2752ddd5e86c934cae858a9d5766dd53f5556"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "a4d7505b957d2b526599b6b3cfea6a40ffdde5ef4c631808780f73b9d16a05da"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-sort/index.html",
+   "sha256": "a34ea094b8b2247a510e4135b1ecbb44ddd39bb1b6938a6b6992620b2b51d0eb"
+  },
+  {
+   "f": "web/stykke/piggy-back-tee-sort/index.txt",
+   "sha256": "a9d8b920d3752d7a6bb792b3ae106f794246a09ced2af735548fbfe3205dd6a6"
+  },
+  {
+   "f": "web/stykke/real-recognize-real-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/real-recognize-real-tee-hvid/__next._tree.txt",
+   "sha256": "d2bd63ac79a32f8ec15ada8d30dc5d45af3865a45a58757887e447b963580ef0"
+  },
+  {
+   "f": "web/stykke/real-recognize-real-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "a89ae433966b91d2ab119353c58ba220ba4ba762875a653039d40d851600b4a8"
+  },
+  {
+   "f": "web/stykke/real-recognize-real-tee-hvid/index.html",
+   "sha256": "93e6d62033fdb5bf4c44995cff92f7369f80199ad54f6605c4360d6dfb8e5202"
+  },
+  {
+   "f": "web/stykke/real-recognize-real-tee-hvid/index.txt",
+   "sha256": "d65cadd42e3305f7e7c5cdff82ad565d6eedb8d15a996f65d5ce759e5eaf4071"
+  },
+  {
+   "f": "web/stykke/same-shit-different-corner-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/same-shit-different-corner-tee-hvid/__next._tree.txt",
+   "sha256": "ffde397da81b3fbbd5a72dc5032fd28433cdda37ebf797ba4baaa4b201725258"
+  },
+  {
+   "f": "web/stykke/same-shit-different-corner-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "89dd2e2e884c3368c4ebc9c36c4db0d072bba08e90040750a9e92cb048058147"
+  },
+  {
+   "f": "web/stykke/same-shit-different-corner-tee-hvid/index.html",
+   "sha256": "ed4e12a44bb1a268852338d1c393678e8127c54cd58951b040dcffa0cf48c5bf"
+  },
+  {
+   "f": "web/stykke/same-shit-different-corner-tee-hvid/index.txt",
+   "sha256": "db9ac80be3b75f8a10c3cb2a40de6081f72b4d1f997c73638f5600484ddd0ed6"
+  },
+  {
+   "f": "web/stykke/sticker-pakke/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/sticker-pakke/__next._tree.txt",
+   "sha256": "d74d59e2555f15156a3848b6ffec5c797c92faf84089199940e0e80e77817c88"
+  },
+  {
+   "f": "web/stykke/sticker-pakke/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "cb5a99583ce2e3a806246c4476a322bb175063593c65be9e4cc2bdca7ea8d437"
+  },
+  {
+   "f": "web/stykke/sticker-pakke/index.html",
+   "sha256": "771d3bc2acf03e46850b8317c41d4c6fe5bf2c9f00a49f5e5a92baece61c9118"
+  },
+  {
+   "f": "web/stykke/sticker-pakke/index.txt",
+   "sha256": "d7a85285676e9fbbd42ba48e10e5c4452ab53afaf1cdcfca7a0fceecc7c715ae"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-graa/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-graa/__next._tree.txt",
+   "sha256": "3aa05886a20b5e30fe7d487f72e361439b3de35fc8f7268bd47ea3539c2a3761"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-graa/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "6f5faffcfb2291e174a60d1cb79ab68d49467bda9075c7b58e08bb189af62f32"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-graa/index.html",
+   "sha256": "e285c9c4ea270d7119378bda3808a93d2eb25bd4705779a9259703defdcf9a84"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-graa/index.txt",
+   "sha256": "343342ac66d556aaf9e2ba1d1544d677a0b478452a096dcc63ba3347d08be322"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-lilla/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-lilla/__next._tree.txt",
+   "sha256": "46f9a45d3136859082356682b6caafcc2ec096e19332f4b8546129b96c58bb83"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-lilla/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "8aeace4386f347a0da623f88c0e75b8f73b884f210f6eee81f42fd9962a0f3a0"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-lilla/index.html",
+   "sha256": "875d1bbdd73145b0fa500f9dd6a03a5d2b7b30f9ca553b53afdf2e3195377da9"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-lilla/index.txt",
+   "sha256": "4cdafc11b6d879bc4a232e5afe252435e241c5ab97365f0af5e14398ca3d930e"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-orange/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-orange/__next._tree.txt",
+   "sha256": "d420fb502834e6866aee7a8070995315688a57d0c703d82223b60c7fb35660ca"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-orange/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "0fbaf3603eca68a89fd8933e3cc9a71b50e7b173487996fa78b408942df09d37"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-orange/index.html",
+   "sha256": "69381d1c43240abe06ef1b0b72e977bd9f84e58d8247f10db21c70b8a76ddd00"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-orange/index.txt",
+   "sha256": "ff0a2a86fc108df756a85356e118dc811d0e4fbd2365eeee2a02f479b160e814"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-roed/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-roed/__next._tree.txt",
+   "sha256": "506a63ebb084b14f9ea235534d14a63faf7fdb444736f795cee869795ec545ce"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-roed/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "965da3eb1b069b402d5cc91a78e1e06a21735ee1eb1b2d42f7ef33d0e10911bf"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-roed/index.html",
+   "sha256": "e508d45a9f66f147de258a775229137c5da18a51733025c84265455e7ce9d040"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-moerk-roed/index.txt",
+   "sha256": "661dd1d235f5e5de8c026aa5cbf84635577390cc08ade874c5b77eeeb559bb69"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-sort/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-sort/__next._tree.txt",
+   "sha256": "7038d58e7129a1af74f928f9936ea3ef19c9f2a39f5e74887b69b20df95874e9"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-sort/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "4d04b55a65d98dd76c29dc8470d2bde4f16eefd1fb4787cdec2b514ca03fafe4"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-sort/index.html",
+   "sha256": "8edc78c8f78fb686b5b56e43e0d84c5eb8ef512af1ae771d9ea77238c9abb09c"
+  },
+  {
+   "f": "web/stykke/traphouse-hoodie-sort/index.txt",
+   "sha256": "00a13c59f3410a75cc1bafeb211411fec26a8da402d34abd06470802459cc67c"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-graa/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-graa/__next._tree.txt",
+   "sha256": "25296cb1b71d499ba35b51da3d98f94be41d2fe6dfe8f8c5d6b3f6e050e92389"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-graa/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "a326a8facb66241e1dbab52352a1e80d59a8133d6388e274c28e2f22f3aa29a4"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-graa/index.html",
+   "sha256": "1dc4244ad6f34dbf16ab48b3c78d5a75489ab18e35b23f7b35700e56bb1de63c"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-graa/index.txt",
+   "sha256": "d6acb4031113c27f0aad06b059c773b7521148a5229e9520b74c0d1fcf64f6d3"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-hvid/__next._tree.txt",
+   "sha256": "0b3b6167f85fae70721514adc1036b4af213fd6e2901518811abb41ee6b9b1f3"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "90c5285523ca21c46e532cef4d0b50b36821f2af429e0d119888b211359433f2"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-hvid/index.html",
+   "sha256": "02af498ffedfe45a1a08b601203104ec9907490f87e25f0facef0f7d7055feae"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-hvid/index.txt",
+   "sha256": "28720caa38583c48833dcf011adcba34ae5a73a43799ee3138dd5ce9558846ff"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-sort/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-sort/__next._tree.txt",
+   "sha256": "a388621c8a3d24d1229012755e5bf25443870455c4eabf7e2451d250abd8f5b4"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "b8fae843d768a1c91367ec477aee4f1db14dfc91b4b090299914845a3a39486f"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-sort/index.html",
+   "sha256": "c658da92e1541fafe93e2b22de2203f86ced3ea1a4d7a4e45e49c719f2ba981f"
+  },
+  {
+   "f": "web/stykke/traphouse-tee-sort/index.txt",
+   "sha256": "731f7efc89b1673243df1192f614e0ed23d0ba34656e952fc28fca4c22b57f19"
+  },
+  {
+   "f": "web/stykke/well-paid-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/well-paid-tee-hvid/__next._tree.txt",
+   "sha256": "763955529d59b16eeebf699d973779b1421317a92a395af7a6201f2f14ee26f1"
+  },
+  {
+   "f": "web/stykke/well-paid-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "1f12f840fb692ff0231af18dbdc7f414adafbdaf71f443c08f74c45735d44d6d"
+  },
+  {
+   "f": "web/stykke/well-paid-tee-hvid/index.html",
+   "sha256": "27a7d4e41958fc4a08755e9eac593d89d5e221102434d80e98d8d4ad6ef6e60b"
+  },
+  {
+   "f": "web/stykke/well-paid-tee-hvid/index.txt",
+   "sha256": "cb2980265c9b6fd71d5a7b164bcb837eb88315125a7fb9af9f443dc74e316835"
+  },
+  {
+   "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next._index.txt",
+   "sha256": "8841e657306b0654881d49848196e6722ebe921977c5947e2a5b7386966fd084"
+  },
+  {
+   "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next._tree.txt",
+   "sha256": "5a5930236e534bdde179a8eff9cac8620636d8a9f664b6e1f13a881c1b4afcb7"
+  },
+  {
+   "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
+   "sha256": "99e9c62d3e8f93b05490f73bddb18da06f15ca1fa8e293ab055fecad523e5461"
+  },
+  {
+   "f": "web/stykke/you-havent-seen-shit-tee-hvid/index.html",
+   "sha256": "0b08a0e9e74039130bdc7ce1d95143bbb5ef14a01eb61afda85c222a4e580e90"
+  },
+  {
+   "f": "web/stykke/you-havent-seen-shit-tee-hvid/index.txt",
+   "sha256": "11428b90d319ad7c6122dc8e7b4ded3971623108da993e9c25eba1f8393a4c83"
+  }
+ ]
+}

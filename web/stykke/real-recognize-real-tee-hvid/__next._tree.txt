@@ -1,0 +1,6 @@
+:HL["/sa-a-9f776d07/web/_next/static/chunks/0wxpcur415rdc.css","style"]
+:HL["/sa-a-9f776d07/web/assets/mascot/vogter-600.png","image",{"imageSrcSet":"/sa-a-9f776d07/web/assets/mascot/vogter-600.png 371w, /sa-a-9f776d07/web/assets/mascot/vogter-1200.png 743w","imageSizes":"(max-width: 720px) 50vw, 260px"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"real-recognize-real-tee-hvid","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"stykke","h":262208,"c":"$Q2"}]]
+0:{"b":"lTwDF4ojZZiuPA4MzAj4p","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

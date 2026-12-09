@@ -1,0 +1,19 @@
+/* SA's værtsfil for MASCOT-rummet: kun sort/hvid, ingen egne bevægelser. Figuren røres ikke her. */
+html,
+body {
+  margin: 0;
+  background: #000000;
+  color: #FFFFFF;
+}
+body {
+  min-height: 100%;
+}
+sa-mascot {
+  display: block;
+}
+.rum-uden-js {
+  margin: 0;
+  padding: 24px;
+  font: 600 14px/1.4 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+}
