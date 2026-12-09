@@ -2,4 +2,4 @@
 :HL["/sa-a-9f776d07/web/assets/mascot/vogter-600.png","image",{"imageSrcSet":"/sa-a-9f776d07/web/assets/mascot/vogter-600.png 371w, /sa-a-9f776d07/web/assets/mascot/vogter-1200.png 743w","imageSizes":"(max-width: 720px) 50vw, 260px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"laesesal","h":64,"c":"$Q2"}]]
-0:{"b":"lTwDF4ojZZiuPA4MzAj4p","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"KoYbNV-ICEAjHzpoDNEaA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

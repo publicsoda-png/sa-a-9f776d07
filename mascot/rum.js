@@ -9,6 +9,11 @@
  * Rækkefølge (vigtig): IndexedDB spærres → elementet oprettes med sound/skin/lang FØR define → vendoren importeres
  * (define) → elementet opgraderes → configure (eget lager, features, trustedOrigins) → først derefter i DOM'en (boot).
  * Vendor-filerne ændres aldrig; skjul sker kun med `display: none` i elementets åbne shadow root.
+ *
+ * #27 (Frederiks ja 09-12-2026): figuren vises i ren sort/hvid fra SA's AFLEDTE ark (asset-base ./sh/, se
+ * apps/web/mascot-vaert/sh/KILDE.md; tærskel, samme pixels). Mock og demo tænder minispil, quest 'safe', ✦/BOND og
+ * level-rum via Config.mascot.features (f=); lyd forbliver fra. Uden f= er alt stadig slukket (sa-core, B4).
+ * Intet fra rummet går til kontoen (M1); rummet får aldrig konto, level eller køb (M2) — level-rummet er derfor altid gæstens.
  */
 
 const PRAEFIKS_ROD = 'sa-arkiv-mascot:';
@@ -18,6 +23,13 @@ const NAV = { drops: '/aabning', product: '/kollektion', account: '/kort' };
 /** M1: de eneste hændelser, værten sender videre. */
 const UD = ['mascot:ready', 'mascot:resize', 'mascot:error', 'mascot:request-navigate'];
 const FORBUDT_TEKST = /✦|\bBOND\b|\bPOINT/;
+/** SA's level-stige (indeks 1–4) til level-rummets tavle; kun navne, ingen konto (kontrakt 1.1 `levels`). */
+const LEVELS = [
+  { index: 1, name: 'VISITOR' },
+  { index: 2, name: 'READER' },
+  { index: 3, name: 'KEEPER' },
+  { index: 4, name: 'KEY HOLDER', invitationOnly: true },
+];
 
 const q = new URLSearchParams(location.search);
 const ns = /^[a-z0-9][a-z0-9-]{0,39}$/.test(q.get('ns') || '') ? q.get('ns') : 'web';
@@ -81,6 +93,8 @@ const el = document.createElement('sa-mascot');
 el.setAttribute('sound', 'off');
 el.setAttribute('skin', 'legacy');
 el.setAttribute('lang', 'da');
+// #27: figurens ark i ren sort/hvid (SA-afledte, ikke vendor-patch). Resten af assets er vendorens uændrede kopi.
+el.setAttribute('asset-base', new URL('./sh/', location.href).href);
 
 /* ---------- 3. Skjul (M3/M4/B4): kun display:none i den åbne shadow root ---------- */
 function regler() {
@@ -98,8 +112,9 @@ function regler() {
     '.overlay, .modal { background: #000000 !important; }', // 72–82 % sort lag
     '.night { display: none !important; }', // nat-lag i 55 % sort over figuren
   ];
-  // Level-rummet tegnes med 55 % opacitet; det hører til level_rooms (B4: slukket).
+  // Level-rummet tegnes med 55 % opacitet; slukket skjules det, tændt tegnes det helt hvidt (ingen grå).
   if (!dele.level_rooms) r.push('.room { display: none !important; }');
+  else r.push('.room { opacity: 1 !important; }');
   if (!dele.counters) r.push('[data-ui="bond"], [data-ui="coins"], [data-act="archive"] { display: none !important; }');
   if (!dele.sound) r.push('[data-act="sound"] { display: none !important; }');
   if (!dele.minigames) r.push('[data-act="play"] { display: none !important; }');
@@ -207,6 +222,9 @@ async function start() {
       brain: { endpoint: null },
       features: vendorFeatures(),
       trustedOrigins: [EGEN],
+      // Kontrakt 1.1 (level-rum): kun når level_rooms er tændt. Gæstens rettigheder uden kundedata og uden sig;
+      // rummet får aldrig konto, level eller køb (M2), så det er altid THE STREET. Unlock-tabellen er pladsholdere.
+      ...(dele.level_rooms ? { levels: LEVELS, entitlements: { v: 1, issuedAt: null, level: { index: 0, name: '', peakIndex: 0 }, pieces: [], openings: [] } } : {}),
     });
     document.getElementById('rum').appendChild(el);
   } catch {
