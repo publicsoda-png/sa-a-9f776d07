@@ -17,3 +17,7 @@ sa-mascot {
   font: 600 14px/1.4 system-ui, sans-serif;
   letter-spacing: 0.04em;
 }
+/* F9.2: i en ramme har siden omkring demo-linjen; rummets egen skjules (rum-forud.js). */
+[data-indlejret] [data-demo-banner] {
+  display: none;
+}
