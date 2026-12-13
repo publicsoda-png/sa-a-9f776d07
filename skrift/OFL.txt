@@ -1,5 +1,19 @@
-Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)
+League Gothic (ttf/LeagueGothic-Regular.ttf, woff2/LeagueGothic-Regular.woff2; statisk instans wdth=100 af den variable fil):
+Copyright 2020 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)
+
+Montserrat (ttf/Montserrat_400Regular.ttf, ttf/Montserrat_500Medium.ttf og woff2-subsets):
 Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+Affigere (kilde/Affigere-Regular.otf = uændret original; ttf/AffigereSA-Regular.otf + woff2 = afledt udgave "Affigere SA"):
+2022 ESAD Valence (X Cicéro): Romain Laurent, Daphné Lejeune, Alexandre D'Hubert.
+Kilde: https://xcicero.esad-gv.net/page/affigere/XCicero_Affigere.zip (hentet 13-12-2026).
+sha256 for originalen: e4f2045aaa0f08a887f686b7fd456c7d67c4ada153103d46f61c676c6932c87a
+Licens ifølge sitets forside (https://xcicero.esad-gv.net), ordret: "Les caractères listés sur ce site sont disponibles
+au téléchargement 'tels quels' (aux formats .otf, .woff et .woff2) sous licence libre (SIL Open Font License) sur leurs
+pages respectives." Affigere står på listen. Fontfilen selv indeholder ingen licensstreng.
+Ændret 2026 (scripts/font-affigere-sa.py): familienavn "Affigere SA" (navne-id 1, 3, 4, 6, 16), navne-id 0 og 13;
+fire nye tegn Ø, Å, ø, å sammensat af fontens egne glyffer (O/o + affint transformeret slash; A/a + degree skaleret 0,6).
+Alle oprindelige glyffer er uændrede. Afledningen udgives under samme licens.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
