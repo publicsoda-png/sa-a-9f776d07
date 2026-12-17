@@ -1,6 +1,6 @@
-:HL["/sa-a-9f776d07/web/_next/static/chunks/2zwgxeomf5_zh.css","style"]
+:HL["/sa-a-9f776d07/web/_next/static/chunks/0vej8ibli7n8q.css","style"]
 :HL["/sa-a-9f776d07/web/assets/mascot/vogter-600.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"same-shit-different-corner-tee-hvid","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"stykke","h":262208,"c":"$Q2"}]]
-0:{"b":"vVuGyGrvyyJkPG6moAQfD","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"bgT_7mxF4HuaSFK2ZLYPr","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
