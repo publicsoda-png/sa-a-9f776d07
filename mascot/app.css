@@ -1,12 +1,12 @@
 /* MASCOGOTCHI i tusch. Blæk = masker farvet med --b, så hele fladen kan skifte til hvidt på sort uden nye billeder.
    Kun flytning, skalering og toning bevæger sig. */
-@font-face{font-family:"SA Tusch";src:url(SATusch.woff2) format("woff2");font-display:block}
+@font-face{font-family:"SA Tryk";src:url(SATryk-Regular.woff2) format("woff2");font-display:block}
 :root{--b:#000;--g:#fff;--ind:cubic-bezier(.2,0,0,1);--ud:cubic-bezier(.4,0,1,1)}
 .sort,.nat{--b:#fff;--g:#000}
 *{box-sizing:border-box;margin:0;min-width:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{height:100%;overflow:hidden;background:#fff}
-body{font:400 17px/1.15 "SA Tusch",sans-serif;text-transform:uppercase;letter-spacing:.02em;-webkit-user-select:none;user-select:none;touch-action:manipulation;overscroll-behavior:none}
+body{font:400 17px/1.15 "SA Tryk",sans-serif;text-transform:uppercase;letter-spacing:.02em;-webkit-user-select:none;user-select:none;touch-action:manipulation;overscroll-behavior:none}
 button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;position:relative}
 button:focus-visible,textarea:focus-visible{outline:3px solid var(--b);outline-offset:1px;border-radius:12px}
 #app,#ark,#spil{color:var(--b);background:var(--g) url(a/papir.webp) 0 0/320px}

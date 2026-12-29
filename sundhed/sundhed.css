@@ -1,0 +1,50 @@
+@font-face{font-family:"Londrina Solid";font-weight:300;src:url(LondrinaSolid-300.woff2) format("woff2")}
+@font-face{font-family:"Londrina Solid";font-weight:400;src:url(LondrinaSolid-400.woff2) format("woff2")}
+@font-face{font-family:"Londrina Solid";font-weight:900;src:url(LondrinaSolid-900.woff2) format("woff2")}
+*{box-sizing:border-box;min-width:0}
+body{color-scheme:light;margin:0;background:#fff;color:#000;font:300 17px/1.3 "Londrina Solid","Trebuchet MS",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+h1,h2,h3,p{margin:0;font-weight:900}p{font-weight:300;text-wrap:pretty}.fund,.midt,.slut,.dipl p{text-wrap:balance}b{font-weight:400}i,em{font-style:normal}
+svg{display:block;overflow:visible;fill:#000;flex:none}svg text{font-family:"Londrina Solid","Trebuchet MS",sans-serif;font-weight:300;fill:#000}.mg text{font-weight:400}
+[data-r]{position:relative}.rm{position:absolute;inset:0;pointer-events:none;z-index:0}[data-r]>:not(.rm){position:relative;z-index:1}
+html,body{height:100%}
+.tlf{position:relative;width:100%;height:100%;max-width:500px;margin:0 auto;overflow:hidden;background:#fff}
+.skaerm{position:absolute;inset:0}
+.side{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;background:#fff;padding:56px 20px 118px;z-index:1;scrollbar-width:none;overscroll-behavior:contain}.side::-webkit-scrollbar{display:none}
+.side h1{font-size:36px;line-height:41px;padding-top:6px;margin-bottom:24px}
+.toning{position:absolute;left:0;top:0}.s-oversigt{padding-top:98px}.s-oversigt h1{margin-bottom:34px}.rt .stp{margin:0 0 0 auto;align-self:center}.profil{position:absolute;right:10px;top:93px;background:#fff;border-radius:50%}.maal:has(.mo){min-height:148px}.maal .mo{margin:-22px 0 0}
+.kort{display:block;width:100%;margin-bottom:20px;padding:16px;background:#fff}
+.sek{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;margin-bottom:0;min-height:46px}.sek h2{font-size:23px;line-height:26px}.link{font-weight:400;font-size:18px;min-height:44px;margin:-9px 0;padding:0 2px}
+.status .sh{display:flex;align-items:center;justify-content:space-between;margin:-16px -4px 14px 0;height:46px;font-size:14px;text-transform:uppercase;letter-spacing:.03em}.luk{width:26px;height:26px;display:grid;place-items:center}.luk::after{content:"";position:absolute;inset:-9px}
+.kort b{font-size:19px;line-height:1.15}.kort p{font-size:18px;line-height:1.28;margin-top:3px}
+.pille{display:inline-block;height:32px;padding:0 14px;margin-top:12px;font-weight:400;font-size:17px;line-height:32px;white-space:nowrap}g[data-liv]{transform-box:fill-box}
+.maal{min-height:132px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.maal .top{display:flex;align-items:center;gap:7px;width:100%}.maal .top b{font-weight:400;font-size:19px;flex:1}
+.bund{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;width:100%}.tal b{font-size:32px;line-height:1;white-space:nowrap}.tal i{font-size:18px;white-space:nowrap}.tal em{display:block;font-size:17px;line-height:1.2;margin-top:4px}
+.stor .smaa{margin:0}.lav{min-height:0}
+.stp{display:inline-block;font-weight:400;font-size:14.5px;line-height:1;text-transform:uppercase;letter-spacing:.04em;padding:6px 8px 5px;transform:rotate(-3deg);white-space:nowrap;margin-right:4px}
+.kort:has(>.raek),.liste{padding:0}.raek{display:flex;align-items:center;width:100%;min-height:54px;padding:6px 18px 6px 18px;gap:15px;font-size:19px}.raek .n{flex:1;font-weight:400}.raek .v{font-size:18px;text-align:right}.raek strong{font-weight:900;font-size:26px}.u .raek{padding-left:16px}
+.rt{display:flex;align-items:baseline;gap:8px;padding:12px 16px;min-height:62px}.rt b{font-size:32px;line-height:1.1}.rt i{font-size:19px}
+.ind{display:flex;gap:18px}.fod{font-size:16px;line-height:1.25;padding:0 16px;margin:-10px 0 20px}.midt{text-align:center;margin-top:14px}.slut{text-align:center;font-size:17px;margin-top:26px}
+.nav{position:sticky;top:-56px;margin:-9px -4px 14px;height:44px;display:flex;align-items:center;justify-content:center;z-index:5}.nav b{font-weight:400;font-size:20px}.nav{top:-9px;background:#fff}.rund{position:absolute!important;left:0;width:44px;height:44px;display:grid;place-items:center;background:#fff;border-radius:50%}.rund.h{left:auto;right:0}
+.seg{display:flex;height:32px;margin:0 -4px 18px;padding:4px}.seg button{flex:1;text-align:center;font-weight:400;font-size:17px;line-height:24px;border-radius:12px;position:relative}.seg button::after{content:"";position:absolute;inset:-10px 0}.seg [aria-pressed=true]{background:#000;color:#fff}
+.stort{display:flex;align-items:baseline;gap:7px;margin:0 -4px;flex-wrap:wrap}.stort b{font-size:38px;line-height:1.05}.stort i{font-size:19px;flex:1}.dato{font-size:18px;margin:2px -4px 14px}
+.graf{margin:0 -20px 18px}.graf.stor .mo{grid-area:1/1}.graf.stor .mo{opacity:0;animation:boble 1.2s steps(1) infinite}.graf.stor .mo:nth-child(2){animation-delay:-.8s}.graf.stor .mo:nth-child(3){animation-delay:-.4s}.graf.stor{width:calc(100% + 40px);margin:20px 0 22px;height:252px;display:grid;place-items:center}
+.tekst svg{margin-bottom:12px}.dipl{text-align:center;padding:22px 26px 20px}.dipl svg:not(.rm){margin:0 auto 8px}.dipl h3{font-size:30px;line-height:1.1}.dipl p{margin-top:6px}.dipl svg:last-child{margin:12px auto 0}
+.under{font-size:19px;margin:-20px 0 8px}
+.lunger{display:grid;margin:4px auto 0;width:max-content}.lunger svg{grid-area:1/1;opacity:0;animation:boble .9s steps(1) infinite}.l1{animation-delay:-.6s!important}.l2{animation-delay:-.3s!important}@keyframes boble{0%{opacity:1}33.4%,100%{opacity:0}}
+.lunger{animation:aand 3.6s steps(8) infinite alternate}@keyframes aand{from{transform:none}to{transform:scale(1.03)}}
+.lunger .roeg{opacity:1;animation:none;align-self:start}
+.fund{text-align:center;font-weight:400;font-size:19px;min-height:50px;margin:10px auto 14px;max-width:300px}
+.kontor{margin:0 0 22px;display:grid;place-items:center}.kontor svg{max-width:none}.kontor [data-ting]{cursor:pointer}
+.bred{display:grid;place-items:center;width:100%;height:48px;font-weight:400;font-size:19px}
+.tab{position:absolute;left:0;right:0;bottom:20px;z-index:4;display:flex;justify-content:space-between;padding:0 21px;pointer-events:none}.tab>*{pointer-events:auto;background:#fff;border-radius:31px;outline:4px solid #fff}
+.fp{display:flex;width:188px;height:62px;padding:6px}.fp button{flex:1;display:grid;justify-items:center;align-content:center;font-size:15px;line-height:1;gap:1px;border-radius:25px}.fp .ik{width:27px;height:27px}.fp [aria-pressed=true],.soeg[aria-pressed=true]{background:#000;color:#fff}.tab [aria-pressed=true] .ik{fill:#fff}
+.soeg{width:62px;height:62px;display:grid;place-items:center}
+.dialog{position:absolute;inset:0;background:#fff;z-index:9;display:grid;place-items:center;padding:30px}.dialog .boks{z-index:1}.skilt{position:absolute;right:26px;top:58px}.dialog[hidden]{display:none}.boks:focus{outline:0}.boks>svg:not(.rm){margin:0 auto 14px}.bred+.sek{margin-top:14px}.boks{background:#fff;border-radius:30px;padding:24px 22px 18px;width:100%;max-width:310px}.boks b{font-size:21px;font-weight:900}.boks p{font-size:19px;margin:6px 0 18px}
+:focus-visible,.tab :focus-visible{outline:2.5px solid #000;outline-offset:3px;border-radius:14px}
+@media(max-width:350px){.side{padding-left:16px;padding-right:16px}.nav,.seg,.stort,.dato{margin-left:0;margin-right:0}.graf{margin-left:-16px;margin-right:-16px}.tal b{font-size:29px}.kontor{margin-left:-31px;margin-right:-31px}.tab{padding:0 16px}.stor .bund{gap:0}}
+@media(prefers-reduced-motion:reduce){.lunger,.lunger svg,.graf.stor .mo{animation:none!important}.l0,.graf.stor .mo:first-child{opacity:1!important}.kon span{transition:none}}
+/* i appen: topbjælken står over rammen, så Apples plads til uret øverst udgår */
+.side{padding-top:14px}.s-oversigt{padding-top:90px}.profil{top:85px}.skilt{top:16px}.nav{top:0}
+
+[data-demo-banner]{height:28px;font:700 11px/28px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-align:center;overflow:hidden}.tlf{height:calc(100% - 28px)}

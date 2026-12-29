@@ -4,6 +4,11 @@ Copyright 2020 The League Gothic Project Authors (https://github.com/theleagueof
 Montserrat (ttf/Montserrat_400Regular.ttf, ttf/Montserrat_500Medium.ttf og woff2-subsets):
 Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
 
+SA Tryk (ttf/SATryk-Regular.ttf, ttf/SATryk-Black.ttf og woff2/): afledt af Londrina Solid Regular og Black.
+Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name "Londrina Solid"
+Ændret 2026 (scripts/font-sa-tryk.py): nyt navn på grund af det reserverede navn, samt skala og linjemål. Glyfferne er uændrede.
+Afledningen udgives under samme licens.
+
 Affigere (kilde/Affigere-Regular.otf = uændret original; ttf/AffigereSA-Regular.otf + woff2 = afledt udgave "Affigere SA"):
 2022 ESAD Valence (X Cicéro): Romain Laurent, Daphné Lejeune, Alexandre D'Hubert.
 Kilde: https://xcicero.esad-gv.net/page/affigere/XCicero_Affigere.zip (hentet 13-12-2026).
