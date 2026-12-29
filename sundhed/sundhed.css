@@ -17,7 +17,7 @@ html,body{height:100%}
 .sek{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;margin-bottom:0;min-height:46px}.sek h2{font-size:23px;line-height:26px}.link{font-weight:400;font-size:18px;min-height:44px;margin:-9px 0;padding:0 2px}
 .status .sh{display:flex;align-items:center;justify-content:space-between;margin:-16px -4px 14px 0;height:46px;font-size:14px;text-transform:uppercase;letter-spacing:.03em}.luk{width:26px;height:26px;display:grid;place-items:center}.luk::after{content:"";position:absolute;inset:-9px}
 .kort b{font-size:19px;line-height:1.15}.kort p{font-size:18px;line-height:1.28;margin-top:3px}
-.pille{display:inline-block;height:32px;padding:0 14px;margin-top:12px;font-weight:400;font-size:17px;line-height:32px;white-space:nowrap}g[data-liv]{transform-box:fill-box}
+.pille{display:inline-block;height:32px;padding:0 14px;margin-top:12px;font-weight:400;font-size:17px;line-height:32px;white-space:nowrap}g[data-liv],g[data-del]{transform-box:fill-box}.nav::before{content:'';position:absolute;left:-20px;right:-20px;bottom:calc(100% - 3px);height:63px;background:#fff;z-index:-1}.s-oversigt .mini{top:-42px}.mini{position:sticky;top:0;height:0;z-index:5}.mini>div{position:absolute;left:-20px;right:-20px;top:-56px;height:96px;padding-top:52px;display:grid;place-items:center;background:#fff;visibility:hidden}.mini>.paa{visibility:visible}.mini b{font-weight:400;font-size:20px}@media(max-width:350px){.mini>div{left:-16px;right:-16px}}.mini svg{position:absolute;left:0;bottom:-3px}.ikke{position:relative;display:inline-block}.ikke svg{position:absolute;left:0;top:100%;margin-top:-4px}[data-nul]{display:inline-block}.stort b,.rt b{position:relative}.stort .ud,.rt .ud{position:absolute;left:-5px;top:0;z-index:1}.side.ud{pointer-events:none}.side{overscroll-behavior-y:none}.seg [aria-pressed=true],.fp [aria-pressed=true]{z-index:1}.fp button{position:relative}.kontor svg{touch-action:pan-y}
 .maal{min-height:132px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.maal .top{display:flex;align-items:center;gap:7px;width:100%}.maal .top b{font-weight:400;font-size:19px;flex:1}
 .bund{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;width:100%}.tal b{font-size:32px;line-height:1;white-space:nowrap}.tal i{font-size:18px;white-space:nowrap}.tal em{display:block;font-size:17px;line-height:1.2;margin-top:4px}
 .stor .smaa{margin:0}.lav{min-height:0}
@@ -33,7 +33,7 @@ html,body{height:100%}
 .under{font-size:19px;margin:-20px 0 8px}
 .lunger{display:grid;margin:4px auto 0;width:max-content}.lunger svg{grid-area:1/1;opacity:0;animation:boble .9s steps(1) infinite}.l1{animation-delay:-.6s!important}.l2{animation-delay:-.3s!important}@keyframes boble{0%{opacity:1}33.4%,100%{opacity:0}}
 .lunger{animation:aand 3.6s steps(8) infinite alternate}@keyframes aand{from{transform:none}to{transform:scale(1.03)}}
-.lunger .roeg{opacity:1;animation:none;align-self:start}
+.lunger{position:relative}.lunger .roeg,.lunger .fundet{opacity:1;animation:none;align-self:start}.lunger .fundet{position:absolute}
 .fund{text-align:center;font-weight:400;font-size:19px;min-height:50px;margin:10px auto 14px;max-width:300px}
 .kontor{margin:0 0 22px;display:grid;place-items:center}.kontor svg{max-width:none}.kontor [data-ting]{cursor:pointer}
 .bred{display:grid;place-items:center;width:100%;height:48px;font-weight:400;font-size:19px}

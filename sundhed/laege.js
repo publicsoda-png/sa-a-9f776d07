@@ -46,9 +46,9 @@ const LAEGE = (() => {
     bunke: hvid('M250 172.5L248 164L312 162L313 171.5', 'bog1') + hvid('M252 163L251 155L306 153L307 162', 'bog2'), bog: hvid('M256 154L256 147L300 145L301 153', 'bog3'),
   };
 
-  const RO0 = { fy: 0, sx: 1, sy: 1, hy: 0, hr: 1.5, px: 0, py: 0, laag: 0, kit: 0, papir: 'A', hx: 0, hh: 0, vh: 0, ky: 0, kr: 0, st: 0, di: 0, by: 0, bx: 0, dampy: 0 };
+  const RO0 = { fy: 0, sx: 1, sy: 1, hy: 0, hr: 1.5, px: 0, py: 0, laag: 0, kit: 0, papir: 'A', hx: 0, hh: 0, vh: 0, ky: 0, kr: 0, st: 0, di: 0, by: 0, bx: 0, dampy: 0, qx: 0, qr: 0 };
   const felt = (n, x, y, w, h) => `<rect data-ting="${n}" fill="none" pointer-events="all" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
-  const tegn = vendt => TEGN.svg(350, 250, `<defs>${KLIP}</defs><g data-l="diplom">${FAST.diplom}</g><g data-l="stativ">${FAST.stativ}</g><g clip-path="url(#bagbord)"><g data-l="figur"><g data-l="hoved"><g transform="translate(${HX} ${HY})">${HOVED}<g data-l="pupil">${PUPIL}</g><g data-l="laag"></g></g></g><g data-l="kittel">${kit(0)}</g></g></g>${FAST.bord}<g data-l="vhaand">${haand(103, -1, 'vh')}</g><g data-l="papir">${PAPIR[vendt ? 'B' : 'A']}</g><g data-l="hhaand">${haand(238, 1, 'hh')}</g><g data-l="bunke">${FAST.bunke}<g data-l="bog">${FAST.bog}</g></g><g data-l="kop">${FAST.kop}<g data-l="damp">${DAMP[0]}</g></g>` + felt('laegen', 118, 20, 118, 132) + felt('kop', 26, 124, 66, 54) + felt('diplom', 14, 10, 86, 66) + felt('bog', 246, 132, 74, 44));
+  const tegn = vendt => TEGN.svg(350, 250, `<defs>${KLIP}</defs><g data-l="diplom">${FAST.diplom}</g><g data-l="stativ">${FAST.stativ}</g><g clip-path="url(#bagbord)"><g data-l="figur"><g data-l="hoved"><g transform="translate(${HX} ${HY})">${HOVED}<g data-l="pupil">${PUPIL}</g><g data-l="laag"></g></g></g><g data-l="kittel">${kit(0)}</g></g></g>${FAST.bord}<g data-l="vhaand">${haand(103, -1, 'vh')}</g><g data-l="papir">${PAPIR[vendt ? 'B' : 'A']}</g><g data-l="hhaand">${haand(238, 1, 'hh')}</g><g data-l="bunke">${FAST.bunke}<g data-l="bog">${FAST.bog}</g></g><g data-l="kop">${FAST.kop}<g data-l="damp">${DAMP[0]}</g></g>` + felt('laegen', 118, 20, 118, 132) + felt('kop', 26, 124, 66, 54) + felt('diplom', 14, 10, 86, 66) + felt('bog', 246, 132, 74, 44) + felt('stativ', 264, 30, 54, 100) + felt('papir', 124, 146, 100, 46));
 
   const om = (x, y, a, dx, dy, sx = 1, sy = 1) => `translate(${dx} ${dy})` + (a ? ` rotate(${a} ${x} ${y})` : '') + (sx !== 1 || sy !== 1 ? ` translate(${x} ${y}) scale(${sx} ${sy}) translate(${-x} ${-y})` : '');
   const tilf = (a, b) => a + Math.random() * (b - a), hel = (a, b) => Math.round(tilf(a, b));
@@ -70,14 +70,21 @@ const LAEGE = (() => {
     bog: (n, P) => { const m = P.bx ? 0 : 6; return [[0, { by: -2, bx: m ? 8 : -2, px: 4, py: 2 }], [1, { by: 0, bx: m ? 5 : 1 }], [2, { bx: m }], [12, { px: 0, py: 0 }]]; },
   };
 
+  TING.stativ = () => [[0, { st: 7, px: 4, py: -1 }], [1, { st: -6 }], [2, { st: 4.5 }], [3, { st: -3 }], [4, { st: 1.5 }], [5, { st: 0 }], [13, { px: 0, py: 0 }]];
+  /* papiret er skubbet: han kigger, venter, retter det ind og rammer lidt for langt */
+  const RETUR = q => { const v = Math.sign(q); return [[0, { px: v * 3.5, py: 3 }], [5, { hy: 1, hr: v * 3, hx: v > 0 ? 6 : -4, hh: -4 }], [6, { qx: q * .45, qr: q * .12, hh: 0 }], [7, { qx: -v * 3, qr: -v, hx: -v * 3 }], [10, { qx: 0, qr: 0, hx: 0, hy: 0, hr: 1.5 }], [13, { px: 0, py: 0 }], ...senere(BLINK, 15)]; };
+  const BUND = [[0, { di: 7, st: -4, ky: -3 }], [1, { di: -5, st: 3, ky: 1 }], [2, { di: 4, st: -2, ky: 0 }], [3, { di: -2, st: 1 }], [4, { di: 1, st: 0 }], [5, { di: 0 }]];
+  /* efter hver tredje vending ser han efter, om der er andre på arbejde */
+  const ANDRE = [[10, { px: -4, hr: -3 }], [17, { px: 4, hr: 4 }], [24, { px: 0, hr: 1.5 }]];
+
   let laast = null, moedt = false, vendinger = 0;
   /* sætter dukken i gang i elementet .kontor */
   const start = (rod, vendt) => {
     laast?.(); const L = {}; rod.querySelectorAll('[data-l]').forEach(g => L[g.dataset.l] = g);
     const P = { ...RO0, papir: vendt ? 'B' : 'A' }, set = {}, saet = (n, k, v) => { if (set[n + k] !== v) { set[n + k] = v; k === 'ind' ? L[n].innerHTML = v : L[n].setAttribute(k, v); } };
-    let manus = null, t0 = 0, efter = null, nr = 0, damp = 0, aande = 0, naeste = 40, rolig = 0; const tryk = {};
+    let manus = null, t0 = 0, efter = null, nr = 0, damp = 0, aande = 0, naeste = 40, rolig = 0, rul = 0, bx = 0, by = 0, blik = 0, sidstBund = -99, traek = null; const tryk = {}, klem = (v, a, b) => Math.max(a, Math.min(b, v));
     const vis = () => {
-      saet('figur', 'transform', om(176, 176, 0, 0, P.fy, P.sx, P.sy)); saet('hoved', 'transform', om(176, 140, P.hr, 0, P.hy - aande)); saet('pupil', 'transform', `translate(${P.px} ${P.py})`);
+      saet('figur', 'transform', om(176, 176, rul * .35, 0, P.fy, P.sx, P.sy)); saet('hoved', 'transform', om(176, 140, P.hr, 0, P.hy - aande - rul * .8)); saet('pupil', 'transform', `translate(${klem(P.px + bx, -4.8, 4.8)} ${klem(P.py + by + rul, -3.5, 3.6)})`); saet('papir', 'transform', om(174, 172, P.qr, P.qx, 0));
       saet('laag', 'ind', LAAG[P.laag]); saet('kittel', 'ind', kit(P.kit || aande)); saet('papir', 'ind', PAPIR[P.papir]); saet('hhaand', 'transform', P.hh === 99 ? 'scale(0)' : `translate(${P.hx} ${P.hh})`); saet('vhaand', 'transform', P.vh === 99 ? 'scale(0)' : `translate(0 ${P.vh})`);
       saet('kop', 'transform', om(56, 174, P.kr, 0, P.ky)); saet('damp', 'ind', DAMP[damp]); saet('stativ', 'transform', om(290, 154, P.st, 0, 0)); saet('diplom', 'transform', om(56, 19, P.di, 0, 0)); saet('bunke', 'transform', `translate(0 ${P.by})`); saet('bog', 'transform', `translate(${P.bx} 0)`);
     };
@@ -89,17 +96,24 @@ const LAEGE = (() => {
       nr++; if (nr % 4 === 0 || P.ky < 0) damp = (damp + 1) % 4;
       const a = nr % 52; aande = a < 22 ? 1 : a === 22 || a === 51 ? .5 : 0;
       if (manus) { while (manus.length && manus[0][0] <= nr - t0 - 1) { const [, p, f] = manus.shift(); Object.assign(P, p); f?.(); } if (!manus.length) { manus = null; efter = null; naeste = nr + hel(20, 45); } }
-      else if (nr >= naeste) { const v = Math.random(); naeste = 1e9; rolig++;
+      else if (nr >= naeste && !traek) { const v = Math.random(); naeste = 1e9; rolig++;
         spil(v < .5 ? (rolig % 5 ? BLINK : [...BLINK, ...senere(BLINK, 5)]) : v < .68 ? kig(-3, 2, hel(8, 14)) : v < .84 ? kig(0, 3, hel(8, 14)) : [[0, { hr: -1 }], [1, { hr: -3 }], [2, { hr: -2.5 }], [20, { hr: 0 }], [21, { hr: 2 }], [22, { hr: 1.5 }]]); }
-      vis();
+      if (blik && --blik === 0) bx = by = 0; vis(); rul = Math.abs(rul) < 1 ? 0 : rul * .45;
     };
-    vis(); if (LIV.RO.matches) { laast = null; return { vend: (v, skift) => { vendt = v; P.papir = v ? 'B' : 'A'; vis(); skift(); } }; }
+    vis(); if (LIV.RO.matches) { laast = null; return { rul() {}, vend: (v, skift) => { vendt = v; P.papir = v ? 'B' : 'A'; vis(); skift(); } }; }
     spil(moedt ? HEJ : IND); moedt = true; slag(); laast = LIV.paa(slag);
-    rod.onclick = e => { const n = e.target.dataset?.ting; if (!n || efter) return; tryk[n] = (tryk[n] ?? -1) + 1; spil(TING[n](tryk[n], P)); slag(); };
-    return { vend: (v, skift) => {
+    rod.onclick = e => { const n = e.target.dataset?.ting; if (!TING[n] || efter) return; tryk[n] = (tryk[n] ?? -1) + 1; spil(TING[n](tryk[n], P)); slag(); };
+    /* øjnene følger fingeren eller musen; papiret kan skubbes til siden. Lodret rul har altid forrang (touch-action: pan-y) */
+    const ptk = e => { const r = rod.querySelector('svg').getBoundingClientRect(); return [(e.clientX - r.left) * 350 / r.width, (e.clientY - r.top) * 250 / r.height]; };
+    const blikPaa = (x, y) => { bx = klem((x - 176) / 28, -4, 4); by = klem((y - 80) / 34, -2.5, 3); blik = 16; };
+    rod.onpointerdown = e => { blikPaa(...ptk(e)); if (e.target.dataset?.ting === 'papir' && !efter) traek = { x: ptk(e)[0], id: e.pointerId, i: false }; };
+    rod.onpointermove = e => { const [x, y] = ptk(e); blikPaa(x, y);
+      if (!traek || traek.id !== e.pointerId || efter) return; const d = x - traek.x; if (!traek.i && Math.abs(d) < 4) return; if (!traek.i) { traek.i = true; manus = null; hjem(); try { rod.setPointerCapture(e.pointerId); } catch {} } P.qx = 26 * d / (26 + Math.abs(d)) * 1.25; P.qr = P.qx * .32; vis(); };
+    rod.onpointerup = rod.onpointercancel = () => { const t = traek; traek = null; if (!t?.i || efter) return; const { qx, qr } = P; spil(RETUR(qx)); P.qx = qx; P.qr = qr; bx = by = blik = 0; };
+    return { rul: (d, bund) => { rul = klem(rul + d / 9, -3, 3); if (bund && d > 2 && nr - sidstBund > 30 && !efter && !traek) { sidstBund = nr; const skaev = P.di > 2; if (!skaev) spil(BUND); } }, vend: (v, skift) => {
       let gjort = false; const en = () => { if (!gjort) { gjort = true; skift(); } }; efter?.(); vendt = v; vendinger++;
-      const suk = v && vendinger % 5 === 0, m = v ? VEND : TILBAGE, d = suk ? 7 : 0, k = (v ? 3 : 1) + d;
-      P.papir = v ? 'A' : 'B'; spil([...(suk ? SUK : []), ...senere(m, d), [k, {}, en]], en); slag();
+      const suk = v && vendinger % 5 === 0, m = v ? VEND : TILBAGE, d = suk ? 7 : 0, andre = v && !suk && vendinger % 3 === 0 ? ANDRE : [], k = (v ? 3 : 1) + d;
+      P.papir = v ? 'A' : 'B'; traek = null; spil([...(suk ? SUK : []), ...senere(m, d), ...andre, [k, {}, en]], en); slag();
     } };
   };
   return { tegn, start };

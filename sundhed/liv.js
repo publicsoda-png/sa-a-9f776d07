@@ -11,8 +11,9 @@ const LIV = (() => {
   const vaek = () => { if (!ur && ting.size && !document.hidden) ur = requestAnimationFrame(slag); };
   const paa = f => { ting.add(f); vaek(); return () => ting.delete(f); };
   document.addEventListener('visibilitychange', vaek);
-  const nul = e => { e.style.translate = e.style.rotate = e.style.scale = ''; };
   const stil = (e, [x = 0, y = 0, r = 0, sx = 1, sy = 1]) => { e.style.translate = x || y ? `${x}px ${y}px` : ''; e.style.rotate = r ? r + 'deg' : ''; e.style.scale = sx !== 1 || sy !== 1 ? `${sx} ${sy}` : ''; };
+  /* e.hvil = den stilling, tingen bliver stående i (en skæv medalje) */
+  const nul = e => stil(e, e.hvil || []);
   /* billeder: liste af [x, y, grader, sx, sy]; hold = antal slag pr. billede. Nyt kald på samme element afløser det gamle. */
   const igang = new WeakMap();
   const spil = (e, billeder, o = {}) => {
@@ -22,7 +23,11 @@ const LIV = (() => {
     igang.set(e, paa(trin)); if (!o.vent) trin();
   };
   /* faser: liste af funktioner eller markup, én pr. slag */
-  const faser = (g, liste, vent = 0) => { if (!g) return; if (RO.matches) { g.innerHTML = liste.at(-1); return; } let i = -vent; paa(() => { if (!g.isConnected) return false; if (i >= 0) g.innerHTML = liste[i]; return ++i < liste.length ? undefined : false; }); };
+  const fg = new WeakMap(), faser = (g, liste, vent = 0) => { if (!g) return; fg.get(g)?.(); if (RO.matches) { g.innerHTML = liste.at(-1); return; } let i = -vent; fg.set(g, paa(() => { if (!g.isConnected) return false; if (i >= 0) g.innerHTML = liste[i]; return ++i < liste.length ? undefined : false; })); };
+  /* fjeder i skærmens eget tempo til knapper og elastisk kant. Samme tal som resten af appen: tryk 620/26, gummi 260/20 */
+  const TRYK = [620, 26], GUMMI = [260, 20], fjedre = new WeakMap();
+  const fjeder = (e, fra, til, [k, d], brug) => { let x = fra, v = 0, t0 = 0; const id = {}; fjedre.set(e, id); const f = t => { if (fjedre.get(e) !== id || !e.isConnected) return; let dt = t0 ? Math.min(.034, (t - t0) / 1000) : .008; t0 = t; for (; dt > 0; dt -= .004) { v += (k * (til - x) - d * v) * .004; x += v * .004; } if (Math.abs(til - x) + Math.abs(v) * .02 < Math.abs(fra - til) * .01 + 1e-4) { brug(til); fjedre.delete(e); return; } brug(x); requestAnimationFrame(f); }; requestAnimationFrame(f); };
+  const stopFjeder = e => fjedre.delete(e);
   const optaget = e => igang.has(e);
 
   /* 12 tegninger, 12 temperamenter: [drejepunkt, hold, billeder] */
@@ -47,5 +52,5 @@ const LIV = (() => {
   const LAND = [[0, -7], [0, 2, 0, 1.03, .96], [0, -2], [0, 1]];
   const egen = (e, vent) => { const m = EGEN[e?.dataset.liv]; if (m && !optaget(e)) spil(e, m[2], { om: m[0], hold: m[1], vent }); };
 
-  return { RO, paa, spil, stil, faser, egen, optaget, LAND, EGEN };
+  return { RO, paa, spil, stil, faser, egen, optaget, fjeder, stopFjeder, TRYK, GUMMI, LAND, EGEN };
 })();

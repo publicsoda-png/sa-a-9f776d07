@@ -9,6 +9,10 @@ Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrin
 Ændret 2026 (scripts/font-sa-tryk.py): nyt navn på grund af det reserverede navn, samt skala og linjemål. Glyfferne er uændrede.
 Afledningen udgives under samme licens.
 
+SA Haand (ttf/SAHaand-*.ttf): afledt af SA Tryk Black/Regular (Londrina Solid), League Gothic Regular og Montserrat 400/500, copyright som ovenfor.
+Ændret 2026 (scripts/font-sa-haand.py 1.7): nyt navn, let forskudte konturer, tre skiftende former pr. bogstav, hints fjernet. Bredder, kerning og linjemål er uændrede.
+Afledningen udgives under samme licens.
+
 Affigere (kilde/Affigere-Regular.otf = uændret original; ttf/AffigereSA-Regular.otf + woff2 = afledt udgave "Affigere SA"):
 2022 ESAD Valence (X Cicéro): Romain Laurent, Daphné Lejeune, Alexandre D'Hubert.
 Kilde: https://xcicero.esad-gv.net/page/affigere/XCicero_Affigere.zip (hentet 13-12-2026).

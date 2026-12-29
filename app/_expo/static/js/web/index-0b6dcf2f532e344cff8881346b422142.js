@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return l}});var t=r(d[0]),u=r(d[1]),n=r(d[2]),s=r(d[3]);function l(){const{baggrund:l}=(0,u.useBaggrund)();return(0,s.jsx)(t.Hjem,{baggrund:l,laast:(0,n.useStart)(t=>t.laast),slut:n.klar})}},862,[930,931,932,104]);
