@@ -47,4 +47,4 @@ html,body{height:100%}
 /* i appen: topbjælken står over rammen, så Apples plads til uret øverst udgår */
 .side{padding-top:14px}.s-oversigt{padding-top:90px}.profil{top:85px}.skilt{top:16px}.nav{top:0}
 
-[data-demo-banner]{height:28px;font:700 11px/28px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-align:center;overflow:hidden}.tlf{height:calc(100% - 28px)}
+[data-demo-banner]{height:28px;font:700 11px/28px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-align:center;overflow:hidden}[data-demo-banner]~.tlf{height:calc(100% - 28px)}
