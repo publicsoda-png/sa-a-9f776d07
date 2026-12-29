@@ -1,4 +1,4 @@
 :HL["/sa-a-9f776d07/web/_next/static/chunks/0l8hrsftcs73u.css","style"]
 :HL["/sa-a-9f776d07/web/assets/mascot/vogter-600.png","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"Q22Mtfj5YVzSaVl3rUEx4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"jNupyy0tsENnAn3dtLwaJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
