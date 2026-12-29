@@ -1,5 +1,5 @@
 {
- "build": "fd6a8a5-87dc0787",
+ "build": "0a8f63b-bc9b2d1b",
  "app": "demo",
  "mascot": "vaert",
  "filer": [
@@ -16,96 +16,120 @@
    "sha256": "0b6a0c64a64556869891689ab439dfe53df664321f85b1fa6d1557e45f589bd0"
   },
   {
-   "f": "app/_expo/static/js/web/+not-found-eedf391c01b87f8f7d0f7ed757bd8097.js",
-   "sha256": "560aab031a51876e9f123e1ee8f9ebc256d09a18c1561ad0c8f8768bdd0ab2d4"
+   "f": "app/_expo/static/js/web/+not-found-fbe37b86d96ebac32acfce5600893dc5.js",
+   "sha256": "86baac80e71c987b89a830b5d59411c20352da7b59112f8b7109c4ae8c9ac985"
   },
   {
-   "f": "app/_expo/static/js/web/[slug]-1381a0b3f06f1fa431757a96a6da7aa9.js",
-   "sha256": "0d19e85dd3584a5e06c1e77fe493cf096cac4c92d9ca55e6aefff7007b876753"
+   "f": "app/_expo/static/js/web/[slug]-413ba50cb28e0793e0b98a7c7ac08fc2.js",
+   "sha256": "bcaf8aaf39a3ca59efea7a8557571ba0e1592438de2d3cf4165c6b250d921ce6"
   },
   {
-   "f": "app/_expo/static/js/web/[slug]-b1995615380a9c0f77a12584959f682f.js",
-   "sha256": "ed798bc3c7761bd6500c7190db19705093f98e1d402d45eca6fe32176d384b72"
+   "f": "app/_expo/static/js/web/[slug]-6fb187dd1114cde5a41af0e7b55f3262.js",
+   "sha256": "13a817bcc67c607b1d08ea37f55da4908481b0b1bd08ce37713f0cde0bebae73"
   },
   {
-   "f": "app/_expo/static/js/web/__common-64d7c8fcc52c3d2e93a605e8359cf5a1.js",
-   "sha256": "b83911a7e39e34615ff05094e05489c098dca63a1f88589513b175531ce9b884"
+   "f": "app/_expo/static/js/web/__common-b172d8d4f154136e3c78cdb09e82674e.js",
+   "sha256": "62597082fbe1df351d071c8552b85feb15ed34dd2ba94435ad5e2ef440478312"
   },
   {
    "f": "app/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js",
    "sha256": "ae837200601452318d5dabbc5b7ac29d3aba21da113d8a33c54eb18dde2fa800"
   },
   {
-   "f": "app/_expo/static/js/web/_layout-63b48686892380dc403c5db09b3ed3bb.js",
-   "sha256": "ad6e2401172bb144a1f72007751dbe32339f8fe1870c9ab10534c709d4673114"
+   "f": "app/_expo/static/js/web/_layout-35ee796fa649981f1e86316bc45ebb08.js",
+   "sha256": "48a5b63ac3a6eb22fd54e590434b505e5b4832da7d20ab733c8c44b88ab16b0f"
   },
   {
-   "f": "app/_expo/static/js/web/_layout-acde16f40274c9d26d4c85a9b85a0a4f.js",
-   "sha256": "eedeb1ab1183c82c7158c8c6863e84390bd528bb484f4074dcb7dcd92b63c76e"
+   "f": "app/_expo/static/js/web/_layout-d56341a051b51139cb3364e9360cb8e8.js",
+   "sha256": "007e7559d9d061c103ce9c3f404b7f1cd51adbb495e4929f178171412876e9c3"
   },
   {
-   "f": "app/_expo/static/js/web/aabning-bf7e533a747933b65c41732be73581fd.js",
-   "sha256": "a08185ff40b7f8fb0367a2df1a716ce25ba2c8b60e62a554fea759d2e605ff43"
+   "f": "app/_expo/static/js/web/aabning-9ac8e3db0c0b8f7d5aa96c183df6e272.js",
+   "sha256": "148502498d2433a2b73052e70060b7519b5bd5630a2bc8fb02c5a17b33e7c9bb"
   },
   {
-   "f": "app/_expo/static/js/web/arkiv-cfa65664a4048f7723382284986ddcf1.js",
-   "sha256": "48cb45b23289c5a96e0703382bf94459243d16a42eb7dac4fcbdc7ede6f0d05e"
+   "f": "app/_expo/static/js/web/arkiv-8dfeb468ecd21d6d7ff0b1e4557bb019.js",
+   "sha256": "bfcc1ef5ddc25a6eb9286b108572efd42e649ce5438b4552825cbb3b947eccbd"
   },
   {
-   "f": "app/_expo/static/js/web/bekraeft-880c466b29e5b77cfd8ce4d030f6ae15.js",
-   "sha256": "e98924ffa194040563ac09aabec83bfda8036fc736818cf3f1fc387c01e80e2e"
+   "f": "app/_expo/static/js/web/baggrund-66025a553938f0c1418e14591f7f3548.js",
+   "sha256": "045afebc278a85c1ebd0bd927a75fa1e958fd7df097010327566b29bf1cdf208"
   },
   {
-   "f": "app/_expo/static/js/web/besked-0b1a616b3de53260557df76cf873b440.js",
-   "sha256": "4352e2c0e7c6b22cb7ef8eba72d1a141d678cc3d8d50b5b5b507d40b40da4800"
+   "f": "app/_expo/static/js/web/bekraeft-bf6c0ab7362deeb998f020ee35144829.js",
+   "sha256": "6ea7e7c71befe5b610d0b9bc666cf16a57e755fbb3fab4e5677ee5c5bbe5f502"
   },
   {
-   "f": "app/_expo/static/js/web/index-13061ae0de35376302de9beaea06b09b.js",
-   "sha256": "66aa8009f4dfb469daac00ba0c29dacafae022e93acfdfa1ab57db822356e89c"
+   "f": "app/_expo/static/js/web/besked-60617191d89b873ac8793b05401a8585.js",
+   "sha256": "9ccb0a552ee0ad79760216126b2b43780ea0746ec30faf6d5f7e0fee6e43296d"
   },
   {
-   "f": "app/_expo/static/js/web/index-54201f5857e34925833cd8870c23a041.js",
-   "sha256": "90cd17dde7ed7823d804b9248420ddf3e663af4de40c51e3903810a8cbd1b175"
+   "f": "app/_expo/static/js/web/frisnit-4d29470a0f83793f89d50846cca889d2.js",
+   "sha256": "1fe4c744bddab7f348ec817717d6aab237c8345fc2f7834c520699350fbf37b7"
   },
   {
-   "f": "app/_expo/static/js/web/index-8324e76c0f415a711a492272b921819f.js",
-   "sha256": "7ccdf9ffb8c4fe033a63e521d227efe4afa05f3471c4f631466c7304ee28e6cf"
+   "f": "app/_expo/static/js/web/index-1caa94e5281682da81b16025d5b31295.js",
+   "sha256": "03d3100f502c5f2df69dbb19975452bdc8f92bcb410a965335681cbc04cc1c36"
   },
   {
-   "f": "app/_expo/static/js/web/index-94b6b369caf509b4a50dd89a3a784e37.js",
-   "sha256": "f61111289a91b49034b066b2ac6bb9bc10a72dbd2224a8773e85a26fb48a7c89"
+   "f": "app/_expo/static/js/web/index-c7d8fbab704cb2ee6cdc64b177e26c51.js",
+   "sha256": "a199dabde1b1ee792db463207873e2694d18104f8bcf7e4c108f690ee327b1d3"
   },
   {
-   "f": "app/_expo/static/js/web/kollektion-85ef5df43b7e3434dd58fe473071d171.js",
-   "sha256": "836fa865aed8e7c8c324b4c199dd86a3d9ffb367e5d1edc8a9e4b73c00d4d164"
+   "f": "app/_expo/static/js/web/index-d6c726f784d541361b8b04fcf717cb04.js",
+   "sha256": "00512c5945515b845fafec080b09bce5ccce6580b42913412d2df62cf04b9e96"
   },
   {
-   "f": "app/_expo/static/js/web/kort-0faf3267a2c045fe91fba9b2a4c008c6.js",
-   "sha256": "0688c66a343c5a9c0e31398eb5707584bb110968b937b33f0923e505fb97e513"
+   "f": "app/_expo/static/js/web/index-e360738457f9033ab72b40f8fe63095c.js",
+   "sha256": "f7c98bbe4d67a837a4990a5b9b1a4188dd0d00e920aae8d54d6fd1844c98c142"
   },
   {
-   "f": "app/_expo/static/js/web/kurv-c8401233c4630f1bdec3674e03a435bc.js",
-   "sha256": "46ba85d2e6498b0660cf6803ff9047cceb03691e2c3c055a71f259335bd51abb"
+   "f": "app/_expo/static/js/web/indstillinger-820e047342dda6afecc1113f34707819.js",
+   "sha256": "5c87a595950c6639098330e055c2151c73ab58bfb7006766daf2491d56e01eea"
   },
   {
-   "f": "app/_expo/static/js/web/kvittering-7e11594f81d31c8ffd2cd63c79543e40.js",
-   "sha256": "aaaadb4d62fd77d04d39ad0aea55291ea1f8f7e381ee214d4474b4c55a47ffa7"
+   "f": "app/_expo/static/js/web/kollektion-ac1433629eda0cde345936dd28c477d0.js",
+   "sha256": "a32db866ee9717210642dfd67427ed93e2f205c31c5ace471beb448d74e0eaed"
   },
   {
-   "f": "app/_expo/static/js/web/log-ind-3819ccb8a58cd11307bcc2506f9ba2db.js",
-   "sha256": "16becf0a6478374c5893e630cdc8683e93033ef880c843a5e1c067bb04fa5219"
+   "f": "app/_expo/static/js/web/kort-ce6631d929ec17e8d9eb6c385649a712.js",
+   "sha256": "25231acfc06cad811b8a17850cfd18f3d08058026fddf95d371b9dc9dafb0ab8"
   },
   {
-   "f": "app/_expo/static/js/web/mascot-e99050f8053d88d60346a6454fb9c9c2.js",
-   "sha256": "464187f13d5cb6d2dc7948017a01f745ba12853c3d5b098f6046cbb4fd97aaba"
+   "f": "app/_expo/static/js/web/kurv-4b3ee0f84920c10579217d8eabfddf48.js",
+   "sha256": "670e2bc118f6fa640821fd0a8251d03c5805b45603ba2e2f02a2005855052526"
   },
   {
-   "f": "app/_expo/static/js/web/opret-6e67fe0563cbddfe6a8d5950e579b8c9.js",
-   "sha256": "a17c6f72e46fb741cc167f11bf9144bcf0a4356d4431cc4a73dc37c8b3c49611"
+   "f": "app/_expo/static/js/web/kvittering-04768ceaa063d455e2f0a2a0a38edbf9.js",
+   "sha256": "8dbcad04bca1691c0d2e6d30e9c01046436a8c59c401eccd063bb48ce578937a"
   },
   {
-   "f": "app/_expo/static/js/web/slet-1ed704322e835cd8eaded68e24a17cff.js",
-   "sha256": "23e06ad7124dfb7f9d494bae98b4d8e6dfe8b901f5cc2eccddb9ea8d31293294"
+   "f": "app/_expo/static/js/web/log-ind-f8571703ddd94fa891b6c817732e5b65.js",
+   "sha256": "c322eaca6680663a6b74b19d20b396ee2a2b853452aa2d2bb2c2e1563bf37a88"
+  },
+  {
+   "f": "app/_expo/static/js/web/mascot-5dc28973170e251a76acd64f4baffc62.js",
+   "sha256": "a6bedd835b6c1c67005e99285c5f27239725ca125c4d5bb8a277f3446604dfa8"
+  },
+  {
+   "f": "app/_expo/static/js/web/opret-e086207031a785edd77224ea3869ed90.js",
+   "sha256": "73351e470979da391f7c14db270ef3c41549c3cbd859ba3119ef74a1f77b4f38"
+  },
+  {
+   "f": "app/_expo/static/js/web/ordrer-30249ef4364b83d57da185caa4fafbaa.js",
+   "sha256": "3bf19e501c512f475350890000e3da4776aaf4fc0d72ff5912bcbae2c85ca2ac"
+  },
+  {
+   "f": "app/_expo/static/js/web/slet-f04c442d785bd71bf120c5c8ae6da1b9.js",
+   "sha256": "e8fc6ca35c48c0d992a9b26d3f01050524e4595f78427d03acfb101d99876238"
+  },
+  {
+   "f": "app/_expo/static/js/web/slyngel-bc0eaef9d30479241dabbc9f46327cbc.js",
+   "sha256": "a056913580d179b3779df964b04066e51f63a81512024a1b271534b7d2767048"
+  },
+  {
+   "f": "app/_expo/static/js/web/telefon-855deacf3653cfc6e97ff87b1f482542.js",
+   "sha256": "d9c161260e023de9d6d45d64ed5230a50ebf8aa948d580f4bf4203af2b0ec121"
   },
   {
    "f": "app/assets/__node_modules/expo-router/assets/arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png",
@@ -184,6 +208,1102 @@
    "sha256": "4aa2f0a01bf672f78bcb66d74fb22d6cc7b8d534349f050158539e6699f6ce2c"
   },
   {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-1.c80be4fc16992ab877bbbf25b082faf9.png",
+   "sha256": "63d7794f5ab75dd5d9679175528463864d62fcfa1bf09f73ae5c76e81db61faf"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-2.c8d7c63e088002829c2fa82c8611c535.png",
+   "sha256": "6a9ef9f37dddaf63436148d0cd1a6cb6159fc127ba8e57ac43b01728542b8811"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-3.f1a9d1c1f591198a054f6c49626b4c22.png",
+   "sha256": "249a7bf59825d4559c8acb695dfce3b4b8e8d2c62c6a3d521eff21d582e86b87"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-4.89b0886328ba263ef8db9e0a94568731.png",
+   "sha256": "34fee4c7f388555f6da53a200353bf4c4d51d6ba82b7b38a3439971b7fb3afe2"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-5.41c232ffc2ae8fb668080aeaff54e27e.png",
+   "sha256": "75a59dded868aaa87159e2a7a07c6fa43746389a55ac2324af4cc4a676bf2a31"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-6.4e54ed943f5a5a91561afa11b8524611.png",
+   "sha256": "8761c691c34ccf01b721665d231cf1cc78079417cd4749b4ebfa54695f85bc5e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-7.3763eb85852024ef6292f3adfd7d8a16.png",
+   "sha256": "fb0790c32f22b1342ba2bac06acfedb8870ada58078052a7281b88714c481b0f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-8.fb530ccf265f3798135a093d49e05667.png",
+   "sha256": "d5400ab61f3372ba37b9786c0a86ecd5b8410ddbd02cae0e87209c122785a020"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/boejle-stille.fc5897062fcb1c60b8fd95fa16ee3389.png",
+   "sha256": "9f4b509436570fd5658fff5d5b5529853918f805727d1503f7e696032aa7773f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-1.b4eed825d857e0b7445141b6d64806d2.png",
+   "sha256": "ce06228912b832e4f70c98cb08d25ec0e448637568a74657b8db64f17b7bf7d1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-2.7f59405af3be271a6b2fb4e68fc64ff6.png",
+   "sha256": "c1ce1cca131a67d24b718108d040501de14e965b4799b830ff085086708f4a9e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-3.ad2340c0ce0af66164addbdebe425e3a.png",
+   "sha256": "81a5a8cfabee9db72a084b391375c239a7e526046ea8196b8485321e5231ef87"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-4.9dc03a33479314d8e82e26bcf757aeb8.png",
+   "sha256": "886cb080e22268dad53b5bbfe392e16578352c9f0f1bb114fa8577ba47ebf42b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-5.9af1d65895bc6da1c36bb6b2f968373c.png",
+   "sha256": "a80c89abc7645f4bd8786370dabf5fee6638d7c7129b0c51f1f68dce8700be55"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-6.5c57ad6389992292d2b3ff3dea39343e.png",
+   "sha256": "8e6c9d73ebbf8aa233c0cd08e05a66702c7005cef9dd2b6e708007ccda851916"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-7.ba37112a547946908b2f056d3a9614e4.png",
+   "sha256": "f79594388f85d8a3499e9950e841585020b42437e8ba1ce8ce21faff13fa1284"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kasse-8.b617de8afd5115f2b09a373255c1a2a3.png",
+   "sha256": "a0b61e0fa8376945f9188991f53c673201a10a78c2186ca60d6087d526bf91f5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-1.07c79ae209f809d260a5d13305f230dd.png",
+   "sha256": "011f099c274247300261d142aaef0931881724d43e4de51a99192f0c0b23e5f7"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-2.59a79d28130cc1914e8c9ae8c4407fbf.png",
+   "sha256": "f8e4b3318a03415ed157710fd56096e43363a58648baf736ca087b901956ab05"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-3.60caff6687afe43a568b09451be70444.png",
+   "sha256": "1b31b74d420d2e74200f8be448ac0c60455bec93fb36f32d252d9827bf6a4c4e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-4.1c9b7a45145aaccf3f40e64624863217.png",
+   "sha256": "84edbad4358329d8a57cae6dd8ba4420bec4ea60d5fa7e51a61ef4170056033a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-5.018f92cce42b6900afc57049145d1093.png",
+   "sha256": "0f8eefd5c5a5cddbb23bc8b90b728d7c735a86500feb9411f64d0ac92dd722ad"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-6.c44b4cc5c75123cecb172b45f4ca2c3e.png",
+   "sha256": "7ac0b6969aac04a535c09329a2d4764fb850afe39bacc09b84198cfdec502268"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-7.46d025c7708429cf235d629b295fee76.png",
+   "sha256": "ebba1c8bb13abf80a9f11e2bbcc656788c9faf08da577a4047b4759df2178498"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-8.849d73741dc97fd3e004cabe75b96d9b.png",
+   "sha256": "f7ebc974b1ab66a3a5c4315d46dd528126a8dc2cf71fac2294a87e1ddf9e757f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/flipbog/kurv-9.002c1167f568ba01f8bfdd14eacdbcda.png",
+   "sha256": "7cdd4f01bb7c44a5ee2f438f76b788f51409c10f3e6f723b3bf3379ba480d9d5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/batteri.d6de4fff9dc40af4ec3b047bf1ae1143.png",
+   "sha256": "5111bf97057a578bc5257335dfccf986327fbfd7cc47b809f471e5e5ccc4d19c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-BY1.564216fa05864aeb411137184254e66c.png",
+   "sha256": "885f4eaffc56ae0318d9f3a2fe245c6068df40fcf1bbf38692d78eee63207b45"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-BY2.52742534d33041bf67f34a02ffdaaeed.png",
+   "sha256": "d911b1ed7028dc2d1e0aa6a1534f968c80314b78060174e972cd70b14efc4ecc"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-BY3.ba0c8188fc0fc2c2842801ef65d50672.png",
+   "sha256": "239693c2ce515486ce14d6818a9d3c817de9f6b94eb74a917a4bc9f973e519eb"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-BY6.09c05964795a2afa60bf5309715de9fa.png",
+   "sha256": "a1677e5ec22d44dfc80469d9a7ea48f5554fd27837e3a140ad49167512163692"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C01.8ee9607e28ec10d6e97a2a786398e6ef.png",
+   "sha256": "415fa647ffd6ee086591fae89607756e35cc4bb093ffa01509517afa96286835"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C02.48eeddd5b226749632fa797d71ff53d6.png",
+   "sha256": "eea97453cba736f5e79b724a63a89bf07ae05f34e7e26bf52c6361b57f1f38b4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C04.251c76513ede6f93a7be8f5f90b36fe3.png",
+   "sha256": "1cbd0e4912171207d4cf917f7c86613939b071f4962a9ca52adf1b111a033622"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C05.f3c0443c631fb4172e9925a92ce69af2.png",
+   "sha256": "1f323521afd55d1c58a1381d16f9dc086e4f26ad285a15c4ac369d5f14ab3914"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C07.06b36c6d70ca01b66688c8f4aa21cd75.png",
+   "sha256": "19a451d1b1c6c8006c1309a3d35c9905104d86fc76167a49dc393a24044f0a4f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C09.3c04a6454bed8d353f6b0dac833924c0.png",
+   "sha256": "c5d7b95e44e42e54081410975d89a196a8b38870f7a427b5923bb50e1eb06e39"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C10.10573f472822c828313de32a5952b37b.png",
+   "sha256": "537f4e02b1e2085c4c200b96734238081963fc60f5791b2db93720153bdeda66"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C11.c6e8eef80c415c0b906c79434f440442.png",
+   "sha256": "57f72ba61327cab13724cdad6078437fb3b0444d609b6c1a1259d4f3fa2f76bd"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C12.1a6dcd3500dddc9d4c0d60f5e1fd5142.png",
+   "sha256": "0f04ff1180f6a23f9e2de32559ff78523b8f2a7cd7f2116a934f7ef48cf5cf55"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C13.c08d7813866f42ad173e68aaebb2af78.png",
+   "sha256": "d80152974791cb670ebcc16424faabf700223b5df0f7ac7b3eb78c70e098dd02"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C14.09de934e57fb96501f4eea03c664d051.png",
+   "sha256": "30c4a94d7ac83980b2af2a21e2e0d0fc626acca9564837ca32e05d05279bbf69"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C15.5e517b3aec7096c549f58c30c1c38744.png",
+   "sha256": "7375263bdac81713bc7d2ed8f94ef60e5da2acea3c0c43ba1c9628c5af74ce83"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C16.820a0e6451759e62c90566af1d850505.png",
+   "sha256": "4ed87bef866763b540de374c2117c9e13e82d136904455eba9c1022c27a03e84"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-C17.f33f52bb6ee5ca272d659743877a975b.png",
+   "sha256": "b2cc8b2288e5a7f11aa7fa26450777750cad732487f54079d407a7047699be1a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G02.466b35f5d7f0217837197f9c61a8b327.png",
+   "sha256": "e6339652de93a952a76c86fec055e8f32b33a65980b351e30bcf25772f04b657"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G03.e73e7ab6ada7fb0cb0be16592ef34f2e.png",
+   "sha256": "eab0d6738bdbdab46bdbbf13858ba8235a6e6be934c3095842c15b20ee4dd66a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G04.4961a85ac0f2506ce665a627bfd09b07.png",
+   "sha256": "25373e6fba3aeecc36513c9df4b41e2b1641b51e080d15c893dd1d97c356346f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G05.1a35b1fdd9458d47195b62d442f3a797.png",
+   "sha256": "0e7c1eb7110b83f3e530920e72a938b55b18065bca3608e558a09aeb3407431b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G07.ef88029b3acdeb7e1d3cefc4ab0c2dd7.png",
+   "sha256": "6b2eed61aa140e1a9a757a5243e82434884906cc8b06e43a280aeb20e87880ed"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G10.5ad975523a246ecafef123af60155aa0.png",
+   "sha256": "8e468b2272ae1885b32fa17ba6295687c02df4171b83aa5e984568b471dadf61"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G14.3548672fe0d87b17a82cebc62568ad43.png",
+   "sha256": "2dfb5efe9fb47afa5ececeb3b70684c53fbd3f1d5adc873d9c18a9ebda32fb88"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G16.6a04059925041e7acb86e6596a7d5d69.png",
+   "sha256": "975c5ff65fb78e5f30db637d6cf7d540230e81d8bad81bc517f2c56c855cfaa0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G17.04f462ecccd0897c9d7e5ca8695a90fa.png",
+   "sha256": "65041f9754f697754c62cb4e235ca86ff5c7b0c426473f3f3835611158e80d1b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G18.bad30757ec6f51265e8a657177369208.png",
+   "sha256": "2214e2cfaed476d386b990b8d1ad97e50ab795a14fadbe507291698b0f668949"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G19.e4d01c632a6fd7619223d9b4a2b6ca7e.png",
+   "sha256": "f9faaa22cb7a278b9593326c39d15fe6d61d04070be27a25c3aa7b5224f78837"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-G24.341a32648977153f05280bfbf147f9a9.png",
+   "sha256": "9f16b90b381a7082cc81e0a585694644475f696465ddbe2749192006e9080284"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H04.92eb8d4267bf4c0a0152d74447b57edb.png",
+   "sha256": "24a18c4fa02da51f8e20c59c3e68f98024f918e179e2db7d73caedce1f8fb77f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H05.6ffdf0f816f8ab929bcd83b88729baf9.png",
+   "sha256": "dc8f14f84522848c4859043ad4dfb44c6713b84542c1c66f4459fccb16a67e2a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H07.4c475ec27fbaf3c5d2e10fc007e72dd3.png",
+   "sha256": "712b76f6fd1702840d33441303cc73841b5c2e4c246c1fe996efe612711f1eac"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H12.b6bc24386fff7997490f2199cc53e8e9.png",
+   "sha256": "9e44be78028adca4c79f4777e390a66d4be0e53b42ea590370661e780069fa4c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H14.399d37cec88c54689f37b2a1bd62a1d6.png",
+   "sha256": "f599f0dffd372119c162de876ee4038e666e5651dff80da96733aed981c4ed9d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H15.9642613d6d20f99e51a6c0fb5e7949e4.png",
+   "sha256": "1598fa19cd5cea370c7587668b5e71138c1d21c931642f567e05f6229e82eae3"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H17.a59fa6ac241e5cd4d9141c452680d9f2.png",
+   "sha256": "1121a8ff102a1d540ce33b1bfbe4e7593f647e2efa9eeceb8a574516da4414b9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H20.215ac589a64bb15bf73c5b5346961547.png",
+   "sha256": "4ef2b28f36db5aa19a2b797de8a8c34fe56a0b3d7ca4da06a81a4076246fad45"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H21.d7b4eb979b910ecd27a849b89d8db181.png",
+   "sha256": "a517357e6c5e2f12de52c46700b1c0b1b65c5ca626a0261da222b260a82e530e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H22.1848a13ff9e60433a0a645c05943987c.png",
+   "sha256": "030d57235fbc1efe5b1ba9bdbd43f012f38d9baf000ea2bb3c169ed63829c0f8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-H23.7a1ac2cca59a8947f27d50d69ee26dd5.png",
+   "sha256": "cf865bfef74de25406315675e0a9ca79bcfa982627d8ebcc3cc84488c3b37a29"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-HU1.d3e06604a718f74d1d73697442afbb09.png",
+   "sha256": "b444711af3e9650523aca0177ea69c30c07e989497b9527d96ce230c7a06279f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-HU2.e7b8f6a398c0a7b97ee62b9c57c2fd4a.png",
+   "sha256": "88e4d019eb7a60e97b3eea3f6c1ef78d3a314416786df2d77c437101ca9c9db6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K01.f2d6d183a6edd3c0e93ae49ab13a2dac.png",
+   "sha256": "cb66dac09d89eefeded0880a2fcd00f2d544a057aadc8d10fc27fcea9c876b60"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K03.2dd464cefe1e9220cb221f7902ab10c9.png",
+   "sha256": "ff31d714137c0d3154397621d8fd4dc08892cb3f90b60cc2b1563cc9897a722c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K04.19fe74ab40381c35bf9a7d4a104e7031.png",
+   "sha256": "b65e7c6ead3b66ff958c6644206622239783e307b885d72f31e29c1360c471ed"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K05.a6d209d79f24a26781cc5cb49b494e4d.png",
+   "sha256": "e18e7eff7eb437911142cab62dc2a56dc2b5aabe0224180801e2701bf03bb879"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K06.36413ee6a2c0b2ac846a798d6a3be83a.png",
+   "sha256": "4c417d7c4c1839bf965b5dc7985aea6369a19d652646f15f249f5a8b9d1c755c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K07.b7910d3929f007b21438d6e3590dae59.png",
+   "sha256": "d250a0fdce2189ab188bc79c1677937c2bf6b125540bddf2a66edc486f7a10a8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K08.9fa99b8558026fda08974823bba20e33.png",
+   "sha256": "86abbe3a8b39bd7991bc655485140e9078c396d66100727658d0cfe8bf9aaf8e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-K09.9422f97938c50f2dbd4c37d38718352d.png",
+   "sha256": "f7d647e5af7bac29c9e035fdfca8855e3dd7c9e2995e67b56a7ac43e31bd4a03"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-R02.dd87ea992667ac2fd7e24ee27b088e45.png",
+   "sha256": "6911a8f51ab81ff45ce6a4a6c60df2a9884155c6421722a77f51416f3ac649ca"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-R03.a63b1a010e4dba097de8def6adb03887.png",
+   "sha256": "39fc89ea142a8723c7271f6eca7a4ab26e2cad188f8cfb57dbee04b652697f52"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-R04.47246f59b87dcbcea489560c3844f947.png",
+   "sha256": "f8ce695955a488d3a2a3e611e105bbfd7b0f7643166df31dcf11fcb58a9214a9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-R07.8b52b2e0a5b0b65d3b92645e7c286a94.png",
+   "sha256": "5297f49d148d43e83cb28dd4958a6dd7d6fd178df68083ed7d6c6633e478fd1b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-R10.9664d4e10ffb1e38f562303cff54d7de.png",
+   "sha256": "c1fa3197b772538fc2da7befbd0526addf8de4f2c446e6cf6312a2185bb3c9cf"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S02.17a50e10c9e625e517c48d92cdffa293.png",
+   "sha256": "efabd3f5dfa576b749500dcb2a7a7cd26da8e1f251f7e2ced78d143ce7d9f021"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S03.8c1589d76f43801c13c1f3a0f8aed6de.png",
+   "sha256": "5226e5a69128644200e4907cefc05f5f8c850bbbd2036bb140197c152f3d436d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S04.ccc0fc655b2b9df39f1a9442585bfec8.png",
+   "sha256": "9b8fd45dc3d3d1dd8e13fe7869914003f691c26e3011c05e755f8e6e04546255"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S06.b34bdd0627b2ec82382fb8679521c236.png",
+   "sha256": "f47ac8f52f4d44417ab0cbebad31d2db9896d183ec030784c0e74eaac24284f0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S08.dbee73ab383d2ac01073b31b8df14c99.png",
+   "sha256": "94242e28b9f0cd475dc96b53d280be5d056cb9bcb136b5a773491b80f2485030"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S09.6c77562bb82393996d5e1d037ed46b76.png",
+   "sha256": "9608c9b41fb082fb5f5e398ccd144f3de5cecdde7fc32e238f0b01f3287d6c41"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-S10.04323f1a16c3239a20348048aa9d4bba.png",
+   "sha256": "3362a771b231ea984fc158ad4cf7e8e8542c3aef437e4897c8bae31e3d723775"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-T01.299ce598b99085eeb236380bed55905e.png",
+   "sha256": "085876cc06bf38eaccba20003a022098e5cbdb1d45c5503ff6b9fd042e395599"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-T04.596991c9d158ed0f1de78be12950bf7a.png",
+   "sha256": "cc611461c7399988b394de79e2b8fbec2569971681f55a2a432182733295c54f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-T07.01651996026fe89eea1dd38226301cbb.png",
+   "sha256": "f7cc49f83e2f6d0c254c9c81ba1f4f34daf804a2491354ea93acb755708f3930"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/bg-T09.baa52d7fb4cc75067a5c2d6a31cabd07.png",
+   "sha256": "e21cb87a0979116149b1500c60d980794489ed88ead02d2e1c5264a475e5311e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-h.51811427d2731378eac890a625a02120.png",
+   "sha256": "08b4bf0e2ed0c1a66b7030d1350d3af3fd806ad6e04c69fbb743ba5bfe201f42"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-n.625929e38ec2220930e34973ccc4172c.png",
+   "sha256": "f375a95a96d2877e54d6a8df641fd25c1e63e6b3b006e5a03d2fb13aa9bfb0e8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-nh.2d32bf47ee8796ef4cb35e25dbbd5137.png",
+   "sha256": "aab90b61e884e9f7c2e9e3fbc970fd865fe7655767f7d0e710ba6ea1fd37875e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-nv.8c6d50c8de393964f47fc6aaca410315.png",
+   "sha256": "aed76603158bbb1a357aa7e57182d64590ddecc9ae650ca1810a864f88eb510a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-o.7d042a4d4496a4d14b5eb8a57de3fd02.png",
+   "sha256": "673878bf8d29027247436e698dbc47dea56d6bfdcd921d923d1a7b408be563ff"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-oh.4ca019d1fd2ef31989450c30fc9fa421.png",
+   "sha256": "36ef6c6caf8657f7d4cef600b72d440683c5a85c1700d1151633f0550e36359f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-ov.cb330372bf5ef58c6f684203e0f3e028.png",
+   "sha256": "c3e2c44f6c6f1968ccf06a0fba58bd5775a687c565c8f47d03ca4f36e0894705"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt0-v.5ee6a165dfff9db41d1176c3a4957f9c.png",
+   "sha256": "b8a51ce53642643026225c68af287ba2ac7989f3417a32b92e0e936dc1a19cf2"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-h.de194bc28e4e3fae54c0374b6fc9917f.png",
+   "sha256": "391c285edeeb223815bbb9c509dbd6a5c270b30db525d666f32c544e7681e3f1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-n.9bfb32b35842e0026248248e43387513.png",
+   "sha256": "d73910ce2988bdc692d8906d44456bdf00c8bfc06b828b30604a504398df2b67"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-nh.00ad48f9189489fbb86aab9fa893d00f.png",
+   "sha256": "d91fb8129a62b0d35881c90e6346cffdcbbd088fa9e9d555af3bfffd9bf8437a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-nv.7a64109b75804ecc8cdec96ad556cc72.png",
+   "sha256": "06d93cf41e0dd8e92d5eadb79dd8913c658b69caa7f326ed5c8596afd21b56da"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-o.6bc010b5e35a5e2a717ad4661ee8601c.png",
+   "sha256": "e7369d9b35d12c53c9ba408d3fc0124e1149b1188882860332791491830ca6b7"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-oh.d090e3d7ce1a362a712136fe8aa2c79d.png",
+   "sha256": "7eb2294f1b5243d75815b466c419dae65d798f65738cb771c10a87870ca8340d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-ov.63fb5d7a80b4f75d335e47046fbc9593.png",
+   "sha256": "2abbf1f87808732ea18e608ccd3191a8377a1b043cd363d740afa3fdf7419a84"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt1-v.a97206f4efd804361f51c3abeaf45c0d.png",
+   "sha256": "7dfd93143d53f4fd6170e22f0cd8d8843c1b7fb271aeb96686960d1d2dd206ae"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-h.bcd61ac72f42c1c22f70f016a4c9232e.png",
+   "sha256": "35f53219faea66e36ab23f9062aa3f6434132164f66a8d0b23cc3ace192c2a08"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-n.0a7e6eb42a66c529a9aea10283e9c514.png",
+   "sha256": "e2d9f18620627a910f2b034da1a2f2027701ace5bcbf75bf444e8352b753503d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-nh.4707d173d982bc539f22234b561f27f8.png",
+   "sha256": "9e901f6d2f486e59d8db43cff2a121f4f1a829b39cca0fb34ab7b59fa9bece9c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-nv.aa6b9a1760278c561dfba5cf96e90383.png",
+   "sha256": "e7fc1e8131abb0609c3769dc18f1cbefd680b87bd2cb82113be01cf33259d439"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-o.04771bd01f12e1707f9895af3b4f495c.png",
+   "sha256": "2a7cea726edf0921418c6cea890f702c21e3df2ad1320f72ac645dcb8420270a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-oh.a4dd639359f2bbfed727f2e8f11c62db.png",
+   "sha256": "b50e23f94f4132bd57c9bba69a278a58a01ecb1a5c4056645755ea83e8791c7c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-ov.0e72d2aeb2b45b4527b878b2e285c817.png",
+   "sha256": "be25e302d0b20a268d0e7c3be20317e1f111fb1696953ed2993d435c9ccb6b8a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/felt2-v.e5113845d60343550e6593a128af0648.png",
+   "sha256": "83a477370b3a6f143e860e35d4827bd189e34f5c976dde38cc1932355f01f68f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-hoejt.f7f9e7c95bb248a91c5a738bcd1836fb.png",
+   "sha256": "d297a2d793e1f7be95267f195de8b7cc36e56e22a0dba7438547e316002a0faf"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-info.96c75d0f1373fe08a2fcbd72943c4d38.png",
+   "sha256": "07d7135e08c11a5928c11778d96049da69da719ae8c42ea6d058ea21004eb80c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-mik.e5891f4b489a25a13a02ee1e520bcd86.png",
+   "sha256": "f1d5addc56c6fd95381605b90954675cd096f422e8832272da4cb3d99d180d12"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-person.794d0fd2414df8a089c7af6f7824cab4.png",
+   "sha256": "5e975cca784a1b704e293030886e55a6a833fd8594b9497b1edb9ecacf6be826"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-person1.cddcd35a67ba5a28a23ce352bbd7923e.png",
+   "sha256": "8669ac7145a1837ca8fb5ed326fb0bedc463d029d1607ee8ea5a9354b0397280"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-plus.645db6f0e5d9eddf2acbccb48e7afb87.png",
+   "sha256": "4570ef42d5f52099994f196c14c2a8c9d168d3d168c16d0ce5f38105ecec1580"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-slet.f7119950b89cf8b0bb473e32a060a147.png",
+   "sha256": "92be48cca2c4cf39fe5d5442eb2d9f8a3a74c733ac3bd366a0ae7a6b3dc4879a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-soeg.49f5eecac5bd7d79d917324455ea1a87.png",
+   "sha256": "5f1ffc734e89240dee72d86303361e0072e8876538a64137f7c77ad05091922e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-stjerne.1637fc9de84bf691dfb34c94e09e578c.png",
+   "sha256": "7f9ed8690c6fbc5a3596bf509d3eaf34c88541b2424e1aa735967b712aae6fdb"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-stjerne1.27206b03ac6d7cf756ac4a087e7f0783.png",
+   "sha256": "020eccc23099a6985d92fcc590577f944c062903eb1b0ec67429096ae62f55c0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-svarer.571df66977cb2093904568e3b5e9d533.png",
+   "sha256": "e065e012985f49268df97cb77d5719d22a6f951af453bd7376921db7718a4522"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-taster.364e65f202c0d52843f174a4157af805.png",
+   "sha256": "194370414e7c982bbaed4603e3e72e846eecc939ffad0682a4bbfd68ce141a58"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-tilbage.a95e69bfd9999731e23dc451ca9ed644.png",
+   "sha256": "c81d884cd7a9ff088bc8ba8cc20c75cff43592e279a785ed603a95090f83bfa6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-ud.e3db4823752e196649d25bd017a5ffd0.png",
+   "sha256": "868b2bf941ebc93f65e9e7d0a49aab9333f72f359b189929d1fce298e18ae474"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-ur.19275636f83075839d111ffa7fc62168.png",
+   "sha256": "0971fc6bc570ae4fda892d27b7e7c2aebf4a05205ad550d954482689e38442a6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/g-video.bfd9a41e73f758c683560e70d8bc7de3.png",
+   "sha256": "e7a954b8063cc252b9de9c542af373eddf4cb536f2a1415d0eb41b7cb0d18abe"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-aabning-kant.d39a7f72fc3c7464df03c7007a4b590c.png",
+   "sha256": "58ab99e4b48d44fab946fb13d72ff77e17167ce4753cbf7f2bf5e48ed5efa338"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-aabning.84ac3435f17ac80274231e7337ec5a53.png",
+   "sha256": "82e6f013122df97f2da5b5d56b8837932efbb161eabeb0ae16bc9fd81bf30ea0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-besked-kant.51e9385252a6fceb6cc704b3bdd4c865.png",
+   "sha256": "b5837cae9a1faa7ec87c88cc5a368389d55e13a4a0d3b0743ebace41d0c972ca"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-besked.80f3d0155a06fb55b7fec631e1f8d81a.png",
+   "sha256": "c92e5467e5ac00eede86032e59bf8a6a68865b6834bab86fdc12a452c922bc85"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-frisnit-kant.741cbb12db86dea6d770a47a473bdd6c.png",
+   "sha256": "15db6ea8455610a335435d91fe1beceddcdf0c7e5c812867948e5b651b4672ae"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-frisnit.df2b5afd615d579c6d58b49a56994bcc.png",
+   "sha256": "4d55bc82f7c776e6e7629a6dc8eafa7944a8d7dc2e711be350ae518d1aad4ae5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-indstillinger-kant.20b90db3c9555c8c8cf0ac62ed80562c.png",
+   "sha256": "7d11b37117e720fae4972dc2702d69902ef856be8caed92f1ac2991dbd2cfcce"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-indstillinger.834bb42171569a6ac88359d37cdd1c19.png",
+   "sha256": "60863230f998815e0b5c8f0edc09e4f16dd47ad8de2a253609d5992ae3d405e1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-kurv-kant.27df45e100401b4d4c56db70441b9038.png",
+   "sha256": "60b45bf6dcd39bb148bed45dae77a0e6cd3ae6d58972a2942c0f2a209d723e60"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-kurv.1c8943f01223194a4338795b4767280a.png",
+   "sha256": "d50c089c34b2aa465cd03a748eb086014689ae376484140e7af9d22020b99f28"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-mascogotchi-kant.47752a59b909cbf7693405273075a0a7.png",
+   "sha256": "2a045b43b3e67043b760319f577536898c94d8517f0737621b4e08f952901826"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-mascogotchi.0d8994c6d1c69ae8b86d297fa08fe4f8.png",
+   "sha256": "675a1918d9db6ed7f8abc23d36b4ddf7588351b4fbec45a33155a64dde052b7d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-ordrer-kant.f762e869c5f9213a70a24e4a4f732a76.png",
+   "sha256": "d6c63f192e2c2626967f34e948bc4b361615ebad1f4bb37360e3738686e25710"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-ordrer.8ad4fd80c18f885db2390444c120279f.png",
+   "sha256": "cf65d6bc8af5322d0384de425f935ac78a60b78e7be42b1f40b9871da494b3e5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-profil-kant.bc7ceaa8a3ee90105e57c7723aa81cf9.png",
+   "sha256": "b4475481130e560e77ddb4d76c80f2e9cd241e23f8df97474f2bf0b6138ff627"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-profil.d9bd4903c672f0b9378f32c0924eb088.png",
+   "sha256": "804a730b0328799d3f5bdc171b1f67caa0ba3636f8cd282706752b672342328b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-shop-kant.4829cae1d529db0f129a48d54b60eee0.png",
+   "sha256": "84a3998722abcc9fff97f97bfda50f66a2e217095b752fe06aafc579dc3a8ef8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-shop.dd4c51ec3b97a0ae444b874c9c5b2324.png",
+   "sha256": "4ff74ffa15593a02eaae126a79b08a329ca3f1ebfaf8086331d574a65d916bee"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-skridt-kant.6a79ef0fe06eea8b15560bdce6c80ebe.png",
+   "sha256": "6c9b59098db993e38d4028c11e8c9692864be214ba2322daac53fc9d42aa45d4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-skridt.92d54f70c8b532efe77e3fa49c00e9d7.png",
+   "sha256": "628e4bcf315e3e417cf0f09f14003ef48157cd6327e34094a73ac1ef19ff05b4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-slyngel-kant.55907349d9b081f919809956562477bf.png",
+   "sha256": "f6c6654150006e18cc37fc008e58ef4d1aeec11ae6a95d9a56a094b86c08f130"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-slyngel.cee73c5cbf83cfc79fbf2e719a27d9ce.png",
+   "sha256": "08c300393fc1d01f99709251a649213de8ea166089702e78603ad8a5db1da105"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-sparegris-kant.2f289611b435c911df0e07b5546810e2.png",
+   "sha256": "2a6b3ada9d58145625b96d76e06d545774230aa7f3343b81aa281fa01107628d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-sparegris.e62ebb17bd0482d40d787e073cf95ed7.png",
+   "sha256": "304c42ffe5af00c0d83b43731e057600b6cc9cfdb7589d3d72109f460483d504"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-telefon-kant.9b69b7eb0c4cb6f8c78c96383e5b09f0.png",
+   "sha256": "c417df610d7a8d2fc0d1e28954f657cd67d95c30a8295464d7c797cda6bc5dfe"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-telefon.d8ddc85b9e6b9660763bc3e23de14f2c.png",
+   "sha256": "9529ff85868f9c0754f3ba48bfe7aefa07bdb2c42535a3b827995b582ddf291d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-vaekkeur-kant.ac10a5675d3d7551d6e78c7986b6d5ae.png",
+   "sha256": "beaad806425bb88fd770222bdfd0fe529cd32798ec09fab47e784d4cf158fa3f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-vaekkeur.aeee38805aa95e05e4f72afd0bf108c3.png",
+   "sha256": "4e5c658541732546c2f825c7ee9a82738a215ba8ab8c94375270f0e8bcb96607"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-vejr-kant.1169129c6c6977970ff1131d8fa2512d.png",
+   "sha256": "2317c18479d3c69372f3f9ade538e9953c641d56b1303f0ed2eb5d092367a268"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ikon-vejr.21bea0054c12fafbdae4c971be14f070.png",
+   "sha256": "5f6edb39d42038ba974e0c60e6ba5376b40cb1a4471f8f9ededc326f13e61e50"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/laas-boejle.2d043d728ab78724b7d360a8c7035414.png",
+   "sha256": "f3af27a2c44b56c6226d9b2ff43a8ebd230317ab88113f78b696f8f41a10eb2b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/laas-krop.a5e21303a926d4c41b3d39b97282f2b5.png",
+   "sha256": "50b12a941c9fb5bde003b3fd15c94f01e10e8f475115e01e7d1ed6f190c4ea09"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/maskot-pakke.ffde3897596077525d0f89b1666313ae.png",
+   "sha256": "6f1f0c8edf5236cf742713d3c30d094dbd87a81714a60380828ef38cc75defb5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/maskot-sover.baffff161733b2c8524df85ee900bc49.png",
+   "sha256": "e0340e42e90e86c7bdb25b414b05676be9fd0908e5a012872662a9cb45c81259"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/maskot-telefon.fe909563490bb407ed74905741abecb1.png",
+   "sha256": "ed34253d6ba1a4b0d1274d329a49b4114e353457648d7cb1532de394da96c2a5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-BY1.a70fe65edb7bf85f16e491a80bbc6f04.png",
+   "sha256": "610da7521053e8bf84965fedaf725068b6374fed15e29489af79f032c9439d1c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-BY2.c0b7edaab15983063dddf42d28fb7c80.png",
+   "sha256": "6591881bc2d89b252931c5e8ee344f0499b7b26b0ba38ea22ba56b236fc26fad"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-BY3.ee67f4c35976078771fdfa8942914ce0.png",
+   "sha256": "6f54821f6c0e9a0f3998f90ad679cec998dec6aa8c385827a2fe70d64bf5211b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-BY6.72d36ea27f7af29d2947f379ab327469.png",
+   "sha256": "cf648c10ecda80189404672edfae1259880d8051fc3843d5a767d3662a6454ed"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C01.2583d3b089b6b5b674fc4167a74546cf.png",
+   "sha256": "1bb742cd34aa0be9681cbbc8ef75c79abd10b12b4bcabc9391bb3ce949fec026"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C02.99b33655148fa741dc90986d4e56d249.png",
+   "sha256": "34faa04590ce891bd978a0709a1f0084b2428d377887229ea79a213931a31608"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C04.c001cfbb34642294e2d629de1c215aa9.png",
+   "sha256": "00acd68c6a295411aed79dbe10fe52b8994093d6f586a6588c032075e5426c1b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C05.6bbeab997fa59807fa020367596b59f9.png",
+   "sha256": "97b59d07ad660ba08ba4fc785819396b2107dda7587e0cd6f33a0559cb8a01a6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C07.982228fb51ed88ae097c59d3dcdff6a9.png",
+   "sha256": "1bd7fa7b85d7155a44f5e4968139233af09353b8275357f3c70afd1f33a51487"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C09.40c07ed89a93bbb2e266f4459b4386bd.png",
+   "sha256": "bf7805b8bf5edc605dda294879bdb91371e5519e90d4b86c49e15ca609dc6d7f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C10.88fdbaca95e35682c3b6a2fad0a5f738.png",
+   "sha256": "eb9dbc08aa34bff1a45781b97fe2552154945d7efa2b7ba7b98862a9b48fb6c3"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C11.4e5370d8459cd1d7d1bc48ca10c5205c.png",
+   "sha256": "80ce34ebc0cfc70bcf0aefbcf96b8418ea2efc1e771903e9d99051a7007c70a3"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C12.413efb8c6ba951fb87990f7bea8e78af.png",
+   "sha256": "c5adb8c32d91956b5b2ec7010676e6dcaa2ce21b110128661515b227f2eb7d0f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C13.245b1a91acc364e8196357b4b1469e09.png",
+   "sha256": "c1dbdd0f9f1eef77f160d636179d0f79c504a1237a711ea111264427f3cc7b61"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C14.e5275101b99b65a28a38b4eebf828997.png",
+   "sha256": "796f296d29dbcde95432f1a160707c07b7af890ade473bce9eaf8006b3e3437b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C15.7529b3c1c1c44f159a776cefd1c70f6c.png",
+   "sha256": "88982664129bc48242645a8b87c6de1a837cd5dadeadb1358c0eaf4cae1a76d9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C16.2e55a0c0398891e99e5f64ba5a4c5192.png",
+   "sha256": "c1a6d7cfebe284f6da3aff8b65dc021aa46ae74e3e59270a015a686615069006"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-C17.c56e86dc529f2e56ad5778d49b9f3c7c.png",
+   "sha256": "caf4415f3981f470095cf9fc5893bc6ea52a0396ae7aec50b609cb13b599215c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G02.6b8a6bc04fef8b018b07479b60db165f.png",
+   "sha256": "ece4dde769c8c644374713cab449fd8091e200c8fe85a8ed212f66595ddd0959"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G03.7162062288cfe67b87a1e49a3354e18a.png",
+   "sha256": "015774e0cf402d71b934c858fb8b08e6e9850757ad41f8f5b16886fa39b09a6a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G04.4006532d3448e3b3f9f394aecfcbad12.png",
+   "sha256": "c9b1e37c9c5d88129eb65a58e376d8971834661d83dab233c11bd1de2824df2d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G05.525baecd609bc6e4709feca53ffcc240.png",
+   "sha256": "cbc0f7ed0e85e17d1f635a33634f0541f8bd760153bcad3ba73c03c340ddecc1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G07.f1f7a7d5625b4dd9a044d495d6308512.png",
+   "sha256": "c1c00925b7eec41768244b69912f25b148969bb98c12476d4ecce2a402ce32f9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G10.43b19734146010321d03c335611a8571.png",
+   "sha256": "16213fb9deb2966efd09d8158f7245f4b7c5f766a44c711108f5cc0ee42581ed"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G14.1c60741d0bb6512866031a7e4a886276.png",
+   "sha256": "17feecc0f41be5c56ebd2bffd99fa7260065803adaa2ceff47ea66e292efe7f4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G16.ab021296358781228cb73ac6f6c73aa3.png",
+   "sha256": "0009b5726e0ad7895a95c241c3bd75741870df220aa9c8ceaf50cfb69a1392d4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G17.5680f958d6200fe17efcb559de6fe3c5.png",
+   "sha256": "2bf96d2780a95ec8a0206b8d2a7e933d1c7ac74e4143096a2de82ed33ed89b8f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G18.1f3a423f1ec09cc936c4f81b2ba48e0c.png",
+   "sha256": "d75ebfd93b9db7d43b9fb10805b2a7e4d0acad0b143428c2edee632a31646ae5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G19.6995596715e3b88f2042ee4286e190dd.png",
+   "sha256": "3408b7ed5bbda10312a3986661c7ea1c1d4db1027187363ba8262a52d3883c50"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-G24.003ec7966a49c909fe4da550f41d903c.png",
+   "sha256": "9355b92234ceff16eb34c5e7a2ee1f7228618def7d0f83660e1caa0dafdbd2cc"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H04.769257aa3a9d01633850db2520d19543.png",
+   "sha256": "b6ffe28512b5d4b364fe7ff930c05245b65012e683deafccdfdfff028b8bf937"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H05.a0f46c3d9bfa73ed18e88ee23fb69bc8.png",
+   "sha256": "052d5d461451d8d083bf88c90dbb44c3429a160a63f6c03cc658f546b6dfc4f0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H07.13d7d729d1eca373257af5350c9a4f6e.png",
+   "sha256": "12f29689fd89b1378633a8bf7a54557d8c940abace4296e2a41272993b9ea2bc"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H12.da25937faab6525bf28e72ff5f1aab58.png",
+   "sha256": "754d321a46919e39cf9c1d5d8f03658f047f693cd0b09be110a39ca315419b7b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H14.f22e1795022ef1cd94703a4d0a2c4d9b.png",
+   "sha256": "961f92832c6a29c085b9b6bd1a1bdf3c7642c645a6b51ef4c1a5503aa3ca4c84"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H15.512d3785f61dc5631f70b51e6b2b94a0.png",
+   "sha256": "d2ddfd489e0401c23489eb45a8d8f168cceb5c322ab859966e03446a9fb6221a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H17.f929fe8344dfd6bf00079ad260445eb0.png",
+   "sha256": "44610cba4c1f1fc3173b664105b3796c6167376642aa80b175703ad29a385b8f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H20.5ae2918fb815969bf933f1c10e86b7f9.png",
+   "sha256": "ab95ac1db425e77396991d1b91dda056dc7f3013a39f1369d691189a90fe9ad0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H21.6c60af08140deba8bcb8818aaef09f73.png",
+   "sha256": "e61e93154bcbecba610f0b6a3f7df2aba7458792d4483a72b8ed55e88b0d59d5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H22.6405fbea364833e36c6efb7f7f7babeb.png",
+   "sha256": "59fe3de63d3846f594cd1d6051ffbf4c3985375ba15e18e74adc6d50210c8546"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-H23.05025ccd765061fa99f61ac526d7b7f5.png",
+   "sha256": "ad90ad774ee7d31ce046d53d67e00c5b1efd42fbfc30c3e3eff5e9716cda4407"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-HU1.732232070ecd1c19aadcac6478388883.png",
+   "sha256": "9d9b1af690b176cb7f6fadab09b266728a3185b94714e668aaa4250cc3315bbf"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-HU2.2054e3d54bd81eb9bbceacefc0d1a1b9.png",
+   "sha256": "4e44df2b6056bec7c33f90fbb8978c7b17a382f9caa35aa0231ba35ab16a8a21"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K01.092ff06ef7dd455b1be17e638df7c88e.png",
+   "sha256": "652ee90a203767e79020c82cf015e4b852d2a6ad94c212f554f921600837b308"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K03.58ffccf57de930b86e85cb0f8e3069e3.png",
+   "sha256": "bee5ac4a761b99b748db311df9f16bcd30c4a507ba6c24123f8707619d82c85a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K04.d1f2335f580b021d007580ad23c0b4aa.png",
+   "sha256": "1c4e00c3c1d41fbdff31b8fafe2a0d16824981e8a26bb6f4343a6d8f4adf7efd"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K05.4224fb4425d58924c98bb708c82c9b9b.png",
+   "sha256": "5e1b7e8848f27b4a2f031441dde2b9b139696b1b505e6a9e9142f6c6879266bd"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K06.8f7894df98407041bf062c4a340734d8.png",
+   "sha256": "37ad6933f869d9b6a45e002460b32224fc6c960b7b3adda24a965768236a9cef"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K07.e84f19c22400ba7305e9a4cdd9ae5325.png",
+   "sha256": "b76f0b925da05c45daca0c31980346e81f6b4db33bffb7b15c472fd74456d5b6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K08.a8566660d9d16d3d3c930d5726175cd5.png",
+   "sha256": "6c2929090dc35b49f60cd0f00bfb7d67e7a8fa1cbd161c4acda5350bfacc4302"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-K09.aa4420b0ad9b5982b6084d88cd365285.png",
+   "sha256": "356c89198cd0648c0a989ad3ad21fd07797f0365b5981f16eff19a76cd526f34"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-R02.c49673327576710f8b0476856792433a.png",
+   "sha256": "33b64579b3b902cc125b946cc8f31bd388c8c1841ab58065d3102a25228fbeab"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-R03.9bd0f1a64797238d9e41dec5cfb3be10.png",
+   "sha256": "6c4299bcd83646b0c6e27f8fdf7f3c05ad69c4384108977c4320c0753cb05f0e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-R04.feada91ecbc17834d2e9f81e15b1d9cc.png",
+   "sha256": "78daefb5f147afc07e4c898690340e6aaffa5b8024b0a22298dccc2fed8e9671"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-R07.dc293ae07a0756a7a02617f6d58d5eb3.png",
+   "sha256": "1c5438291f556e46bc675074de74d8c7918ced4214b6fb7ff82f4b8dd5c26b60"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-R10.6505373e12225c1e2497264393de3510.png",
+   "sha256": "9e3b8a5883844d39d5b74c0683f167a7cf85614cc6344cacd7ea38ab773a6a15"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S02.169abb89972066c8b187716187f96faa.png",
+   "sha256": "6aef0d2d24cc5f0c9c15946c39957c9a0557e5d27c919fdc0f4079372d948bcc"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S03.713832a1c54e05f8e1303618f5141a60.png",
+   "sha256": "188c8d476d79288388f56ab8a49181596a3717beb927510f6defb58f6f44946d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S04.8eb7687f6313c97f0fd51e9ce91fd56b.png",
+   "sha256": "669c2ce488906194107f4653e60e503f790645a9c849f74ecfb1b5cebfba8590"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S06.669d900a6e3e5f1e49393d919aafe36c.png",
+   "sha256": "37e88cbf561ebce49c7506b27925d9b4f3897600233299fdde7a88a8ce83d06b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S08.e6c3d0dae73a30724beea4bea8b22496.png",
+   "sha256": "1905953fe1127dc96f1ecd02a70dee7036f9027f4e0fe5920f6db889670d66bb"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S09.d2eb7b0055098658655c9a8f04a23d7b.png",
+   "sha256": "4e7e888fc751aa0aae75e97317a24fbd5a53f34b543e2bd88270ff442f7acd13"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-S10.dd009632e48c3967af53853a9f358c44.png",
+   "sha256": "c962bfbafa1e7ee90890970c6559ad4ff2df35f15a49996f0bdefad47086987a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-T01.1bfe305e7cda938af543bf51a5579851.png",
+   "sha256": "4eb963199041c8776832f02670acb77c37901b9f6412c149fa39eec4ce04e1ae"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-T04.ea8fe41e84297925775db41a65899a41.png",
+   "sha256": "18cd90a856353b4f389e6581e87728b0e42eff7d84d2c85c34d26ee6feb2cd94"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-T07.239170e42615a316f17c202bfce7a0e2.png",
+   "sha256": "9f2f9e1ff96c7f8c59bd42dc67a4a836af57a4d4ab062e30e9d6208dcb24ada3"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/mini-T09.18d76e4f5a73db676e94b22de8113fe9.png",
+   "sha256": "5b5e8b4c92a3d7ae4afc5bbaeae6a9bf1a3af71b2b8c8704c26cc49d723a8b3d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-aabning.2cbd106e8f045e2af6f93289af78d8d9.png",
+   "sha256": "010dc60e8eb8acdd5342395b60c10362479ea0e48ddcc8604bcfda4153ef96f4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-besked.4794f2230e535c4e9f94e40843e3345c.png",
+   "sha256": "a07a7f17735cd30ffbdcb63ec94b75e0ed1b742d4c28a5e8fa36c7c285079617"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-indstillinger.2c458db2b481025a79068c033fac7459.png",
+   "sha256": "5def27178d6fc994409b2931679478ef7262262c939ac71c543aa7b9069e662f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-kurv.ae19ed48550466a2828b4d93f69fa880.png",
+   "sha256": "eab8abbf827a37a04245114520a5ffe7d952aeb71cf09bc8eb9c3023296823c6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-mascogotchi.b6832d7ab130f22e5ce2f4b9cbfc4281.png",
+   "sha256": "b542a33031d2b1a9d0038a082bab84610cffe515f739f948377f30fc7825b3bb"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-ordrer.240b9b1b167646d214b98818651c94b6.png",
+   "sha256": "874ba1b188653821b7f33344f7d1db88e5086479408bdeea5c4732bcd5300526"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-profil.73b19a049452a6240d7072eb7d8f40d5.png",
+   "sha256": "d35c301faa163c187d8f5343f9dee5122360d09029e09c896ad203941f5c6f9b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-shop.6647f4050f3232209ea052582c07d2e3.png",
+   "sha256": "9f85eab150d06e93efb59121d2a11e7d375e52bdb78799468714b5e79f8a83a1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/o-telefon.d988051adb16aa78c51e9553cd957cf9.png",
+   "sha256": "a699035620f56fb6a1244b38ade3f342ce3376a5ce291de77ea155546e1a80a6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/oe-kant.8731fbc057e07523c530bc66452d4c40.png",
+   "sha256": "3c8b2d947e5ecdc771831146475a07a85bc628e0e1932989aae2c5413e2cf1bf"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/oe.6d7217842e1f46d4929cccd058db245b.png",
+   "sha256": "b6d64ab8787990c1f8c596c64656dbdc2eb7506a1afa998f417b0c352fd0869d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prik0.1725b675ffd6e27d51d18416799e197e.png",
+   "sha256": "0952407848d3ee264c261f061ccfd99dbdebaa4973cbaa71a043314e87068644"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prik1.4df130dd3068b02ea7ededa641e91be0.png",
+   "sha256": "78abbd952822f182072c4f075de62ff84a9f11a1b41cf80123d846f6d6832465"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prik2.8ae5e34bff670d69e33cba7bcdc1ae2e.png",
+   "sha256": "e61605e64f9120af5835b00bfc2da45a069f6ec292fd5b4827c073339bb7e31f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prik3.890b89a4956d653a288eda93c784854c.png",
+   "sha256": "7c5ec2034a447bffbb1f25c8125b102b1e58f0d5b235a4616e523a582ce4d71a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prikf0.2753527c74115f953135db50a67e5531.png",
+   "sha256": "9c21cd834f40bfff7c51d62f2b9a2265c4f3d3c77ed2092f877a369e51267c02"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prikf1.9d1394885c75fdf6f76b17e8fe2427a3.png",
+   "sha256": "7b245d97b049db2c5476a3740314d0635bc259999dc545c77569f939061c26c4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/prikf2.f355af054199d1949fd2c24bd8c60393.png",
+   "sha256": "831c2c3d319a1c14e7f5b159d7d8c543cf45cb354cc1e648df36fef71dd0fb1c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring0.477933526ffcc62341876b138220e9d8.png",
+   "sha256": "0e31211fc7dcb8aa97769b0ccd3f17c33a6244eebb490dd98804cf957512a34e"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring1.78b0bc616b00437209de2356bdd66edc.png",
+   "sha256": "b771f81c63f4ee1e96b9b3ffc2bfe9923e0b1eecdd38b23c6d51da421e170190"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring10.904030ecb8d425c4980a21baf020c9b2.png",
+   "sha256": "df1645369519d107791cf90f059645c89c7618a35a06288ef68a3a7955524a07"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring11.38075520b25067c2b6caca8070478287.png",
+   "sha256": "5ae8717687da926b500e8445398b3b8605718836bb5a466819a3a689febe429a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring2.17d8042f1231c90b95b4d92ceb528be9.png",
+   "sha256": "491bdaa933b6bc239781df037e94197e8604b571d16950f3f13f556f248460ea"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring3.22e4a2cde48d49c123b9027220483876.png",
+   "sha256": "37f794e84f962be246805f1360bceb6298b191ea8bec95d9a3e689c0fea98369"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring4.541d371d3fac2565d60a85b50b8ba72f.png",
+   "sha256": "afbc4d17057a77bda4dc855756294997b01fe307c90ec51d218fc5363f5ab868"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring5.92b5c0ccf0be86dcf42eee069dbc9b85.png",
+   "sha256": "524b5b922fdc81636d50ac405e5a2965b4dc3c9ef92caad85145dc931414881f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring6.a4702a6d3ce52e9d89d1e79b1f53eacd.png",
+   "sha256": "b55955bdca5c367b0ab025e5a6a8a6afe21f18059bf823a0858e7532ccf467a8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring7.ae36d5ecafc45817d7861c1c48b76865.png",
+   "sha256": "d9b49012aeead2178f87dad1ab955f2c6c399abad9db22e7df37d9e506f344a1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring8.4dfef36fba077962fb24debda56068ee.png",
+   "sha256": "29eaf7f1b517be07f3b85b0a2c39b9f1ab39d5ff93c33936a384bf43c99b394d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/ring9.9d7e61f846fbfe28c421f53d18bed6b2.png",
+   "sha256": "e05f5d41b9d999a20695ceec71d19bc56a2a653cbcf568ad92e0a6317324786a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/roer.9fda15f836b33b604827ce5e2331b141.png",
+   "sha256": "2728f0bff036fdca4404ed70b0c8557a98631837d7d1f9e40ca67f1180950f4a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/signal.d1620049823412e87c3679fba3ca676c.png",
+   "sha256": "2a355c4543e89252ef39e33442c407374571782a19f8c641f904e0fe42053af3"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/skive0.fb597bfb7282de7bc5ad1e4d763d5c0c.png",
+   "sha256": "38e0aabdaa58fc21c417a62310cd40a66ebbbc5e21a9ead241a18ac7971c5cd8"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/skive1.129a8ab7ed3359e1f604799e93e2b3e1.png",
+   "sha256": "345a4dbef003a3dbb756405e4c03c9a00f581ce73a3d2cd41dbbf3e1495204dd"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/skive2-kant.8700d41df94cb6627a631581ca489698.png",
+   "sha256": "32ee25af2980c1fa90769a930c3d40e7dd17700aed028e5b679c3e76c3971be2"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/skive2.53b8150e5222859875cc034e8dda3aae.png",
+   "sha256": "af3d1964c5cfd5b1c97d8b70b3cc1fd4c71f9615beb346a67ac7936daf6e4388"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/streg.08f2b6e39fcc51a5726b67e9d4343933.png",
+   "sha256": "86eae3d84d538fd01122093a7a3bd767d888c617e9369c4ae526210c2ec5ef01"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/hjem/wifi.73157078718d4de16a2e251e739a0ae3.png",
+   "sha256": "62c3e25475c56f3161f5fbd838510d956222a8615d550e7470ce298d5bd1c0e1"
+  },
+  {
    "f": "app/assets/__packages/assets/derived/ikoner/hoved-blaek.36e9e47b543d3d72095e95eeb996b6ff.png",
    "sha256": "f4e294ced35077860fdc0379004de8f467d1454614ba0d8b57a0ba9f2566af96"
   },
@@ -248,12 +1368,196 @@
    "sha256": "48afd7d76fe3f960de47acf837fcd3c4f21405fa68aea0e258085d3830163fc5"
   },
   {
-   "f": "app/assets/__packages/assets/derived/mascot/vogter-600.9434ab67317731940e3380ca08dcb19a.png",
-   "sha256": "ff77d42056af0780b0310efaa21dcaba5deb643f2e1b920dae8ee3b66267a86e"
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E01-360.3e451e414a92f24d9b8de202101c5546.png",
+   "sha256": "5571fdda6d634dc79815ca50c225201746176a37afd179b964be94c8b7871b36"
   },
   {
-   "f": "app/assets/__packages/assets/official/brand/meander_tile.2d8165c241665f7b8e13fb6ce7e354e3.png",
-   "sha256": "49c843ea6f807f6de606d120ba97ae93ef98d66e91aa39192e4ac2638c6bd776"
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E01-720.4429370d33e0091945796e9cfe0d574c.png",
+   "sha256": "ac123f1ce34e2a878373ec53d9f4193d5d85d93870eaf2a1abc74f3bf72d00d1"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E01-ring-360.3b347688f0da8d75332eeaee0d12b8f5.png",
+   "sha256": "bfbfa6490db83083b3f2db05c5fa1b0460627d19fc8064ece45d80212bd16c45"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E01-ring-720.0c579568cfae1685398b044e0e5a1d5a.png",
+   "sha256": "2366ea3dad64f10e234698225fed852394e4da70daa3a241445cb57edcd8fbf5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E02-360.23ba375ed17924e9cb6d1092402c3356.png",
+   "sha256": "4a0f93d5c4230dccc0d07709f281ddfbf01348c084fc03029635077f1141ef8f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E02-720.fd689823f6d7fb86d20b76a584a28ec6.png",
+   "sha256": "78921e8f949c01e3692c28d087b287d16cdc22f946571bd00e3b9ffea18f82a6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E02-ring-360.ec5070204109bede57e1db779adba35f.png",
+   "sha256": "f2cb25fe5cc5361ac9b4eff2f32649a197238f01a202ae115a56b207535ec407"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E02-ring-720.89c1754b74df7544b426da01e44e1add.png",
+   "sha256": "980bf8c2255158b7d86b804bce24db8d04f83d4b1401706f7caa0eb783e06793"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E03-360.ce75c5270770250f25784a5f691a2720.png",
+   "sha256": "999207f88cd5df8e4b19958270b1a79e4559e0c65b057de4c7c8a40bf360253c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E03-720.e746cb2b994d4dc73ba9ecaa9f57af07.png",
+   "sha256": "1990e5b1f08a0333f6d37d046f390fd043307c79483eea193f9aa198de4b37af"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E03-ring-360.7b47cb3d2fcebb018a7bd2f63d10c3eb.png",
+   "sha256": "24e3bb9aa0012fae6a19fb05a4eb62cbf631c0e18a86385d9afc04b6a9fc0c93"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E03-ring-720.bf49e1fa87c56b52ac38291358cf308d.png",
+   "sha256": "a26631c9e771832b7833b1a29098137014b650aa76e758928185124966ef259d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E04-360.8a5db88163cce03f99f4aab53e64cf41.png",
+   "sha256": "ad9670bd321239b2fc83ff2578d62d722817c0f5782bfabf20a39934fddd7e06"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E04-720.4eb9f573604ea4253c4d1090bc9762e1.png",
+   "sha256": "3c57a43679c50bfe2c8dcc013de63acf193f0af0183d4cfede4d051da841c881"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E04-ring-360.bd358d53e278717ff0a093e8942e5da7.png",
+   "sha256": "915e2a3d3683504bab42bb7c262eb3be3ec1bc6889cb5134eaa02894e5d85b35"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E04-ring-720.f063fcb9bab7e7472d731328aa272551.png",
+   "sha256": "5e4837ed0e853c610e11a13879e5daa9df25a0582573550a1a7e14444312bddd"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E05-360.0e1446dd0eb27d93e8bbcd25dfce4d58.png",
+   "sha256": "8bad02492fc2a93841b269eb1f34154b082a13b3252924de89dfa308b6975619"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E05-720.709c701dcbb1484ba8a4352a07898cba.png",
+   "sha256": "221ed48c75ca872f2f99cc92dc5ebbd5c2427e2dc73a8d48d7b837794087ab8d"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E05-ring-360.14def7456d5d9d25ccec3ddbfbd055e5.png",
+   "sha256": "425244c85b6ae16db4278d57254d3a2118d0b9efc4a9e9be58444136f3026064"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E05-ring-720.4bc8c728cc1b68a587b152cce25cb54d.png",
+   "sha256": "0d723e1fe36e4229a122d3d602c29637de2c5a37d5cceb17879cf25ec7d11a7c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E06-360.b5809a637971c21a7a37affbe715da4a.png",
+   "sha256": "7f9969677110e962573032b835a26c8b60ea5a24297a62ab4a637454ac1e7a40"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E06-720.6cc9dbbed22e7572498ae8fea98b476c.png",
+   "sha256": "af8473d4d58d5fe7022aef2fc3ed171616bbc4137cb33cdcd8644081896fabd5"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E06-ring-360.619e6211353b8c975cf8a810a7d00b41.png",
+   "sha256": "1b359cce9e197de0c87a8251d6779d0814ccbd3e9a4c653b2cf4bc72e865eeca"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E06-ring-720.e1a1e2f6584e9b98db563afb3cd3cfee.png",
+   "sha256": "d4ff69d54731f1aff01a04e7a4518da1f7bcde11fe76510f29a03932177e5856"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E07-360.85f8d0208efa522b454d5dbdd5b7cd9e.png",
+   "sha256": "6a38becd35d1ad70cee9e0c7fb88ea4608c33f86241f775e5a4760b56a5e8525"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E07-720.a322134e12ebe3230736a50df2818f42.png",
+   "sha256": "45e0ba741cb65f3345632841f38eead3ef55cca081e1925ee3f398d6fcd8dbb9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E07-ring-360.3c29918b246440df9d74f9fa0915f511.png",
+   "sha256": "7a59e987ae47230141cceb1640bfb3d1376ea244c68cdcc5ce26b03939d854b0"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/E07-ring-720.22f58941b4c9d0b6ce2e6683d6287d88.png",
+   "sha256": "da24c76cf362c3bb5a697d594ebc7a99a77f50c7635e1bfb4aef2291449afd7c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I01-360.a0a443de362c153907809cd8a8d205d6.png",
+   "sha256": "ebbbd01694fa6620ed1271864e49fd45f54d4f1f3c3730647f96cf2ae7012695"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I01-720.2f50d4579b124117629ce609376473bd.png",
+   "sha256": "2caaa56aa573b074d21286cf5febe2997d7ae6beefbd3f4f48d1963012c24ba6"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I01-ring-360.f687c53e5db449231e89798cbd549c3a.png",
+   "sha256": "b39166e5d8524a41f37eb9e335125bd5b898321a683c0ffc2605e18592ec2a12"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I01-ring-720.a20da682075150741900c3e1fd4ecdfe.png",
+   "sha256": "001ee9de6654b50c87bba18852183f74d2e28e51b5b265dbfa9697005475a67f"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I02-360.d23d7fcb2f783a00d10a74ef89c72a93.png",
+   "sha256": "7194218470fbf52f0329270e909a7147495f8f691f48e0a28a4dad2d1fdda36a"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I02-720.212bce7d992fe95efaf1ca9fabee9f26.png",
+   "sha256": "3b3637567cf708dacbb54b2bfb2911f55018037384894f8fc99c6b2a7c5e378b"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I03-360.4f05792ff75ed5fb5031223cb239a8a1.png",
+   "sha256": "86d4517425e7cebb505ea0b6a71aafa22aef283270e4efe5d25e05d23f3fdf4c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I03-720.928f4051db9249ea8cd0f62706b083f4.png",
+   "sha256": "70dc6db68919dda33fede041121617fa22b67a9aafdec9ec1d1a15731e836b04"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I03-ring-360.56b7e724985548801cb95abee8b9f66b.png",
+   "sha256": "835f9b7bcac960b57f5b5d6c14f15773359da7e65b1de235c383822c9a3e28f9"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/I03-ring-720.a64c9b1d182ddfe48f2cafd943af61ab.png",
+   "sha256": "0b3a5062c440c0fdf495805cab125abe76938784adde316f4c9e6f2713ec7128"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/K01-360.92cac4d5175068c74e25f766041afeac.png",
+   "sha256": "ac3152c8ea603b944b25624f07e961be44f6ed952bbc525dae7bd20ad5d65e65"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/K01-720.ce11f7badac4753de5d77166f0270118.png",
+   "sha256": "52e2a8a16fd44b8a30f55bd734e79ca4f7f3e6d9982bb3f52944a22f5c0df473"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/L06-360.0ba69bacf72d09eb19cfea4d957b3de4.png",
+   "sha256": "ab42e2c2b1847abc4cb9db84f1d25f0be909512073f04898428955dd1accbcff"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/L06-720.7b1f0fdac9b6f8b1c3c8d96f315e475e.png",
+   "sha256": "dc0c1255e2eea7c503e2f8861b00b173e561b3b583361e84e4e2d85f9e7d8363"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/L06-ring-360.2b895891d50d69f2613a4776925afcd9.png",
+   "sha256": "f004a2d89b74044e2a2c81791f202a61d3c6d963270f3eab1dfe87762a002171"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/L06-ring-720.f72ad4bbd918f0f8ed4eb9aa11330a0f.png",
+   "sha256": "25e7e08f562f7d5e258c4b88230f64b0d4c66c56cbe09f167099c58880f42092"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/S04-360.21d3648a1e818d92eb36b41a541301ef.png",
+   "sha256": "a6fa8304ce05c6bb43bfaede9ef0c5e0f6164379beb834f624bf464b0820966c"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/S04-720.12e53694ef444dded794ab9d224e18f6.png",
+   "sha256": "47632c8a791c0e4a9895221d70e010ded3f34dfe1b1a1e5fb5b22b1c12879f63"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/V02-360.3391b336c524cb2289b7b10f81a513de.png",
+   "sha256": "b6dd5483b40d845c0a4c3acc35cb196d5cee74447f93a0ed92c54ce2df65edc4"
+  },
+  {
+   "f": "app/assets/__packages/assets/derived/mascot-ark/V02-720.1d8b704a66c933275ab8911b20d9762f.png",
+   "sha256": "9c3ecb515601a1decd9bf68aa5e5fc8bfced27c0aabd080091061e89b6872878"
   },
   {
    "f": "app/assets/__packages/assets/official/brand/wordmark.eb552a06542ddb2a85858ae767c85463.svg",
@@ -276,12 +1580,16 @@
    "sha256": "cd161cba3a3cdcf68ad721920fcd164c87e7b7cc9e6bad510278c3fa378d91d2"
   },
   {
+   "f": "app/assets/__packages/fonts/ttf/SATusch-Regular.2b6e76db2ace4ab7c684987b281ef795.otf",
+   "sha256": "953ed682982e73457c0ece4cf63bb1ed6bb228bbbe21b7c2d5df7657d4c2b331"
+  },
+  {
    "f": "app/favicon.ico",
    "sha256": "e51f5edeac3f229adc1de4178364493c9d450a617796c2996e176710f7753561"
   },
   {
    "f": "app/index.html",
-   "sha256": "0c5cb57d533a49eedd424ff57fcff788b4e4027e4d3a082b3d5f42109e9bf7d0"
+   "sha256": "bfd618fd7434f16f0339eb5207967bbbd3dc46b5971d13fe72c8388fea2be6d0"
   },
   {
    "f": "app/metadata.json",
@@ -320,6 +1628,190 @@
    "sha256": "ff77d42056af0780b0310efaa21dcaba5deb643f2e1b920dae8ee3b66267a86e"
   },
   {
+   "f": "assets/products-hvid/grinder-2-1800.webp",
+   "sha256": "1b5412435d745681a3581e11add7aaa5acb07956ef9b270a2c82a847f7ad4a7b"
+  },
+  {
+   "f": "assets/products-hvid/grinder-2-900.webp",
+   "sha256": "4864f9c3b3edc237fb6f520937debc8316d9dc36208843e135b199a1392d671a"
+  },
+  {
+   "f": "assets/products-hvid/grinder-3-1800.webp",
+   "sha256": "9700c41b08f070caf0b9e9e0ef42ea701402d58cb6bfb1954c30dbaa8b7c14e0"
+  },
+  {
+   "f": "assets/products-hvid/grinder-3-900.webp",
+   "sha256": "b1db6b1bd674f336090e0646efa056a2ed7500c001d769df63c50650ca7f6f48"
+  },
+  {
+   "f": "assets/products-hvid/grinder-4-1800.webp",
+   "sha256": "6addeacbabbc8dba29c5cd2b1e3f14faff4ad95eee66125f86ccf2535a2f7686"
+  },
+  {
+   "f": "assets/products-hvid/grinder-4-900.webp",
+   "sha256": "6168bd450ed94fbf219043c54b95d8f9570fa2680b9b30d87e21737f963aa613"
+  },
+  {
+   "f": "assets/products-hvid/lighter-1-1800.webp",
+   "sha256": "13c0531ca5ad8d627ecde74df3982370e6250833e46a29bf17b66956f52d76bb"
+  },
+  {
+   "f": "assets/products-hvid/lighter-1-900.webp",
+   "sha256": "d92372d8bc2565f6c43aac62fb5a56f529e56dc2c689bf4fbb0fbead5f9696e9"
+  },
+  {
+   "f": "assets/products-hvid/tee-1312-2-1800.webp",
+   "sha256": "c8d7eddc685d2d3edeacc408cd02bbcfad46dc674a7fee7acf44f3d2c4563264"
+  },
+  {
+   "f": "assets/products-hvid/tee-1312-2-900.webp",
+   "sha256": "4fa94a3a37ef304ed17f222b24db3bca2868400939f64524ade37c718259389e"
+  },
+  {
+   "f": "assets/products-hvid/tee-corner-1-1800.webp",
+   "sha256": "07db861721e572c7249baec49f0efb3636a67c01aebe7aa924cd450307f3a039"
+  },
+  {
+   "f": "assets/products-hvid/tee-corner-1-900.webp",
+   "sha256": "d0c3da245db8c4cd61c5a609e4081de0599e32303bd42bfb10e074303f4cbc8d"
+  },
+  {
+   "f": "assets/products-hvid/tee-maskot-1-1800.webp",
+   "sha256": "5ca2f6be6272027aad7c4ec12437b42a6abb489a7e495dd8adb22b1c00face0e"
+  },
+  {
+   "f": "assets/products-hvid/tee-maskot-1-900.webp",
+   "sha256": "65649e05cc32c604865778e2ac8362e454a5e93c912ae248a66a3814a572436e"
+  },
+  {
+   "f": "assets/products-hvid/tee-rrr-2-1800.webp",
+   "sha256": "d3c578819a0a0cab88bc29a5f292739d51f9a21d6aa570bbb9ec43a5d4148d1e"
+  },
+  {
+   "f": "assets/products-hvid/tee-rrr-2-900.webp",
+   "sha256": "7abb38c2acdcd5d4e56ca488cf3aaac6147bbaf8a140b0e4c144bf38b8997388"
+  },
+  {
+   "f": "assets/products-hvid/tee-seen-1-1800.webp",
+   "sha256": "26b2c06e73be7ebc7c2b485c005afc2137ae70b47bcead434900d54c2502ba6a"
+  },
+  {
+   "f": "assets/products-hvid/tee-seen-1-900.webp",
+   "sha256": "7d4ef87ac7c23bf23a6c18e4b0ed590c2f3fe43791826c60c38c51bae541c620"
+  },
+  {
+   "f": "assets/products-hvid/tee-wellpaid-1-1800.webp",
+   "sha256": "e968e922b0cc7f422e32a1b0dc6d2d06eac341cd18f7810ddfce32ad0cae584b"
+  },
+  {
+   "f": "assets/products-hvid/tee-wellpaid-1-900.webp",
+   "sha256": "39059455fd01d26226f29486d5dd550ab8f34cfaaef6cd1ad11b5b4522112b52"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-grey-1800.webp",
+   "sha256": "fa092d28fa4b7f947d122d4ab62362c548174237355aa4b133dcae09908d3b22"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-grey-900.webp",
+   "sha256": "15f4975ff40ac0126c2fbb61b48aa1c9ef68a8597f7022d38e2cb504eaf083c1"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-lilac-1800.webp",
+   "sha256": "e92c49a38f1d1a5eff3b92197083b5cd5e82544eb1e4fbfbc11e2c76cff84d61"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-lilac-900.webp",
+   "sha256": "9c840c3ec06bfae99c3d35a95b76a990b4ee71d09b4927cb692d98934ab9c6fc"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-orange-1800.webp",
+   "sha256": "fdb0fbb818a90ee2ffdf7bce5a07e14cc3538c573d7b38f45ff2e37118e9b6e4"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-orange-900.webp",
+   "sha256": "be69656a6f8ecd0d1490bae9c08b553a7af80c7fb96500f94378627994ab58d1"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-red-1800.webp",
+   "sha256": "a5f736a39220082a7a26c7e36b0bc776e11cac5775c5683abe0939dbfea5ef74"
+  },
+  {
+   "f": "assets/products-hvid/trap-hoodie-red-900.webp",
+   "sha256": "136a47a8db4079574d51d120167c17c21e7035f070a83211246f1bc053625197"
+  },
+  {
+   "f": "assets/products-hvid/trap-tee-graa-1800.webp",
+   "sha256": "dedcedc7d7b6eff09447535f3ff4fa5e1c11d542a52bc358bab4fe5ab88ed14d"
+  },
+  {
+   "f": "assets/products-hvid/trap-tee-graa-900.webp",
+   "sha256": "02b55f2993b392111c3e7eaebb012c3bfe736b21bd5c9a1456d2b1de64694b7c"
+  },
+  {
+   "f": "assets/products-hvid/trap-tee-hvid-1800.webp",
+   "sha256": "d62be25df3a06364f5231baea8a01668c0f8cc9c3c4ec3ec61a4db683d5abb59"
+  },
+  {
+   "f": "assets/products-hvid/trap-tee-hvid-900.webp",
+   "sha256": "ea86e39f1498dc15c906b93c79e8fa67589d4e18e157476da41034bae930594a"
+  },
+  {
+   "f": "assets/products-hvid/tray-1-1800.webp",
+   "sha256": "a69208b1965aaa42ca394a88100a7cc7f19a43d162fe9971629f6d2a5f577b78"
+  },
+  {
+   "f": "assets/products-hvid/tray-1-900.webp",
+   "sha256": "bd092142e3315b211de97360a14a133ac9c7551a31ef2ece4a263b83dfe68702"
+  },
+  {
+   "f": "assets/products-hvid/trio-2-1800.webp",
+   "sha256": "23bf07a3dec3670e08e45cec12c58e29d6c0a2fade6abd8a7cb5e16944ad1625"
+  },
+  {
+   "f": "assets/products-hvid/trio-2-900.webp",
+   "sha256": "534ae1d0e246bf4e1f934db733277f9872a988d37c78b218feec7841fcd9fc0d"
+  },
+  {
+   "f": "assets/products-hvid/trio-3-1800.webp",
+   "sha256": "3655a415bf3ded7d5fdc62a018e4cfb896a51f344f1958b12d33bc0209ba5b12"
+  },
+  {
+   "f": "assets/products-hvid/trio-3-900.webp",
+   "sha256": "4faabbc8c3c2b91384c4279556d23675c3c6d1f797e77bc3a576d047e863a77f"
+  },
+  {
+   "f": "assets/products-hvid/trio-4-1800.webp",
+   "sha256": "6caed1b887583a1601dd760adf8dd683cf358182321a4fa0be1a4747e3a8fa6a"
+  },
+  {
+   "f": "assets/products-hvid/trio-4-900.webp",
+   "sha256": "3c689b89f2790e5760eb4fca5abf89035a0b57f403a2de5ad2f704d745a71608"
+  },
+  {
+   "f": "assets/products-hvid/trio-5-1800.webp",
+   "sha256": "372cfdebf3685d10c50a2a3b7789a16c8c45a0bd7de244ddf669ffb8659654ec"
+  },
+  {
+   "f": "assets/products-hvid/trio-5-900.webp",
+   "sha256": "1bde43eefc32672d2e227f3d57f08180a8b1d0ef9a0d53b3752be0c3c242e6a4"
+  },
+  {
+   "f": "assets/products-hvid/trio-6-1800.webp",
+   "sha256": "9192980ed83772930631f85c65ea348fb5652f7ed024a54fd6ba9974e5f5c018"
+  },
+  {
+   "f": "assets/products-hvid/trio-6-900.webp",
+   "sha256": "ae0ac7598f0d0e13d8752ed8553796bbf4b31c8f8bf6d3c58560f276e077e9ee"
+  },
+  {
+   "f": "assets/products-hvid/trio-7-1800.webp",
+   "sha256": "01c360fcf8a47d66da5f78284366f7904c4508cf55b9648c308dad9127fba4aa"
+  },
+  {
+   "f": "assets/products-hvid/trio-7-900.webp",
+   "sha256": "d805e611f810621b79e214a9aadca72652e44a7af30ed8d087c567c6fc13e062"
+  },
+  {
    "f": "assets/products/booklet-1-1800.webp",
    "sha256": "d0b27618817963a2e2eba2c8fc8a0eb3cf0f51c5dbd3f7d9b2f02b707e2ccaee"
   },
@@ -342,30 +1834,6 @@
   {
    "f": "assets/products/grinder-1-900.webp",
    "sha256": "f0ea57bad65d86029ead21c6efcd43227bc7ad9b2b92b48a1726416de62f581d"
-  },
-  {
-   "f": "assets/products/grinder-2-1800.webp",
-   "sha256": "7556ce3b70ef5069592cbbf87fec32fd18545521ac31f98858aa0f3af8e7b5b5"
-  },
-  {
-   "f": "assets/products/grinder-2-900.webp",
-   "sha256": "5c291ea6b4d5895fc2b51289002e2f79ed8972c3c86721330f2ea6240ccfed15"
-  },
-  {
-   "f": "assets/products/grinder-3-1800.webp",
-   "sha256": "0b1a20ac1c69ac2a9f2185dbae50d4582ce55b5c3b3b248a71fa87dad440c601"
-  },
-  {
-   "f": "assets/products/grinder-3-900.webp",
-   "sha256": "fc3e4b1f27cac5ea67438e864a0b81dcc586101e80d9c0fcb7837f7e824984a2"
-  },
-  {
-   "f": "assets/products/grinder-4-1800.webp",
-   "sha256": "c3bf43a3365fa97861f0a7fbb163c34f8a7d807af3904faf192ea9c1da0db08b"
-  },
-  {
-   "f": "assets/products/grinder-4-900.webp",
-   "sha256": "5d2b4a982a73ded20a3fd8b1d8d51b0ce8ddb5805ff5cff6d9318d351216b5fe"
   },
   {
    "f": "assets/products/hoodie-1312-1-1800.webp",
@@ -392,14 +1860,6 @@
    "sha256": "37f7b59f48b1b7c57a1f553c7a8e97e73dc461d6db9e06ade957bd85c513f859"
   },
   {
-   "f": "assets/products/lighter-1-1800.webp",
-   "sha256": "bfe0633f37bbc7f2e6cf590034993bb2087742b2c8593b9e87604925e5d2e6b2"
-  },
-  {
-   "f": "assets/products/lighter-1-900.webp",
-   "sha256": "3b2f0c9fdbdebd0a723396cc50165aee8cad173d02b027445bcdd7b3f1f74a07"
-  },
-  {
    "f": "assets/products/stickers-1-1800.webp",
    "sha256": "04b74b974d70127fd40193993ad1b680740406ad1aa44cbfaaaec65540ad3b9a"
   },
@@ -424,60 +1884,12 @@
    "sha256": "122e5ce4e92bc535e519c831990049ea09f44bfaa3516d21821ef778f043f548"
   },
   {
-   "f": "assets/products/tee-1312-2-1800.webp",
-   "sha256": "046969242a6ce7e47c0c43e2c14a492abde96186fb67d0584b786ec9af98f034"
-  },
-  {
-   "f": "assets/products/tee-1312-2-900.webp",
-   "sha256": "5c87baa0afa570aef854088b583bec2a0d6106fa604233b60a3318791b5a6ecb"
-  },
-  {
-   "f": "assets/products/tee-corner-1-1800.webp",
-   "sha256": "35b89961d42f6b8ecdb288ead4c1e18e150b5b3f0314e615fa7e91049a75c0c0"
-  },
-  {
-   "f": "assets/products/tee-corner-1-900.webp",
-   "sha256": "f6d44236d1d12fe5f1066cf383d102a9a44ee8a4b24caa31692a55446e07b083"
-  },
-  {
-   "f": "assets/products/tee-maskot-1-1800.webp",
-   "sha256": "8cad92af82bb44499fcfe22ae890dc39cc786a8c8869259f7ca4dbc0306c8657"
-  },
-  {
-   "f": "assets/products/tee-maskot-1-900.webp",
-   "sha256": "21c4999b486697ab95d87f5977662c72b8e941bf2bef1b5b9b877afd4de79288"
-  },
-  {
    "f": "assets/products/tee-maskot-2-1800.webp",
    "sha256": "09e9c8c4c58b6699f6a5e28e29aeaad72855dad5b7ae1583a5e144c6b2e41e3b"
   },
   {
    "f": "assets/products/tee-maskot-2-900.webp",
    "sha256": "010ae3a047b95da859a34f15883c3de99a7a4e0a272325d54cf175a97680a3ed"
-  },
-  {
-   "f": "assets/products/tee-rrr-2-1800.webp",
-   "sha256": "39a2987242cafcba4a14f00002bc19e6b48c032385c6ad7655b685e464ae4815"
-  },
-  {
-   "f": "assets/products/tee-rrr-2-900.webp",
-   "sha256": "f0b1297e59e071df0781c464a9d5ef7cee78b55ef1e31cfa20f07e1dd2e98940"
-  },
-  {
-   "f": "assets/products/tee-seen-1-1800.webp",
-   "sha256": "3834f90b9c70c0384c0dd36d33a236d197c62b051bddbef53717ed7cbcca1fab"
-  },
-  {
-   "f": "assets/products/tee-seen-1-900.webp",
-   "sha256": "ff097512a1181734ff509b40f0861bdfedf14cb7b94e4fd361123d0e0749fa67"
-  },
-  {
-   "f": "assets/products/tee-wellpaid-1-1800.webp",
-   "sha256": "dcb5bf3302f98eba060c58261ade965b6460fb08c4479f1c8e931b5dd612a1e9"
-  },
-  {
-   "f": "assets/products/tee-wellpaid-1-900.webp",
-   "sha256": "fc48e66b6d6152c8cf4b1ddca6830c71560483f43ae6b5e9e6d8de510f117203"
   },
   {
    "f": "assets/products/trap-hoodie-1-1800.webp",
@@ -488,38 +1900,6 @@
    "sha256": "fdbe1ab03c9aad242544204c63c8ac583eb72b1c232f541f65ef4534e08a2de6"
   },
   {
-   "f": "assets/products/trap-hoodie-grey-1800.webp",
-   "sha256": "24857209c8d0c3202cc2a648eac7432f013b47eb75f9231e6e032b5562d36950"
-  },
-  {
-   "f": "assets/products/trap-hoodie-grey-900.webp",
-   "sha256": "c9d0dee3f62230b8b344dfc45b87c4b2a0de4d735c8c32c233de8a46dabddb6e"
-  },
-  {
-   "f": "assets/products/trap-hoodie-lilac-1800.webp",
-   "sha256": "be6e9426ef4957c238fca96fccb2ddbf55f633df702a31b82b24da642b8a73e2"
-  },
-  {
-   "f": "assets/products/trap-hoodie-lilac-900.webp",
-   "sha256": "6f36c33963e9fadc340968d345b27aa53141bfe01bbd29d3019057881c944143"
-  },
-  {
-   "f": "assets/products/trap-hoodie-orange-1800.webp",
-   "sha256": "7633466cfd56ac03d9770dd140ef2f5445ff9649fba410e9dfb3cf0db1e911cc"
-  },
-  {
-   "f": "assets/products/trap-hoodie-orange-900.webp",
-   "sha256": "bffcbd7ba88caf2956bf7dd71f5e8f50cd1cc14714f00652ef405581d1e1f485"
-  },
-  {
-   "f": "assets/products/trap-hoodie-red-1800.webp",
-   "sha256": "855709e26658cb222e1c4007343a472783f19cc2145d07649f04720891c4ea5a"
-  },
-  {
-   "f": "assets/products/trap-hoodie-red-900.webp",
-   "sha256": "3836054aef46f39ea4dc766e595a3e67049b1c953f6471576498403cbfd26f2d"
-  },
-  {
    "f": "assets/products/trap-tee-1-1800.webp",
    "sha256": "8a1411452e122a9df2a95beeadc4893c06a2509cd285ebe076b4610552293c2e"
   },
@@ -528,84 +1908,12 @@
    "sha256": "4418c08f540b69c32b6451df29190915e8bcab6c14a4da1f38324d766bbfeb0d"
   },
   {
-   "f": "assets/products/trap-tee-graa-1800.webp",
-   "sha256": "059695d1fd04c10470fe4146cc3300e10c0173d66b2700bd004b0882a2e28b51"
-  },
-  {
-   "f": "assets/products/trap-tee-graa-900.webp",
-   "sha256": "0880104fc87729bd53266bba737272dbfcdba0c8f117b52e978dd969943b92bb"
-  },
-  {
-   "f": "assets/products/trap-tee-hvid-1800.webp",
-   "sha256": "0bd5cfef016dfa777d39a326d19648a495158aef1a85404bde59d3651b0154c9"
-  },
-  {
-   "f": "assets/products/trap-tee-hvid-900.webp",
-   "sha256": "7f45956c33f7460661e3e932a4bf0507cdc6d0378e4ba1efbff99ca91b41ea70"
-  },
-  {
-   "f": "assets/products/tray-1-1800.webp",
-   "sha256": "50460ed2cb429361adfeb76eb7dddc703f08d3ffa8cb9cd3f25961a189eb6d16"
-  },
-  {
-   "f": "assets/products/tray-1-900.webp",
-   "sha256": "4a43c8f0ab54086efd1caacee6f392be5f9296d1db5ecdf4dee11cc67a1f2fd7"
-  },
-  {
    "f": "assets/products/trio-1-1800.webp",
    "sha256": "787c2e766e9d84bc284a8d17c3bb724bba8da173f1b48918ea447a5b26a7a4d4"
   },
   {
    "f": "assets/products/trio-1-900.webp",
    "sha256": "b1bddc2b2646c3104b2e3b1fc1d66b20483a26eb46538d9b1cb456964cfe144b"
-  },
-  {
-   "f": "assets/products/trio-2-1800.webp",
-   "sha256": "b2a0060989eed1b40a2f7403aef796f38144fd02c90010f66832001a729588f1"
-  },
-  {
-   "f": "assets/products/trio-2-900.webp",
-   "sha256": "848085a0e2d9a2e56e4fc72126ef907113511b174b5fc3f8725d81b7f3b9e17d"
-  },
-  {
-   "f": "assets/products/trio-3-1800.webp",
-   "sha256": "b6d15cf8d54566f80362529c718f73b8745456420eb7ba02cef21c84d2e80f17"
-  },
-  {
-   "f": "assets/products/trio-3-900.webp",
-   "sha256": "835628490b03fffac282eca9eceede5403dd09777ffe1da9a7090ae11dca6a1d"
-  },
-  {
-   "f": "assets/products/trio-4-1800.webp",
-   "sha256": "19171bbb4c3ed24ab309e8bd72e902b3330497c21d93591d93d7a93b4b9951f4"
-  },
-  {
-   "f": "assets/products/trio-4-900.webp",
-   "sha256": "65a560bba6c254d1a5dfc617023d119a930ba9ce7cf1d982f95587def3ae054a"
-  },
-  {
-   "f": "assets/products/trio-5-1800.webp",
-   "sha256": "cdac7bf6d722208020af06a9ad2e28bac517e3b44d8207d40284cba646e000ba"
-  },
-  {
-   "f": "assets/products/trio-5-900.webp",
-   "sha256": "fe728cdd44c2692feafc8a8dddfeb01df7f7cb8d7960b9b63c1b6412a22ff83b"
-  },
-  {
-   "f": "assets/products/trio-6-1800.webp",
-   "sha256": "09456291cf3c2604460a792242773b33a0cfc4c0f8a6d5954e6d7f4fd6a5dd57"
-  },
-  {
-   "f": "assets/products/trio-6-900.webp",
-   "sha256": "afaca7ebf389268248859f8e692a52f5a30f653824cfea7e15ea2313cecf895b"
-  },
-  {
-   "f": "assets/products/trio-7-1800.webp",
-   "sha256": "b4a1ce533d1a5be7f15d4eb58e0fd8177427d1be5152d3a46460be725e2d2729"
-  },
-  {
-   "f": "assets/products/trio-7-900.webp",
-   "sha256": "4f34dbedc1aee4d5818afb1fa771edb7a6de1005a8d87d4bb8789e6bcd6fe097"
   },
   {
    "f": "assets/products/trio-8-1800.webp",
@@ -1040,43 +2348,275 @@
    "sha256": "53d496bfec43ab32f060d27552ad174d6b5273a668fb6345960fbb1c705722a3"
   },
   {
+   "f": "slyngel/figurer.js",
+   "sha256": "af505460a581b3e66ecb9e814f80e0ae2863456e9fb52ce8c9d92329ba73ce9a"
+  },
+  {
+   "f": "slyngel/figurer/F3-deler.png",
+   "sha256": "cef08ee8bafe2bcca789f471fb1b4d6346cf4e5b7ee1c98bf36c4f43c0e74dd3"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-0.png",
+   "sha256": "bcae58134c0ba68252bc07b39d41895c0cdd1de2a85898a003f73472bf7f7fbb"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-1.png",
+   "sha256": "9c8e5934af71a450c12e5b952b58b3229e8c0a3862e6343ff5ff04c8ee6f8109"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-2.png",
+   "sha256": "28dbb505cce96aac18605d9e93da3febf0ea6187c63d192ca6e9d56d5384bf67"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-3.png",
+   "sha256": "953d8f61b5c2b23efb3600a43d2e8bc92cbe0659ceab61dc733dedf0251d2bb2"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-4.png",
+   "sha256": "18af978e2dad4f93c8ea4e544a6fc7f617bdec20bbbc6029919956e546711821"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-5.png",
+   "sha256": "26c1febc3769d8ac34d78d9d5c7dbac1fc3bed9d666ed5469280f3ab8fa0ab1f"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-luft.png",
+   "sha256": "7e8671ca52fdb39beb52f59f4883ed7eee508ec8e484d6ab4ced1670552c7316"
+  },
+  {
+   "f": "slyngel/figurer/F3-march-staa.png",
+   "sha256": "65f9f7880552927c1aae0330469e15e262cd904780c2fd8e69062d19ffb3547a"
+  },
+  {
+   "f": "slyngel/figurer/F3-pil.png",
+   "sha256": "c9c2a2d204e176322242ff950831e461e82a8a536d855071dc69452b8e287136"
+  },
+  {
+   "f": "slyngel/figurer/F3-rund.png",
+   "sha256": "3b3d9f8e1efdd7d03d91bfbe70045ea529dd92c147233cbf5b773c2db0643f80"
+  },
+  {
+   "f": "slyngel/figurer/F3-tung.png",
+   "sha256": "3b9341b41075ecf4721d0b516c722e39017ed42b45e6235ef0429fc3f5414e42"
+  },
+  {
+   "f": "slyngel/figurer/G3-chef-2.png",
+   "sha256": "90d7bec57a3fcc7ce8339d0b7991890f7cc391e626ca6b04e179194df6d425ff"
+  },
+  {
+   "f": "slyngel/figurer/G3-chef-b.png",
+   "sha256": "e89c3c0cdd0934db0b83ec7d62c11e56565e2241ca296806c2045ef1f7e19335"
+  },
+  {
+   "f": "slyngel/figurer/G3-chef.png",
+   "sha256": "dafefc12e8bd1072074e16945087aa8ca52b26f821665e24adbe52f82296714e"
+  },
+  {
+   "f": "slyngel/figurer/G3-hjelm-2.png",
+   "sha256": "e402c780639011a73d5fc27c27a552d78d16ae61e99fb4217987e14b3b1a825b"
+  },
+  {
+   "f": "slyngel/figurer/G3-hjelm-b.png",
+   "sha256": "ca8d3b6f82e137e6b2451854ff89c4eea75f978c5730268165a1168b0fb64962"
+  },
+  {
+   "f": "slyngel/figurer/G3-hjelm.png",
+   "sha256": "245e22566f1453dbf96caad5503e0979c34a47fc98500ff901fb773417e54aa8"
+  },
+  {
+   "f": "slyngel/figurer/G3-kasket-2.png",
+   "sha256": "ddf647c79de342700d0260bd1e26051f3452e221fce69270d3efbb06707ea1b3"
+  },
+  {
+   "f": "slyngel/figurer/G3-kasket-b.png",
+   "sha256": "5ca57514a4399f90f8af744d57fcd039fb781e82b2a40214cd7bc8f63d258531"
+  },
+  {
+   "f": "slyngel/figurer/G3-kasket.png",
+   "sha256": "3d3671d81d4bc4625fef2f1381014c19ebcf316d75fcc331b425edd2db8b8d06"
+  },
+  {
+   "f": "slyngel/figurer/G3-skjold-2.png",
+   "sha256": "fb45c89138bbd2b7496c255c3f18d253e88bd7b8b4dffd4a84a67955f9bc1073"
+  },
+  {
+   "f": "slyngel/figurer/G3-skjold-b.png",
+   "sha256": "01773526d5ab5a5ce36eea9e8fff01183c4c320c46186006313b2546008c6d92"
+  },
+  {
+   "f": "slyngel/figurer/G3-skjold.png",
+   "sha256": "b1791ef25c6255f6e8b7116e4ac67cebaec784b200e41dac8737252659e461b4"
+  },
+  {
+   "f": "slyngel/figurer/P-bg1.png",
+   "sha256": "d5320d7adc02306492046094457c453f23acf288496d09569f10a054b8a8d2cb"
+  },
+  {
+   "f": "slyngel/figurer/P-bg2.png",
+   "sha256": "d4d11c7485d1667a000daba444f88414253a9b1d7d85a4a9ad40b93cb118b25b"
+  },
+  {
+   "f": "slyngel/figurer/P-bg3.png",
+   "sha256": "bd8781eac7fe92a995279565623d140ab98280d76d850bac2f3e0953098a507f"
+  },
+  {
+   "f": "slyngel/figurer/P-blomst0.png",
+   "sha256": "30c74af8c41f1198b3926d053574ac0b784c5d721f8e3019f4a9fcb6bec1aa9d"
+  },
+  {
+   "f": "slyngel/figurer/P-blomst1.png",
+   "sha256": "39b41c95a1000e1143c418b62fe83186f1db105f2a827d9a0fc7bad73b2a3f29"
+  },
+  {
+   "f": "slyngel/figurer/P-busk0.png",
+   "sha256": "96ead05b6ebf039cac5b3b19b9995f39fe5f796192295e92c2befa630da9cb1f"
+  },
+  {
+   "f": "slyngel/figurer/P-busk1.png",
+   "sha256": "fb7bf979a6ad2f553dc89fefcad6eaf8801e0d5ccead4913c332caac2a07f83b"
+  },
+  {
+   "f": "slyngel/figurer/P-busk2.png",
+   "sha256": "f47fe0ce574b4e0abf6bcde591d925a1fffefebf4e4caa2cab10c5d12fa4e8d8"
+  },
+  {
+   "f": "slyngel/figurer/P-daase.png",
+   "sha256": "ef5f6e68375081e776bf973cb837923908970d6c83f8dcb11451fe17dfebd59b"
+  },
+  {
+   "f": "slyngel/figurer/P-glas-k.png",
+   "sha256": "a9527ab390f59eb84ebdc3163d74cf68b05eb21df46ff01ee96ed65fb6f82aba"
+  },
+  {
+   "f": "slyngel/figurer/P-glas-l.png",
+   "sha256": "11c1399ad88fbe8bbd274b20436b2176a3cdb732801b0d31dd515d7aa4d4e6e0"
+  },
+  {
+   "f": "slyngel/figurer/P-slynge.png",
+   "sha256": "f0091edfd5a3478aaef151fc1b22a9625aa11d39bcb1a2ab49d322052ff7e685"
+  },
+  {
+   "f": "slyngel/figurer/P-sten-k.png",
+   "sha256": "17853c03437bae59f64943643cc27098cd04412242d2683ff26f97f89b7bf99b"
+  },
+  {
+   "f": "slyngel/figurer/P-sten-l.png",
+   "sha256": "182f9da6b720b61212f87f83a07c65d830a84958b7cfc787fe63d4ba48f16d92"
+  },
+  {
+   "f": "slyngel/figurer/P-sten-r.png",
+   "sha256": "b53b19a34426a681119b6b12dc264545f3f33d94570827ca626a600a14636051"
+  },
+  {
+   "f": "slyngel/figurer/P-sten0.png",
+   "sha256": "512568e6d02d59ab88e16760b58ee93fb3f52bdc5daacbff907e969865ae78ac"
+  },
+  {
+   "f": "slyngel/figurer/P-sten1.png",
+   "sha256": "c9205e272fe051616601ee3339a675dd623a2f37f795f13183af787d6ec55923"
+  },
+  {
+   "f": "slyngel/figurer/P-svamp.png",
+   "sha256": "2533d278f14ce97dec89baa73ee7bee3e7581e8a215d1741413dc1650608d0a3"
+  },
+  {
+   "f": "slyngel/figurer/P-tot0.png",
+   "sha256": "23dc63404f49d86f11c7afe34baafbfe1cef2bdf27b7a1ba6ebe6739493f9b92"
+  },
+  {
+   "f": "slyngel/figurer/P-tot1.png",
+   "sha256": "ecb89941def41ccb8c20d596492bd6aa90291ef4919931321a5459ac3bd08d7a"
+  },
+  {
+   "f": "slyngel/figurer/P-tot2.png",
+   "sha256": "a4532dee11e782050cdfa9d77d3bb5a6360f0c170018b16aca6371ec08ca256e"
+  },
+  {
+   "f": "slyngel/figurer/P-tot3.png",
+   "sha256": "9c3cb09d9704a54f0be1f305fc1843517abb27415dc2168e3f9d48283039fed0"
+  },
+  {
+   "f": "slyngel/figurer/P-tot4.png",
+   "sha256": "76a149065ff36678af6394b27ed7900e9842843c473315670bb06e72d318f054"
+  },
+  {
+   "f": "slyngel/figurer/P-tot5.png",
+   "sha256": "76fec9b51186675834aa0a8ad9a427e98d2790d3ea5dc165f99a2fd397551e24"
+  },
+  {
+   "f": "slyngel/figurer/P-tot6.png",
+   "sha256": "e9b485e7d420d69f4f602b65a66feacfeb653cc20ffe98547c2363041fc46c32"
+  },
+  {
+   "f": "slyngel/figurer/P-trae-k.png",
+   "sha256": "a0bbeb38be88d40270d2e6b638a2d5d72616f9ea8b71fe560e4f7e467d721098"
+  },
+  {
+   "f": "slyngel/figurer/P-trae-l.png",
+   "sha256": "f2874c2861dc35b4ab290feb1ef249a24ef24debaf779e1e3c089de3f5bea3a3"
+  },
+  {
+   "f": "slyngel/fonte/AffigereSA-Regular.woff2",
+   "sha256": "984772c9597769769266608e19db7a21e20c3267fa1acb6d767fe498df946c65"
+  },
+  {
+   "f": "slyngel/fonte/LeagueGothic-Regular.woff2",
+   "sha256": "44c1160740d85deb68e8ef2524379cc21668d4f7200f69f17362ee5c745fda86"
+  },
+  {
+   "f": "slyngel/fonte/Montserrat_400Regular.woff2",
+   "sha256": "f20a9d9cc6aab18fea8a7a61f4b186c480fbeda4a689a82dabb0b90cef08432d"
+  },
+  {
+   "f": "slyngel/spil.css",
+   "sha256": "cf2225353d331a10784ac9b80dab81bef1aa0f36b9a2a251c9019d925b65dcb8"
+  },
+  {
+   "f": "slyngel/spil.html",
+   "sha256": "e045d2223eef2027580b3bd34c215b549b684376ce3da4c7f86c5f7949c12989"
+  },
+  {
+   "f": "slyngel/spil.js",
+   "sha256": "042c18f5c84bd4b7abb048ded85b03756721e0d99cc9c097d72d91d9687cd5a5"
+  },
+  {
    "f": "styring.js",
    "sha256": "ff277c1f5a497d3407abafd9b4789b53c77cb8828d8399c6fd6877592549ba12"
   },
   {
    "f": "sw.js",
-   "sha256": "0e251bb80cd931dd13064789be596a5018293ddbff3f2da352e28a37b3c04b1b"
+   "sha256": "ccb893b845009a85cffc149ce5f3ae9c2b48daeaa80808060ef6f3dc69f8467b"
   },
   {
    "f": "web/404.html",
-   "sha256": "f2136eb4d2eb8d81f0d93876eada2bd44a53d38bddeb225def7ab0ce5401050c"
+   "sha256": "f2bb380bbe332b302e5efa47960d504a5e0d785a76ff19d1471e0e3bc0847088"
   },
   {
    "f": "web/404/index.html",
-   "sha256": "f2136eb4d2eb8d81f0d93876eada2bd44a53d38bddeb225def7ab0ce5401050c"
+   "sha256": "f2bb380bbe332b302e5efa47960d504a5e0d785a76ff19d1471e0e3bc0847088"
   },
   {
    "f": "web/__next.__PAGE__.txt",
-   "sha256": "e5a11674a54f88772d9cb0bac279e145ffdfb010edc5b0b0642c7268eda7011f"
+   "sha256": "5e39855c3c0538e2d28e58824091879857f414d483854dba14df264a3610d4bd"
   },
   {
    "f": "web/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/__next._tree.txt",
-   "sha256": "14a11750df621fe2be67823ef2efc2d49a7c8300605732f8b0926de4aef2df95"
+   "sha256": "56f0d971d2d33208e1ec019c1e28918f35be5f31be90b80ec9b851b7d6d9a767"
   },
   {
-   "f": "web/_next/static/3qdNhq9ympda-OGn-kaX-/_buildManifest.js",
+   "f": "web/_next/static/7f6gb365Wwq5sRF3lQSR3/_buildManifest.js",
    "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
   },
   {
-   "f": "web/_next/static/3qdNhq9ympda-OGn-kaX-/_clientMiddlewareManifest.js",
+   "f": "web/_next/static/7f6gb365Wwq5sRF3lQSR3/_clientMiddlewareManifest.js",
    "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
   },
   {
-   "f": "web/_next/static/3qdNhq9ympda-OGn-kaX-/_ssgManifest.js",
+   "f": "web/_next/static/7f6gb365Wwq5sRF3lQSR3/_ssgManifest.js",
    "sha256": "7e348697349f7fbc261a5c900f6e6752ccb0978d82b362a9383ffe0cfe53c0cd"
   },
   {
@@ -1086,10 +2626,6 @@
   {
    "f": "web/_next/static/chunks/0cz1d0mv5g_q7.js",
    "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
-  },
-  {
-   "f": "web/_next/static/chunks/0vej8ibli7n8q.css",
-   "sha256": "0342d80ac7a4dc44fbab1a05525d39522a4896254b26aa2db12d4a41df0543cb"
   },
   {
    "f": "web/_next/static/chunks/0xrd7zc-ulwv1.js",
@@ -1108,16 +2644,20 @@
    "sha256": "bbcc896795af70cf3b6f3daa181f48561cc3eb67da3f412da879b0bc3008e6a0"
   },
   {
-   "f": "web/_next/static/chunks/204nysz0ep_cf.js",
-   "sha256": "9647e29c782831160f27da0f39aa81e65fa0bdc417021ba68b3828266ad65f5a"
+   "f": "web/_next/static/chunks/1u2mazl_pza6m.js",
+   "sha256": "ea2d66f5a83866c173988f8e647e7ff392da9c3008af3bb3618f15700c095443"
   },
   {
-   "f": "web/_next/static/chunks/2ei2x5r_f17e1.js",
-   "sha256": "b8109bfa03ad3fd7285b0aa9343d06a64f4447440af801e8258eca3f241327bf"
+   "f": "web/_next/static/chunks/2ien1_jia955s.js",
+   "sha256": "15f306abdb0aa4e11940307c3635865aa58b5b3084cfc07086094a23b9d79d5b"
   },
   {
    "f": "web/_next/static/chunks/2omb0xoa3upz4.js",
    "sha256": "ff4065406b5a47ea4ace563d23816ec3803a678d4197f50664379b5249086b42"
+  },
+  {
+   "f": "web/_next/static/chunks/2txmfn3q2l8ut.css",
+   "sha256": "cd9faea7fe916379137c3f22a3921f951db3c8ac39b19cb2051081d50a5f3b5d"
   },
   {
    "f": "web/_next/static/chunks/3b2e2hlmp0878.js",
@@ -1213,811 +2753,811 @@
   },
   {
    "f": "web/_not-found/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/_not-found/__next._not-found.__PAGE__.txt",
-   "sha256": "2bab8c4508bd32c8c7e1a75f25f5bde6394aec9d5880ec25251d2933f6e030e8"
+   "sha256": "cf62f9565dea3d2c4389a4abd1e99c394252151ec9872e922fbd63d7da49bea4"
   },
   {
    "f": "web/_not-found/__next._tree.txt",
-   "sha256": "fd76633a78e8a540b876634d8ef44e926ffbe2abf55f616cbe3fb9d7dbd3a97f"
+   "sha256": "f45937dd0224f664d642ffd23e695d86b558be3a95a2df6e80375b857ddd1474"
   },
   {
    "f": "web/_not-found/index.html",
-   "sha256": "f2136eb4d2eb8d81f0d93876eada2bd44a53d38bddeb225def7ab0ce5401050c"
+   "sha256": "f2bb380bbe332b302e5efa47960d504a5e0d785a76ff19d1471e0e3bc0847088"
   },
   {
    "f": "web/_not-found/index.txt",
-   "sha256": "9c9aaef7e0af7d0cf22261e12ca37dc4c696cedf6fbe90fcc82f69196927fa1f"
+   "sha256": "c88a7ff80b3136fd0cb56e95ebc13602a006a3f77371060443b98a80c4e772be"
   },
   {
    "f": "web/aabning/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/aabning/__next._tree.txt",
-   "sha256": "d25b3be0b0f25f6e1e29bba7cb6c4e014248ae6d8586e7bc797c1b915f226686"
+   "sha256": "fd3222ba07d941cdb35ac7f43fa703cd902a4a9b62bfab02c0f42f65f212d87e"
   },
   {
    "f": "web/aabning/__next.aabning.__PAGE__.txt",
-   "sha256": "ce200a85e8fa3e2da490c1466057ce66de5953b6633d774db9bbfdded53118c8"
+   "sha256": "06b384f0437966d1bf8703440f6081b24cdf2e1bc3cfaa61c5b7677e2d7070c3"
   },
   {
    "f": "web/aabning/index.html",
-   "sha256": "f06e20a6184fd29780a51e84df0af062bdbf7bfd53e9049de380bc09860d44b1"
+   "sha256": "2a0075f340f83a2e9f7f123f8523551471edf76ffd179d6d0924301b151d712e"
   },
   {
    "f": "web/aabning/index.txt",
-   "sha256": "9ab7b6ea851ca4f16cb0fb06d47baab3641adf0bcc6256e8d68b3efe058a62f7"
+   "sha256": "1ecaf9c5dba117367f6418ff3a51e4f8463a6de20c367c97fb545bc6d5673868"
   },
   {
    "f": "web/aabning/test-aabning/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/aabning/test-aabning/__next._tree.txt",
-   "sha256": "d4d2e55ce980e6f617c16acf826eb65a4914aab8501c1ba69c6d8b9bdb93bec1"
+   "sha256": "c04a6c6c741cde1c8e6d9597682f2a97cd7f89ce9859e8dcf29e19223aaccf23"
   },
   {
    "f": "web/aabning/test-aabning/__next.aabning.$d$id.__PAGE__.txt",
-   "sha256": "c9ac98bfebdedbe2a58feb3e3f31a25fe9d0274ce6c8ed608a9bcb0852023556"
+   "sha256": "3574029261c5f9a4b6744a83067bed468b3c6ff6fd0d7283a97aff9f10d15f83"
   },
   {
    "f": "web/aabning/test-aabning/index.html",
-   "sha256": "deba85df2ab2dfe8ad37a37e3613116e73d2add89456245b482e4cb5e7d2d9b5"
+   "sha256": "e48e50a788375e919b0b71693dde92dc1b3625930d6063bcafa4911b4cbf2ede"
   },
   {
    "f": "web/aabning/test-aabning/index.txt",
-   "sha256": "cb8473099ed6c95938b6e8556c74929c4c9528b74fd8c76cb982827a8703e27b"
+   "sha256": "506d31c78b6a6ef9318e8fec3bb591feac8cbf78ff9e9b6f50498d48f67d272f"
   },
   {
    "f": "web/aabning/test-privat/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/aabning/test-privat/__next._tree.txt",
-   "sha256": "2e9443b399840affc14977be2f7062e91ec63b86f6bc67711e84371b91c93889"
+   "sha256": "0fa7ee46b0a594ccd6b4d04165e22bb7604d63b470884327d163bccfb1de00de"
   },
   {
    "f": "web/aabning/test-privat/__next.aabning.$d$id.__PAGE__.txt",
-   "sha256": "2df4c160808f988f5f612c5042f45c57cbd83b1098fb3e9a76978377e9c906f7"
+   "sha256": "fa90fe594d9faebf9cd5d93375721a8576a518d4172c96f22709935a5fa9a8a3"
   },
   {
    "f": "web/aabning/test-privat/index.html",
-   "sha256": "74d431771e2c852961e0867e7f3e579cc07bacb94be33a748f917d0bb554eb41"
+   "sha256": "f3e113fd94f1253209b20f0af7fb79b21388bcb753e7847f26467a648d5d18f1"
   },
   {
    "f": "web/aabning/test-privat/index.txt",
-   "sha256": "8d66f8eb24d0b02558534bc274473b02806305642dc6eb2313d60d99b7cc24b1"
+   "sha256": "d18e8afe8ebb5318e3f239ca575dc445b2667675294ec80debe583ba5a845e42"
   },
   {
    "f": "web/arkiv/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/arkiv/__next._tree.txt",
-   "sha256": "a8bb652435de5c04709cd8e94486463032cdd8d3369b92199508bc0bfee638fc"
+   "sha256": "a5807bd5de35e78249ac774b1d4c05df09cf3156750a7f26433574498492d49d"
   },
   {
    "f": "web/arkiv/__next.arkiv.__PAGE__.txt",
-   "sha256": "f283740a9423303ccb7c6a568e8f4ee2d216d1356f29c14b8172570586a9e807"
+   "sha256": "d46185aa5ceba977bd9a35a5a17a70f925c30fdcaaa15159766289427eb36728"
   },
   {
    "f": "web/arkiv/index.html",
-   "sha256": "18e0a947ced3fb424545cf39e7c40a9d052fc43a0b7760fd89204568fdb401ca"
+   "sha256": "b08444b6a769b0b5cddabf8c6c4c8ae9a2510c414a41c5793ac289688a4d44e8"
   },
   {
    "f": "web/arkiv/index.txt",
-   "sha256": "95ed22db56199e75d6e9cd0c83096129cb61e9a306a0f361d34b2ba8418fb5e9"
+   "sha256": "2a4fd6e5dd2e9213ea5a8af74c36bfc02e58c2bcd9051021badbef211e8cf7f6"
   },
   {
    "f": "web/index.html",
-   "sha256": "7a4875ea7a9edf7cb995b1fc17cbe152131abe18693bc7163bddb2eb5cbd58bb"
+   "sha256": "30941d0c7791cd3e68025f43066aa5a1e81bb81a0d4693fd66b184426f7b7895"
   },
   {
    "f": "web/index.txt",
-   "sha256": "84c6d1cf49a95f2a75ef186fb51a067975ad572788cc7e220555c65e0444ce04"
+   "sha256": "4dd9ec0e07bd4ffb8d0d4b6d35cce6c9ccc8550f9dd698a8597ffb9681e2f322"
   },
   {
    "f": "web/kollektion/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/kollektion/__next._tree.txt",
-   "sha256": "15fe0e0250d47106dff2ba4165fedfd9760416b53c80d119ff084d9332cfaa74"
+   "sha256": "5a50528c038ccc9b77274db77a8673cf0ef8899cdb82ca9041ea9ebe17ff38d3"
   },
   {
    "f": "web/kollektion/__next.kollektion.__PAGE__.txt",
-   "sha256": "1075a770ae0ac1a61ca825287453fb0c786240c4c0acea53311ff13f2a83adfb"
+   "sha256": "d7e994503fde49ad0064dbf287d003afdbae502dfcfca83ca9db39911fd22aee"
   },
   {
    "f": "web/kollektion/index.html",
-   "sha256": "619b108414b070bb0043bedbce6a7f0a04cce2f85ddad9fbd0ee5dd59830a780"
+   "sha256": "5e7fac3f8f55023174ce65a05111d55484cd06dd45c1d05ffedd8ea8fb8d6159"
   },
   {
    "f": "web/kollektion/index.txt",
-   "sha256": "3cd25796b465a102d2ceed5a29c65836eae6b999360ef837ef370350eeb5ba4b"
+   "sha256": "310883299456f919824d98bef9a8398e2832f744ac16af1f5b04c1c092632fbf"
   },
   {
    "f": "web/kort/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/kort/__next._tree.txt",
-   "sha256": "5718ffd91967050dfca79920ca2aa90a5bfeace09d7fcf09b7ff8e39af68df53"
+   "sha256": "544c066383eaa846f9795231da0b6a60b6162ae1e117d672049754ca7c4cbc81"
   },
   {
    "f": "web/kort/__next.kort.__PAGE__.txt",
-   "sha256": "f09eb9b17fcf5aca966bbe3ac85f90db48e79c7ddbb55051a0db137ec40fc53e"
+   "sha256": "822a0e18b3db6428e9b002664845bb8557fc000f16b2e58c15847b3907bd4902"
   },
   {
    "f": "web/kort/index.html",
-   "sha256": "70ce12d9a8eca0f4a92a2d8694920bb8c6e901c4f209de49867a96cfda20fff6"
+   "sha256": "eb09f2e710e05c3f4a20f28263bf7dbfe90544ddc71a7988fc3228caa9897454"
   },
   {
    "f": "web/kort/index.txt",
-   "sha256": "f9b2ed37f418a3dc62dba0b71bbe0a87d4dcd93fb226a0c27982dcbebcbbd156"
+   "sha256": "d9a19b748cd0851e8cd9d41c5dcf7ae2fdfa9a8fc773bae7dc89955e2da04399"
   },
   {
    "f": "web/kurv/__next._index.txt",
-   "sha256": "0e916358acf275b6881f0be60f551e01da85ed8382e6c206f32f807219634d4c"
+   "sha256": "bd6a26e0e7bbd133431a6d728efdad3727b477273a8ac4b45bb598b4dcb312ac"
   },
   {
    "f": "web/kurv/__next._tree.txt",
-   "sha256": "edfaecdc81cc9d79dbc79a9bee800f15329a1a25dd31ea54323f6e339cee1ec1"
+   "sha256": "ea16a8b201cedbeff4044b70ccdc78e272fdf59339eecddc9b3b303670c5b039"
   },
   {
    "f": "web/kurv/__next.kurv.__PAGE__.txt",
-   "sha256": "19c42cc329eb5686ea00ac3db97470a6c7dbf7fb2ef7f2f3dab3ecd56471692b"
+   "sha256": "ed01f0e562a7ab4ef44ac24283aa0baff56f4495c56c08942a24bcfcc7848aee"
   },
   {
    "f": "web/kurv/index.html",
-   "sha256": "c0d8cd7b054f985ad1d0e5a4160856230f72b9da2a82ca711fcd37b0a775ea79"
+   "sha256": "dff6d20c0483909dd1de84168f6dcd1d01a257a2794f4f471d3154773ad93e15"
   },
   {
    "f": "web/kurv/index.txt",
-   "sha256": "816d089ade7c69a6dc79c0abcf35713021aa7f65c2b4e060534dcbf5ff04df99"
+   "sha256": "301488d10f61565eb335d513eb406bde54edf396428d8051fb1aa726fdd90bec"
   },
   {
    "f": "web/kvittering/_/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/kvittering/_/__next._tree.txt",
-   "sha256": "69368215c154ffcf21e18c757cf4f836351e0c7dc119d79f62d163c3577ef6df"
+   "sha256": "88a55ce2707c278eef6b97f5f9a4aaffb5b370b90e9d1d5f4b0c59aeb6cba345"
   },
   {
    "f": "web/kvittering/_/__next.kvittering.$d$id.__PAGE__.txt",
-   "sha256": "4d4d8a9a944c7b9e2c57a4b5e8b4a53fa84549e34fe30c0ad1127a51cdf6633c"
+   "sha256": "8e6447be8cdbd370d16831e09eb540eb8f52709eefca6c93903ede6d01774813"
   },
   {
    "f": "web/kvittering/_/index.html",
-   "sha256": "c69d8dda73c0598c4c68a0f2fa3b136198b192d81d859bed4c2ae3611bf66941"
+   "sha256": "69af7075350f63889d45d7812f762b6fd2a0a97c2ce61c9268131aa885a38b98"
   },
   {
    "f": "web/kvittering/_/index.txt",
-   "sha256": "c4adfd3e752bc1fb3c4d5f37ea6866b408b6d60b8291a335564e2e87018acdc8"
+   "sha256": "f11186c4bf5f94f3b8c9ec125923441fa1f6c218d38f1dc7fdd7e3c124778be0"
   },
   {
    "f": "web/kvittering/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/kvittering/__next._tree.txt",
-   "sha256": "2b2ea078e5a9a00b83eb738c8de878f0261a4c1e8b7607df6510efc9014911ba"
+   "sha256": "dc7111bf518c679f47ce76f99f3142c3e67a0e9534186d6238a8fb1483f185b9"
   },
   {
    "f": "web/kvittering/__next.kvittering.__PAGE__.txt",
-   "sha256": "98d947fc528ba5a997a87a04393a143021d52f3547dc393bb4dcc11db78e6475"
+   "sha256": "356ca3051cfc1fd49c6f1d7f0ccfa74c7817ce692cd9978318b83e457501ad4e"
   },
   {
    "f": "web/kvittering/index.html",
-   "sha256": "44d9b4e684c64c2770d6c75bf6b5047e7a869bfa90c144c12c7a199d1076e648"
+   "sha256": "6b6dbad467fd1109fa7cc53132d426decd094f15900aed57a58cf869b9745b97"
   },
   {
    "f": "web/kvittering/index.txt",
-   "sha256": "29b282441295f3d42bc462f46b82f7c5005d7729bf69fa5ca162d1d091b3f112"
+   "sha256": "857157d7d21a7f9c4a1984e82bb669737f1b9d2eccc2c4edb65a145221d9dec5"
   },
   {
    "f": "web/laesesal/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/laesesal/__next._tree.txt",
-   "sha256": "bfcda38bbfbb6b82f91788829f680c4098fa50a6c27548ddff186ef96bef33b9"
+   "sha256": "03a18caa59c7302de1bd2973f0f58a0d86de40e2d95a55a8c4476d16259161a1"
   },
   {
    "f": "web/laesesal/__next.laesesal.__PAGE__.txt",
-   "sha256": "b38c6688a0056bdd3e093ee2b07a234ccd071810de486b9267bcd671f76921bb"
+   "sha256": "6ee1c3a83d95679f2d09a9b02fe32f4118acfa531fbc5d83b38fbaaf2485e4ff"
   },
   {
    "f": "web/laesesal/index.html",
-   "sha256": "d2837480ad9356f70385f6bfb8581979d0e59a4571072d4551560ebcffd69873"
+   "sha256": "b70d4b687ac6bc9dad51c52af0268b10d6d5affa4d0507388cfb2a07574f7e17"
   },
   {
    "f": "web/laesesal/index.txt",
-   "sha256": "c80f132665fcb566ad0e9dcbfd038cd53039e79696394e7e50b5edd72a2b0760"
+   "sha256": "3b61003a0affdc04dccc8c8f80581022979ee8f8c821ef13235a3e96ed5ac16a"
   },
   {
    "f": "web/laesesal/proeve-01/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/laesesal/proeve-01/__next._tree.txt",
-   "sha256": "1faa21a0c913d3aa5c0761f00646f7b7faef86b55fab066b6ea51e925ad1e3a4"
+   "sha256": "1139f82c867ad2cc47552f261d2937345c794e67b028bffb45d108c09016919c"
   },
   {
    "f": "web/laesesal/proeve-01/__next.laesesal.$d$slug.__PAGE__.txt",
-   "sha256": "f3c1908b2637d93397e35cd3882bfb3c1e9b1eaa67c8ba23a46e5045dd02f20a"
+   "sha256": "0c43ef66ff2cda852cf8d8b0183589b662afbd15cb36f5c3612270bfeb30dc9f"
   },
   {
    "f": "web/laesesal/proeve-01/index.html",
-   "sha256": "51cd5d5270234ccacb953657794617224af78dbcedab085bde543fd48da3f1ed"
+   "sha256": "2809b9ac2bb6009a4c3d073d252f018fb7bad6d2013be4098784543004ca32ee"
   },
   {
    "f": "web/laesesal/proeve-01/index.txt",
-   "sha256": "2e94cca7eb7f5d0123cf7b31c0956c7178c705e3735e1b3fad2a4a7fd11610d4"
+   "sha256": "15fe97561d8f166aab92642cbc236068c81c7f77b6e164cc2d2a2b6d6adc038d"
   },
   {
    "f": "web/laesesal/proeve-02/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/laesesal/proeve-02/__next._tree.txt",
-   "sha256": "b4858d700cb7343da11f26b2b4a5c78896e8855994e10971b69338c9b681f74e"
+   "sha256": "72ad9b9ec264636e165b2b6a4c5732b35683904b1b2cb1b1cee159508b140170"
   },
   {
    "f": "web/laesesal/proeve-02/__next.laesesal.$d$slug.__PAGE__.txt",
-   "sha256": "5229bec1e0ef54a349034242c82904bc8acfc2d0864859c70ade898b19333eef"
+   "sha256": "7cda653e6b26df159851dfff35dcbc6221c2ee3cd4495a80c6f1a5db51d8cd20"
   },
   {
    "f": "web/laesesal/proeve-02/index.html",
-   "sha256": "28a09c401eff302865f320b3d84666d27891d5f153166f273752e7ae4a7d2b22"
+   "sha256": "af06e1bf743edb0a01cf5e271786d10a050d1f24a5f82e2aabcd175c91adcac5"
   },
   {
    "f": "web/laesesal/proeve-02/index.txt",
-   "sha256": "460eca208921d23aea442ee6fab3be2921bff4b087791f66fcebf3e3bda676d6"
+   "sha256": "f6b2efb4483922ecb7948c150cab50827acc35f72747cfa1d9be0ea9b7a8fd89"
   },
   {
    "f": "web/log-ind/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/log-ind/__next._tree.txt",
-   "sha256": "e7fbc76153ebfab53d5bc8c285bc7f9941dbf2e6ab756e29be325b373b3c73a2"
+   "sha256": "57acc909f5ba5f0224035a43a864a9daa3c94d0ac390f7c8b343832f720d85aa"
   },
   {
    "f": "web/log-ind/__next.log-ind.__PAGE__.txt",
-   "sha256": "c769bf0c8d7d875d21c769440fe907e61a4a3fb4ff0e3a717599131ef51e2d5b"
+   "sha256": "a0c834459cf38fdd222d7364d7ed3bdadb3978c41b96ddc428f7e3de491084d8"
   },
   {
    "f": "web/log-ind/index.html",
-   "sha256": "c776307e46c9f689d129e60f29d08985f3ee12f50d6c43c43d334cafe83f08ea"
+   "sha256": "f2a6049d01435e1d6879d032f7008bb5a021e82b39a92e9de07474b18074384e"
   },
   {
    "f": "web/log-ind/index.txt",
-   "sha256": "ffdfe93cc3b7478c9d5ec9b100d3e37c52c036506d65964aaa4b2581c73c3913"
+   "sha256": "998d3b978853642bab2bb1e8a5dc571905f11312c2c4ee3c033e83221d1a9b0c"
   },
   {
    "f": "web/mascot/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/mascot/__next._tree.txt",
-   "sha256": "5d6d76ac03dcd3dc08b67d32ba815d3a1c207ed2a38377fdbf77f6d794412bf0"
+   "sha256": "84b0031149337d36c1f351c47194995556223a0ab4a1f7b8c98436521b4c06cc"
   },
   {
    "f": "web/mascot/__next.mascot.__PAGE__.txt",
-   "sha256": "08735279e5f5c87a06b615f25746f34a50aa2fab6f747bf0b4c65e059563166d"
+   "sha256": "87209898730629e3a4f2a024dc76bfeb6fd4009b80a0965ee168e5c92d19c89c"
   },
   {
    "f": "web/mascot/index.html",
-   "sha256": "b8a65fdc7adfb5443401ffc055a57b0656f993365e8ee3733d4ca2b090d9ef96"
+   "sha256": "0abaa7b7b418dbb0ddfb5d8ff1dc7d1a046a55be4d136d4ccff7b9bab96da2dc"
   },
   {
    "f": "web/mascot/index.txt",
-   "sha256": "7e2ae2039b771ee9b9e9b03536bdf9049ae24e18b37ce82758d9fd305a22c1ec"
+   "sha256": "8fbb9e7dd37cfa40673b414c4a8effa34e8405e91d8093fc7f5078bb81e55364"
   },
   {
    "f": "web/opret/__next._index.txt",
-   "sha256": "2c36d77f1b0b45787bddea8a4c835e8958e380f6217ae70e876c4cb8cf2729c9"
+   "sha256": "7ba3d8eff4d8fc74bccd1ce8809643ee3abace4b2356f257872be86a288cfbbc"
   },
   {
    "f": "web/opret/__next._tree.txt",
-   "sha256": "92227accf2ba4794ef298ed3399bb8332b319f7b1fa69804e0f609e35f0b7fad"
+   "sha256": "5c6a111867535b5ac19478a75a252c7d53e9abe00507fda3114676c9cbd07a51"
   },
   {
    "f": "web/opret/__next.opret.__PAGE__.txt",
-   "sha256": "6617451bac2290f1c71c9d13668a7d53411c10b8eaf2f696bd9e95e68b3d4e5e"
+   "sha256": "8692e22794eb2a1b472d13b3afaa7953ee443921c8a6da8132e053e2eed34817"
   },
   {
    "f": "web/opret/index.html",
-   "sha256": "dcfc0e41ccbdbb3664ee5caa6aab8c33a16aa0e31ec1ac5ddc90b4ed41d83aea"
+   "sha256": "fea28b86fe381d5c1645cd08ee3187014af59a1e370dc489e4d3d671a802e0c7"
   },
   {
    "f": "web/opret/index.txt",
-   "sha256": "df967dcb4ad219cd63fcc97a5a0aee51c74bc50e65ebcee747f47338e41564d3"
+   "sha256": "c1c75521ae3d7675cda690c4dd30375d049b6e7ee67179fe9e8918c499194af9"
   },
   {
    "f": "web/stykke/1312-hoodie-sort/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/1312-hoodie-sort/__next._tree.txt",
-   "sha256": "d044dc1052b8df53a6fcde9df3ac3ac542af946e9d78da167f983f13d2038570"
+   "sha256": "8de00b604df0b0ec9aa6392a747528c9b33aa5c00744b18048785cd997b1ddff"
   },
   {
    "f": "web/stykke/1312-hoodie-sort/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "356a3da52c7082e7db6cd2791a057f57effa6ed25f0ec43707020e29827ff776"
+   "sha256": "21067dc726c0b9416a6214a2120e2f11c053bf81dfd9089cb1c78c9cdcab7044"
   },
   {
    "f": "web/stykke/1312-hoodie-sort/index.html",
-   "sha256": "8b03874d8526ebdf16bdfc95b294e9aeb8be04f0f48e25f776beec042fcbfc64"
+   "sha256": "803c6de6bcde20098f64796523b4a7b52ca08a7c51a48defc19cd67a8ef1914b"
   },
   {
    "f": "web/stykke/1312-hoodie-sort/index.txt",
-   "sha256": "6f6b3e2504fc359578620f04378e8adeb2da7182b960636c55d2be843bfbd4a7"
+   "sha256": "15f89cdf86e69fd18006b778606e28d8473e8fb1b75ebcae81387d30e71fdc0f"
   },
   {
    "f": "web/stykke/1312-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/1312-tee-hvid/__next._tree.txt",
-   "sha256": "a80fc6f35feecae4c8d5790207ac4d3929022df9c76bf52eed2698d4930f7fd1"
+   "sha256": "752cab57528d12b61e486baaf41dcbfb7468db0cd38e5000724e442352b7c9c0"
   },
   {
    "f": "web/stykke/1312-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "2381a26dcc899b554de5e82f29ed2fb0e339c3d71185b5ae9c5f63545f8cbf30"
+   "sha256": "a4f8e4b89f1b44ab9626a0a20ff6ab92e7ab4ec3c7a9ca3053e39c4bd690e630"
   },
   {
    "f": "web/stykke/1312-tee-hvid/index.html",
-   "sha256": "eb6a68c0a1f39c5bec615c402c98468cfe27d8da075745a7f93586590c13375d"
+   "sha256": "ce968e56140e60dcbcc3ceb89979541c4ad1b1258dfe793ce73caaa0c46da553"
   },
   {
    "f": "web/stykke/1312-tee-hvid/index.txt",
-   "sha256": "235cb908c16ab044ca768743dea0dcadd0da0ab5581c682988e8dd3a4811fbce"
+   "sha256": "0665ce1e08e6dae721442214c6d2dd09f2fd88a7fd9a08fe3f99fff7cba89f0d"
   },
   {
    "f": "web/stykke/1312-tee-sort/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/1312-tee-sort/__next._tree.txt",
-   "sha256": "ab6f042b612b468db51cd9437823ee178df8b3bde42ee454843d983128b628a4"
+   "sha256": "2446cc038c611baf132d8b5d81fe0a9748f4db30d8cdc0b70a43e6764886990f"
   },
   {
    "f": "web/stykke/1312-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "1fb8605930691d72545d90f1a8807c979909b3d0ad3f0bc3fdc9a2d9554bac65"
+   "sha256": "b4dcb66a4a511eb5b86692e75371b637ae167fc5beb6ffe99488cf0927ab45fb"
   },
   {
    "f": "web/stykke/1312-tee-sort/index.html",
-   "sha256": "cf914198ecf0a751a0be598e7c9dc662f5e0e7f41581643deeb3f6a3a7915d16"
+   "sha256": "27fdee22688390b6e5b958938fe4883b0e7474de8746f1136da346a483ce0033"
   },
   {
    "f": "web/stykke/1312-tee-sort/index.txt",
-   "sha256": "a59a895c27b15b7a14c20cd174d15f9e027c143133b0d54a48b789c0dd1dd955"
+   "sha256": "2b07b74b8ffe9257a50c719b92734107a9440a7b3aa7e1b3a70dbe956b29bc1e"
   },
   {
    "f": "web/stykke/ceramic-grinder-square/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/ceramic-grinder-square/__next._tree.txt",
-   "sha256": "794123a04bf6befeff62ab2429cecbfe5e856fb295f9124ec5bbee8b1af7fd14"
+   "sha256": "033890f9b54d630249d538fdca5d0678e1fdb3083cb8e44ca8ffc50ac644422c"
   },
   {
    "f": "web/stykke/ceramic-grinder-square/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "f3e219d8cfe5a24fde9800c680792e527ab6aef91769c9f1ecb16c0249a9426e"
+   "sha256": "d1a529bc1b48c12386059ba012ac26a23bc0229cc193dd5297a6a6d4dcb37431"
   },
   {
    "f": "web/stykke/ceramic-grinder-square/index.html",
-   "sha256": "f97235a97d8dd8e5b86fbcd41a728c3e6734a903c0b28592739395e6f9f55919"
+   "sha256": "b964ef5b92d865d9b282e688c1029c21550ce8ef0bfe1b995a3ec96d0a3bc0f1"
   },
   {
    "f": "web/stykke/ceramic-grinder-square/index.txt",
-   "sha256": "2c3d3c63ff21307062c6799f9cb68bb7905c12f09bf432bf2b2133c956e99bb1"
+   "sha256": "ee0e05af7771f4ffa03a0f6af003d241478aed94e33d03bd76c03df905f20a77"
   },
   {
    "f": "web/stykke/combo-booklet/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/combo-booklet/__next._tree.txt",
-   "sha256": "2291659bcfe95cb6bd7a13f3725cb2a6b7cc7b264441d9477e84e5ef069d4d24"
+   "sha256": "8c6231fe516364ef5f945a7aa1d39291a8cd2d0d2e669aefed60bb2bf6dd29fe"
   },
   {
    "f": "web/stykke/combo-booklet/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "dd25b6b56264dd966683edcd205c4b7af309b2a5d4817b1106f91400eaa04dd9"
+   "sha256": "264efb7b570bac71af8d04b63e4eed14928b44ec2fc43bc90dfc1217b7d26511"
   },
   {
    "f": "web/stykke/combo-booklet/index.html",
-   "sha256": "a3000de7b5ac5470e2c78b0db6cb1b18fccc5f6ee60860e56b08c64a2d715aae"
+   "sha256": "1a7b3a1e9e1a33505845a5054cf52ef0abeb5226e69540ad50da0517c0c4d002"
   },
   {
    "f": "web/stykke/combo-booklet/index.txt",
-   "sha256": "4fb6b4142da470897b47406fb1e5375ffc13e1ae0ecb2bfe9f1ae6e63716bdd1"
+   "sha256": "632d960766a52465086a1f78b774fbc5e3b0b9e6e1e723217af108f49af7cd09"
   },
   {
    "f": "web/stykke/jeans-sort-denim/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/jeans-sort-denim/__next._tree.txt",
-   "sha256": "287ce6ba71a1cf897ae2a73b7fc95ad6d2025687421935ef7be6ef00466c8de8"
+   "sha256": "8f392aa4d981f8a2521ae1023388efc7c99fd66c6de58c52d521e5cd04fc8bf9"
   },
   {
    "f": "web/stykke/jeans-sort-denim/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "321044ff4cb40a215e591b97f3a018cdfd67b8799433033afdb622706346f88e"
+   "sha256": "16ac32433efe96ba0c49b882a5916df64e0eb86649539b74c605f0bcbb2a97ff"
   },
   {
    "f": "web/stykke/jeans-sort-denim/index.html",
-   "sha256": "6ea518ff9feeb99c2d02feabd6f662274e3619182c011e67dc2bc906329e0ea6"
+   "sha256": "1a37de56c7d794501fa675b745ec733694dcd030274b5f5dc3796df3bb11e583"
   },
   {
    "f": "web/stykke/jeans-sort-denim/index.txt",
-   "sha256": "32e18693fb81a5d92a828ba25ee6705434490678b312898218517a34fb1d010a"
+   "sha256": "182169d070f8d1982ad004bc75800b87a94f5f797ec51ae6b38d34e5639172a9"
   },
   {
    "f": "web/stykke/lighter/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/lighter/__next._tree.txt",
-   "sha256": "6cdb2421ce3735952587a2c64fd5bf5154c85b69e4656b635409844e3a52a966"
+   "sha256": "c81319459300e795efa2a4092f46d545524c8d9089635254a75cbeb7fbe6d38c"
   },
   {
    "f": "web/stykke/lighter/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "1e478d7fd5679e625c07e07bdc76573fd3596d590e7c0e948e44c4c14c1e258f"
+   "sha256": "8a253b6532a4a2fa64e6d4e767a42aebb93a7a45fd98c2ec3d50b9560eaf677e"
   },
   {
    "f": "web/stykke/lighter/index.html",
-   "sha256": "1675bd013d310239e4cda5a58299074d5e6c49e20dde1034ba5d1baff1c29fce"
+   "sha256": "e4a3b9e98d76d9ef3a0e9cabd7bc991d8a7d9afb1de013b781309583e75afa4b"
   },
   {
    "f": "web/stykke/lighter/index.txt",
-   "sha256": "9fe6c21a8bf361b6014a8a9b824dc12194091caeecae00d70637af2aea998e98"
+   "sha256": "260d5f0ba2c538eff5cde4d1b4c8299c59aaa30af5bd2a1cbeff303e2b538d88"
   },
   {
    "f": "web/stykke/mixer-bakke/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/mixer-bakke/__next._tree.txt",
-   "sha256": "f3c85507f28437564a00351cf81619d158f5c29116e0649c2ee48d6f491d0899"
+   "sha256": "62a088dcf8f4d0ce88036a90fb19b7a116cb009aa8701b4922f25531c7ef4875"
   },
   {
    "f": "web/stykke/mixer-bakke/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "43dfe1f47b22de66c8a8bbb52a1f078f1151e2bbadc6e33cbe860a3f4cb6b7ec"
+   "sha256": "d8a30c9c7e0481b096ca76948bb75d9f94cdd6f953316fb40b4fcc4e2cb1b4e4"
   },
   {
    "f": "web/stykke/mixer-bakke/index.html",
-   "sha256": "d39051a083d35ac172849784f5322199570d1370f01cc8c8eeb9e7d8de738b58"
+   "sha256": "ec51938b2b710ea8f61b4233c8bddb4fff487bdd82137070a4f076ef76ddc4a2"
   },
   {
    "f": "web/stykke/mixer-bakke/index.txt",
-   "sha256": "7965ffa6227da3e8e33d4e09939aa9f5ce136a4ced6a8f3fba27bb22ee1021ff"
+   "sha256": "b347659696e072db4563af7c1929849dc5fed636b704ab66129ca1a6547d633c"
   },
   {
    "f": "web/stykke/paper-trio/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/paper-trio/__next._tree.txt",
-   "sha256": "97cf7c52a4a6f95f951765f2e3b239bf020e33855bd395f1e3e5b8682a7725b5"
+   "sha256": "a230f73e6f267c38e4c1ff8f286492cfd94f85e4dadc833de99aeb92964adb6e"
   },
   {
    "f": "web/stykke/paper-trio/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "153e17823c9d7d8fd6ce9adacc0c232f791c640152958f277f0ed0bf36df8c1f"
+   "sha256": "ebd8e58f620f06eb04c99d6073d516669b00a638c8790ba2f325014c67535ddb"
   },
   {
    "f": "web/stykke/paper-trio/index.html",
-   "sha256": "605a4a2aa2d8627d9687843f701e934e7f34d42152f08e69a9e1f641fe6e577e"
+   "sha256": "aaae81104311373bbd7dfca4fa0da6650b3338cd1ebffa29b8d0f6ede72231e8"
   },
   {
    "f": "web/stykke/paper-trio/index.txt",
-   "sha256": "574168806d4698110b8492f6546d6c0dd16af04b37cff530ab25f0ea6e9e2963"
+   "sha256": "bf15c65623a967837de11bd4b4c1450c5f08450d31242ac0121abd8843b68027"
   },
   {
    "f": "web/stykke/piggy-back-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/piggy-back-tee-hvid/__next._tree.txt",
-   "sha256": "ef774ffd6890a928cb5e0f34fd97935b5470b786f5f0cf3d67cf7c00524959c1"
+   "sha256": "bcef69330bbc8abfe75dc23937c507e4018cbef3cc5adbb0d54817b1a7dc2f7b"
   },
   {
    "f": "web/stykke/piggy-back-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "a5b41811937f1bb5ffb9a9dc654f5244b5242e98fa8ded0736b4a0ec22e3d130"
+   "sha256": "b365f1b763920ad443e6d93c400269465e480a2d2a6c01a59d783da69ebdfd8e"
   },
   {
    "f": "web/stykke/piggy-back-tee-hvid/index.html",
-   "sha256": "576a1d82193eb7120d3eac548b0738330968e3f587fd38a6f0be520b5e54ee28"
+   "sha256": "a548c76d43f0cd30020b87910a2772b71f1b17eb0c9bc67b1ecc1a5016c6bf9b"
   },
   {
    "f": "web/stykke/piggy-back-tee-hvid/index.txt",
-   "sha256": "a7eeb3da124a3cd10517f1c296fe2c39ce18ee161b15289236f8ed983977a0c5"
+   "sha256": "18a1e101dd21ad189acdd084987086b0655baec5066d7f835a08076125a5282f"
   },
   {
    "f": "web/stykke/piggy-back-tee-sort/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/piggy-back-tee-sort/__next._tree.txt",
-   "sha256": "734094c48ade1784b9d2e9cd608748c6d9dbd979d6f6ba3ae511463d498742d5"
+   "sha256": "34ffcbd6af9203c9e8edf53fd3576bac314746382bb501c7271ff92d0b7ba35e"
   },
   {
    "f": "web/stykke/piggy-back-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "75c2c93ef26853171550952be6e68041744bdd931f631a70174c63dbbb4011ea"
+   "sha256": "be620dde935e6ad00b4fe303135e88cbe71a884267f45b4febb3a9ca947484ca"
   },
   {
    "f": "web/stykke/piggy-back-tee-sort/index.html",
-   "sha256": "b9c06a0e9b8d8878fb636b63df1fa808497681408b7874d6d2a8379284cd9b80"
+   "sha256": "639f4ecd3536f331a591c27320c2257656ddf6852eac2f089b34739067a39ed0"
   },
   {
    "f": "web/stykke/piggy-back-tee-sort/index.txt",
-   "sha256": "4af69dd1ab494ec07a5bc621116b8df4469a4b1e6633b6c5c660f0e90aeb58ea"
+   "sha256": "a3a0b929d3825711f181a3dcc64f2af660de93b544f2e95d9a714db6addf96fe"
   },
   {
    "f": "web/stykke/real-recognize-real-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/real-recognize-real-tee-hvid/__next._tree.txt",
-   "sha256": "6ad687d8633f9b7140ac088a553ff20b9aecd5b0d5ddd6bf103ae7c7e7743178"
+   "sha256": "3947ce30e2400cc89217a9ba089039a8bc273206f8442cc956160ad9dbb5dda3"
   },
   {
    "f": "web/stykke/real-recognize-real-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "09bb28cc383d6a4ca55d8ce923cf7d02dc4c687c19d17a068a30eedb5c771937"
+   "sha256": "0a784931420ee8f6b48ce92711e61df5fb2df77b404a307487059e788ee69a29"
   },
   {
    "f": "web/stykke/real-recognize-real-tee-hvid/index.html",
-   "sha256": "cf31b99f832f44f505c74113a023cda3d23457e89b8f4dc41f24f319d87e554c"
+   "sha256": "870eed67e6c07f2d7d5d10cb1e4aa41dd16b9b1b87ac58a8ace0726a3dbfe4d2"
   },
   {
    "f": "web/stykke/real-recognize-real-tee-hvid/index.txt",
-   "sha256": "3444e1f213826120ccfd74d920f789e4cc0094717a38283c56077a97462f425b"
+   "sha256": "30321834eee3fb3efcdedc04a84634953343b53637298d5aa111c72d8b310d1a"
   },
   {
    "f": "web/stykke/same-shit-different-corner-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/same-shit-different-corner-tee-hvid/__next._tree.txt",
-   "sha256": "15d86f2bcb0eab974c87f556ae98b3094c8aaee8f10587a380d778047152edcf"
+   "sha256": "df312e032ca1da937a6ea4895c6f35a957778d8bf7a68e7b5c5c1acddfe5a817"
   },
   {
    "f": "web/stykke/same-shit-different-corner-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "9a25082957eae4f74967cae4d29770c158ba3cd55212d2db090a7d7f4167072e"
+   "sha256": "aefba6b80fbfddcb384311b677c2ebcc9bd14927bd29f536a61eb50c333da29e"
   },
   {
    "f": "web/stykke/same-shit-different-corner-tee-hvid/index.html",
-   "sha256": "a61ef4df938a8932cdb967da1b9d92b84f3663be1b9a42fb9beee0d46fec98e2"
+   "sha256": "d948be0213a26127ba145605aa26bd69cd9eb8594964af1115c4d697955ef63c"
   },
   {
    "f": "web/stykke/same-shit-different-corner-tee-hvid/index.txt",
-   "sha256": "731acc7386444de8bddb12367e3e543601a182eb4f79148491d7bf07c1beca4b"
+   "sha256": "c92af4d4906677a8107c8f8d355f647da14a0069738db267bb51f1c55f82c709"
   },
   {
    "f": "web/stykke/sticker-pakke/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/sticker-pakke/__next._tree.txt",
-   "sha256": "9b749f756e9ddf0802fb832704b83af0c194d07f8d4a29d61e9ae4524d5d5f7e"
+   "sha256": "7cc8bd7a58a35f24103ae76c9b2dff9ba11370873140a838e0edc584707904d3"
   },
   {
    "f": "web/stykke/sticker-pakke/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "1a8150caecc01b1a259a6a45a033320d8705c252a0d820a315e756758b183e6e"
+   "sha256": "9f98d3a5e4e133f808c343ed7edf7aa0b2c60c1d2a63bdd12a2d76101924c3e3"
   },
   {
    "f": "web/stykke/sticker-pakke/index.html",
-   "sha256": "d5ba4b7abf9595167a61ab3c2a3c8ce031902b7d745938b3d655e61dab196b43"
+   "sha256": "a0cb7e5c3d84796644c7aabc07d5b4108c44cc5aebac1102a549b12877b6c6a8"
   },
   {
    "f": "web/stykke/sticker-pakke/index.txt",
-   "sha256": "c2bb538268ecaa84b14a359d5c36bdab51f2f55f879624625c90d370dc0c1fe0"
+   "sha256": "31a932f0d364d43200254cd14caa87128b5cecd456e27366777462f0a8bd9d17"
   },
   {
    "f": "web/stykke/traphouse-hoodie-graa/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-hoodie-graa/__next._tree.txt",
-   "sha256": "8dc12c74986b5b77f2008771c2e57c0ce194d3c5db20b258b5bb15e83b42ad96"
+   "sha256": "81493de01822267be859ef332116e2b11848f55f13e53d83df589a88967db17a"
   },
   {
    "f": "web/stykke/traphouse-hoodie-graa/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "a1c38814e5eff84c1c0dcaa791bfc9cbf4f80a529db90be8ebbf62ac17c634a8"
+   "sha256": "14c474201fd17df743592021cb55608331acb29c4f63d88091d540b682e113d0"
   },
   {
    "f": "web/stykke/traphouse-hoodie-graa/index.html",
-   "sha256": "42a2da531bdc9bf1928118053086949cfc3c414e7b1f2ce7b635d15ecf56ed50"
+   "sha256": "1a1ae119fff8165d05ed1debc12c04e84cf79687a73be044b78244e7f76e663a"
   },
   {
    "f": "web/stykke/traphouse-hoodie-graa/index.txt",
-   "sha256": "23f2459d36eaf976b2eedd5d38f75c8bbc876f5393309243ae6dc57a0945d8c9"
+   "sha256": "5b07ef57123a7daf69825f8d7a3f753027eff27742d3743bddc281cfe2bc5f3a"
   },
   {
    "f": "web/stykke/traphouse-hoodie-lilla/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-hoodie-lilla/__next._tree.txt",
-   "sha256": "2dacc9dc376211ea5deb8161dceea37c45f8f90fca85dab44fc573e070923781"
+   "sha256": "2eec640402e212107e5be8e236b41f774e7c8f8b58fda1b2203f8cee8cd47dfc"
   },
   {
    "f": "web/stykke/traphouse-hoodie-lilla/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "90c89bd6ead913c056ab62063ed426a7ff7d77963abdd072f2d4c54d6a08456a"
+   "sha256": "43002345cb1574351ad26cc226fe4ddc36f210434619190745f347a72605bbcb"
   },
   {
    "f": "web/stykke/traphouse-hoodie-lilla/index.html",
-   "sha256": "8b9a3a22361189e8f66990ddb16ed63d325aaa24872db41725ed6ea2f2f8155f"
+   "sha256": "adc349dadaad972cbae226d4aa845163aeefd42f88dc786c88eee7973761e099"
   },
   {
    "f": "web/stykke/traphouse-hoodie-lilla/index.txt",
-   "sha256": "9ff04525acd8849a6b5ae07341796e03a40ff23ea65c00ea64af8e03f0046225"
+   "sha256": "b7f272b79d60068df13c002808fb57c92f35634c2e063c97ead736966b0ec267"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-orange/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-orange/__next._tree.txt",
-   "sha256": "376a86d19835145e8b4d69acf934b7b8498336d5e78483010f1ef03c55c67c83"
+   "sha256": "52d873d866331613bb5468a2e5d69f026d6d3cfd7914310251f9bbda755f5860"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-orange/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "622ccd88cba04ab2158975b0eb07bb17cfd82cdc14f3cc6af6c75ccc6215b6c5"
+   "sha256": "9fdccbc76b46ab0d7794b2c923906cbda318927b2f0e16a4c8e2c9beee2dce6a"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-orange/index.html",
-   "sha256": "ddb3a12d7348043212dc0794634a0cbcec0b5b8d1e99bffd55346aee6602eb43"
+   "sha256": "756acdecb69ae7cde5e0050629c81ccbaa734a37234921615f5b13d118ad5ec8"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-orange/index.txt",
-   "sha256": "e18a078bcde48518e1911f72f3c1c3cb86e914a79d595d0e8c3a277b0c0551e0"
+   "sha256": "6f8003afecf39d96a6a1c70b2b1bddbebfcc157cb455ce8c7b894d94535e8c89"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-roed/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-roed/__next._tree.txt",
-   "sha256": "7241f26bb7d45b62090f526bdf9684d0927f5c94969622ad7fdc55afd25906d9"
+   "sha256": "e9468af748c49a6fdd91e6a21cd47b61970688fa8cc1dde04d12711945600d66"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-roed/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "266c23a49610891c5b371734208392b52bf3de433f0e6cbf8de0ca26bc49e42a"
+   "sha256": "f16e2929e495a48948e8d47078ccde6b667644bd83d5d0dc9d713e2f2e9a55f1"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-roed/index.html",
-   "sha256": "41a4b036658faf3760a6123ef3be2273f2d22f8c39a70dd035eae93010a1f68a"
+   "sha256": "0d614c3aa83da2d8655cb4bcbb00e46715b04310be437c9dbbc4c79ae3570861"
   },
   {
    "f": "web/stykke/traphouse-hoodie-moerk-roed/index.txt",
-   "sha256": "362b001cca49f86cb1d308b921ea9a71b42e90c1ad02567e6225b98114ac3acd"
+   "sha256": "864b7d1dd666cc004ee0af451c33a7c525c9bdb4846a7fcb5a4db9c739bc02f9"
   },
   {
    "f": "web/stykke/traphouse-hoodie-sort/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-hoodie-sort/__next._tree.txt",
-   "sha256": "c9d39ba09ba6f461421fb2031d03b40508952dac92a779024812b6a22b875b6b"
+   "sha256": "9e7d6b9f38d04c3c4fe7b01e48b81feac0828712e8c1329a91492a81e7f8d36b"
   },
   {
    "f": "web/stykke/traphouse-hoodie-sort/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "ef94e205aa8febc78b07bea4362c55805d84f60b411690e3d4f7268e779a5407"
+   "sha256": "be41d81d99815c3accac70a1c1f1a91c4e8e71cf031b729aa1edcb4c8ee1ce3c"
   },
   {
    "f": "web/stykke/traphouse-hoodie-sort/index.html",
-   "sha256": "638679d7b81480ef78b0dc37823d4c546790098192222da9ede01cf3b43ec744"
+   "sha256": "f2d5066586f8e249346871ed9c1e3095f5ad30f432ef943cea897dddeb54cf97"
   },
   {
    "f": "web/stykke/traphouse-hoodie-sort/index.txt",
-   "sha256": "28edd244774b0c107fe62926b38e4dfe9028d46420264bb07071fb23b9fd1365"
+   "sha256": "c154a1e29ba47440ec13c538c518fe742624da4748c66c1eb89bf77b1539f85c"
   },
   {
    "f": "web/stykke/traphouse-tee-graa/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-tee-graa/__next._tree.txt",
-   "sha256": "742936301a41222608c9f18e6826af152c713062bf8ccd6fe62c5ed3af3a37d0"
+   "sha256": "05f834a064ef0a212a40cc1416de5ea03e0ea376e25290bb20278b8153271036"
   },
   {
    "f": "web/stykke/traphouse-tee-graa/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "6b02df10f64272f2c3007017c8c7d6011a0cf2069cdc7dac6829800cf3cf774e"
+   "sha256": "88c708948eb7a07245872484bdd6f628d353bd9992939ff0addaaa51b4dd392b"
   },
   {
    "f": "web/stykke/traphouse-tee-graa/index.html",
-   "sha256": "471991f45f3ceea988bfb8536c73de54b7e3d901f7af07afa4315768d2e10f21"
+   "sha256": "b593dc47e4e669768ff7fb4433d1a5a6dc43d6bc5e18407fecf615b286226b52"
   },
   {
    "f": "web/stykke/traphouse-tee-graa/index.txt",
-   "sha256": "86c5d92476cca88e559f000c8f0c2d7892bde38ee6e0ae5caeb872c9175b9820"
+   "sha256": "6d57ee736547e1d920eb2f2bc2adc2c6b48f10f102b8c2200728ea0913b4698c"
   },
   {
    "f": "web/stykke/traphouse-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-tee-hvid/__next._tree.txt",
-   "sha256": "6cf010d45366848bca7445203c325ad17c024a82957d979aeee73ebdcfa91ca1"
+   "sha256": "fc278cc3602abf422980fe2c677ea170e8693b2b6f38f5725dadaebda092751d"
   },
   {
    "f": "web/stykke/traphouse-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "84a8f0a47ad6ee0de68752ae9364d619cb84d4c4b1e3513f32031d4997768a5f"
+   "sha256": "cceca7a36e6d6c5e0fb5715ea41ba7e6d5949f211892bf239d43c2e7127584c1"
   },
   {
    "f": "web/stykke/traphouse-tee-hvid/index.html",
-   "sha256": "05eb983ee00f87f97ae025905e8e705dc0951e8aac706ce5f57fb53b7adda53e"
+   "sha256": "b3cdb59cf7710174581c44eb672968ddb424e9ca6556728e435f1d91d4c33499"
   },
   {
    "f": "web/stykke/traphouse-tee-hvid/index.txt",
-   "sha256": "6b738038671ec6673aa130d90b29679b4bd6b9df337d5af69bade2fca197873c"
+   "sha256": "53a8fd751626d425011d48af7d824b5feac09ecdfe77f5d4fdab69705a0bd005"
   },
   {
    "f": "web/stykke/traphouse-tee-sort/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/traphouse-tee-sort/__next._tree.txt",
-   "sha256": "49224d505131a109876109983cbd7f6724af54ca98ba293673abb66a7c87cac8"
+   "sha256": "26e6fe4b9b66a1b34bc1fb819680cc0f512f1ac5e8fa56959e9d474e6d909a2d"
   },
   {
    "f": "web/stykke/traphouse-tee-sort/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "50ba7d5e9dec197ad9ab1caf04a2b375048d1970be5b954792e660266ac1bfbc"
+   "sha256": "45df7becd4ccb74e9a3b32687abecf00e68c8e44e0d5985e4ce690dce5fef2af"
   },
   {
    "f": "web/stykke/traphouse-tee-sort/index.html",
-   "sha256": "59fb053931f1587d04a758721bd066651eca74914e9f9ff4901623c920b2b385"
+   "sha256": "b3a01873078160563ee0df0dfddeefd108b73ad2a8907c8b303b4faa19848b97"
   },
   {
    "f": "web/stykke/traphouse-tee-sort/index.txt",
-   "sha256": "e7913f9c54a097002158208a0b20b4b93dd337385431bc0eb311ec1d891e4bd1"
+   "sha256": "6fbb3d0975ce37903c6e847fd827de8f6da1b9b640da0a6364d918491dd81ec2"
   },
   {
    "f": "web/stykke/well-paid-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/well-paid-tee-hvid/__next._tree.txt",
-   "sha256": "2cfc5a388c574cacc79f522b4ad9a17d0f659cc2fa1883f7dd330f7b0d8a2351"
+   "sha256": "33b7ea7f3747946950fae269ec0b4c4cd6620076956520eef24068c7253b195e"
   },
   {
    "f": "web/stykke/well-paid-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "c98bc29576e3447cab33639172e1d69b8adc0824ec670fba5bfd136505e55e07"
+   "sha256": "710c57d82ac905c22c64291828393a5d88526b60245e90bb3103a10bfd403e47"
   },
   {
    "f": "web/stykke/well-paid-tee-hvid/index.html",
-   "sha256": "6713de017b6ea7e04109b15fbf91a1dd235196f7c62759ce4873225806dd21c9"
+   "sha256": "0b0ae9d6a244c8baa0d96b46696df52dca3b9c664284fac50de938cc706ea60d"
   },
   {
    "f": "web/stykke/well-paid-tee-hvid/index.txt",
-   "sha256": "89edf43a3504f68da1c6d57adec4a0bea55ac86aff651ec25a13dacb841603a6"
+   "sha256": "a2f398c571f48d2a3c7ddef3503f71f87a3db00b55cdeb5f3feb8a05e9103945"
   },
   {
    "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next._index.txt",
-   "sha256": "e43985e76ac8a6cd86c1bc225d8fcd22c3af28a9d908c57c6ffe0d0772325f67"
+   "sha256": "60130d5d84eb395ad6f2e859fd246ee3d675de249c22df4e1dfea540fb857427"
   },
   {
    "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next._tree.txt",
-   "sha256": "d81b9bf96743f974adc50941988de60d1051fc1728fa09b93ce1a9ad6a51a91b"
+   "sha256": "bb8892dd3634a424de12c28ae7ee573fe25da1ceb30479cba0193b87ea2c1c73"
   },
   {
    "f": "web/stykke/you-havent-seen-shit-tee-hvid/__next.stykke.$d$slug.__PAGE__.txt",
-   "sha256": "c524f848b0b3f4d9b5a0449a399341292b543f3b3e231acd2affd95cc1d229a7"
+   "sha256": "70db355561ec91861b6b06d1143beaee65dfd040cab8a773eb81f5cf519f5a53"
   },
   {
    "f": "web/stykke/you-havent-seen-shit-tee-hvid/index.html",
-   "sha256": "9befbb00d05fa8f9bc662bcd404bef297eb1580a1752ac5a6eb026eeb0b7ba4a"
+   "sha256": "bc27ded08af9b9b98265042d844fdcb7e4ec2e08f844e5eae6fe9abceae5329b"
   },
   {
    "f": "web/stykke/you-havent-seen-shit-tee-hvid/index.txt",
-   "sha256": "5874c7e507b3adc327506462a8bcb9c900715d21950b3a00fd42454b5d5d4044"
+   "sha256": "79ae9e9b05626bdf03dd52b7796b87fb1e60b6b5c2ed04a6fb59bd8aa1a219f5"
   }
  ]
 }

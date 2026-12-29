@@ -1,6 +1,6 @@
 2:"$Sreact.fragment"
-3:"/sa-a-9f776d07/web/_next/static/chunks/2ei2x5r_f17e1.js"
-4:"/sa-a-9f776d07/web/_next/static/chunks/204nysz0ep_cf.js"
+3:"/sa-a-9f776d07/web/_next/static/chunks/1u2mazl_pza6m.js"
+4:"/sa-a-9f776d07/web/_next/static/chunks/2ien1_jia955s.js"
 5:I[62590,["$3","$4"],"DemoSide"]
 6:"/sa-a-9f776d07/web/_next/static/chunks/051m3lqxh4x3d.js"
 7:I[97367,["$3","$6"],"OutletBoundary"]
@@ -10,8 +10,8 @@ d:I[97367,["$3","$6"],"$c"]
 e:"MetadataBoundary"
 f:I[97367,["$3","$6"],"$e"]
 b:X
-1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L5",null,{"navn":"indeks"}],[["$","script","script-0",{"src":"/sa-a-9f776d07/web/_next/static/chunks/204nysz0ep_cf.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"p":"$@a","v":null,"s":"$b"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Ld",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SENSE ARCHIVES — DEMO"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@10","v":null,"s":"$b"}},"u":"$@11","b":"3qdNhq9ympda-OGn-kaX-"}
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L5",null,{"navn":"indeks"}],[["$","script","script-0",{"src":"/sa-a-9f776d07/web/_next/static/chunks/2ien1_jia955s.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"p":"$@a","v":null,"s":"$b"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Ld",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SENSE ARCHIVES — DEMO"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@10","v":null,"s":"$b"}},"u":"$@11","b":"7f6gb365Wwq5sRF3lQSR3"}
 9:null
 11:true
 b:300
