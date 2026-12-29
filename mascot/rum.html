@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <!--
-  SA's værtsfil for MASCOT-rummet (council F7 A8). Erstatter vendorens embed.html, som aldrig serveres.
-  Bruges af hjemmesiden (iframe på /mascot), demoen og appens WebView. Al logik står i rum.js (CSP: ingen inline-script).
-  Parametre og værn: docs/koordinering/web.md, afsnittet "F7.2-WEB".
+  SA's værtsfil for MASCOGOTCHI (council F7 A8). Bruges af hjemmesiden (iframe på /mascot), demoen og appens WebView.
+  Fladen er packages/mascogotchi (app.js, app.css, a/ og SATusch.woff2 lægges ved siden af af scripts/mascot-sync.mjs).
+  Parametre og værn: packages/mascogotchi/KILDE.md. CSP: intet inline-script.
 -->
 <html lang="da">
 <head>
@@ -11,15 +11,44 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' data: blob:; media-src 'none'; object-src 'none'; worker-src 'none'; manifest-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<title>MASCOT</title>
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
+<title>MASCOGOTCHI</title>
+<link rel="preload" href="./SATusch.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./app.css">
 <link rel="stylesheet" href="./rum.css">
 <script src="./rum-forud.js"></script>
-<script type="module" src="./rum.js"></script>
 </head>
 <body><header data-demo-banner style="background:#FFFFFF;color:#000000;padding:8px 16px;font:700 11px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-align:center">DEMO — PRØVEDATA, INTET ER TIL SALG</header>
-<main id="rum" aria-label="MASCOT"></main>
-<noscript><p class="rum-uden-js">MASCOT-rummet kræver JavaScript.</p></noscript>
+<div id="app">
+  <header>
+    <span id="dag"></span>
+    <h1>MASCOGOTCHI</h1>
+    <button id="info" type="button" aria-label="Om MASCOT"><i class="i" style="--k:0;--r:2"></i></button>
+  </header>
+  <div id="maal"></div>
+  <main id="rum">
+    <i class="s loft" style="--n:1"></i>
+    <div class="vindue"><i class="p" style="--k:0;--r:0"></i><span class="rude"><i class="p" style="--k:0;--r:0"></i><span class="maane"><i class="i" style="--k:4;--r:0"></i></span></span></div>
+    <i class="p hylde" style="--k:0;--r:1"></i>
+    <i class="p plante" style="--k:2;--r:0"></i>
+    <button id="lampe" type="button" aria-label="Lys"><i class="p" style="--k:1;--r:0"></i></button>
+    <button id="tv" type="button" aria-label="Leg"><i class="p" style="--k:3;--r:1"></i></button>
+    <i class="s gulv" style="--n:0"></i>
+    <i class="p pude" style="--k:1;--r:1"></i>
+    <div id="papir"></div>
+    <button id="figur" type="button" aria-label="MASCOT"><span class="gang"><span class="bev"><span class="ark"></span><i class="p aeg" style="--k:1;--r:2"></i><span id="foede" hidden></span></span></span></button>
+    <div id="zzz" aria-hidden="true"><b>Z</b><b>Z</b><b>Z</b></div>
+    <div id="boble" aria-hidden="true"><i class="p" style="--k:3;--r:0"></i><b></b></div>
+    <div id="slut" hidden><b></b><span></span><em></em></div>
+  </main>
+  <p id="raad" role="status"></p>
+  <nav id="knapper"></nav>
+</div>
+<div id="lag" hidden></div>
+<section id="ark" role="dialog" aria-modal="true" tabindex="-1" hidden></section>
+<section id="spil" role="dialog" aria-modal="true" tabindex="-1" hidden></section>
+<noscript><p class="rum-uden-js">MASCOGOTCHI kræver JavaScript.</p></noscript>
+<script src="./app.js" defer></script>
 </body>
 </html>

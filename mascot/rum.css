@@ -1,23 +1,24 @@
-/* SA's værtsfil for MASCOT-rummet: kun sort/hvid, ingen egne bevægelser. Figuren røres ikke her. */
-html,
-body {
-  margin: 0;
-  background: #000000;
-  color: #FFFFFF;
-}
-body {
-  min-height: 100%;
-}
-sa-mascot {
-  display: block;
-}
+/* SA's værtsfil for MASCOGOTCHI: kun det, der hører til rammen. Selve fladen: packages/mascogotchi/lib/app.css. */
 .rum-uden-js {
+  position: absolute;
+  inset: 0;
   margin: 0;
   padding: 24px;
-  font: 600 14px/1.4 system-ui, sans-serif;
-  letter-spacing: 0.04em;
 }
 /* F9.2: i en ramme har siden omkring demo-linjen; rummets egen skjules (rum-forud.js). */
 [data-indlejret] [data-demo-banner] {
   display: none;
+}
+/* Åbnes filen direkte i demoen, står linjen øverst, og rummet begynder under den. */
+html:not([data-indlejret]) body:has(> [data-demo-banner]) {
+  position: absolute;
+  inset: 32px 0 0;
+  height: auto;
+  overflow: visible;
+}
+html:not([data-indlejret]) [data-demo-banner] {
+  display: block;
+  position: absolute;
+  inset: -32px 0 auto;
+  height: 32px;
 }
