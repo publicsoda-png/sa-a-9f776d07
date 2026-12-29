@@ -13,15 +13,21 @@ const L = {
   vand: ['Vand', '0,0', 'liter', 'Sodavand tæller ikke. Kaffe heller ikke.', 'vand', 'vand'], tendens: ['Tendens', 'Ja', '', 'Du går længere og længere væk fra det, du skulle.', 'tendens', 'tendens'],
 };
 const OM = {"soevn": "Regnet fra din fødsel. Middagslure tæller minus.", "puls": "Det var en tirsdag. Vi så det ikke selv.", "skaerm": "Døgnet har 24. Den sidste time kan vi heller ikke forklare.", "lomme": "Resten er mønter, du ikke tør tælle.", "haette": "Talt fra gaden. Også indendørs.", "vej": "Du var ikke gået hjemmefra.", "poser": "Posen med poser ligger i en større pose.", "lightere": "Vi har spurgt alle. Ingen har set dem.", "koel": "Lyset virker. Det var det, du ville tjekke.", "faner": "Du skal bruge dem alle sammen. Snart.", "vand": "Glasset står der stadig. Fluen er flyttet ind.", "tendens": "Vi spurgte om vej. Nu er vi også væk."};
-const FUND = ['en cykellygte. Ikke din.', 'en enkelt sok. Den anden har det godt.', 'fjernbetjeningen.', '2 kr.', 'en nøgle til en cykel, du ikke har.', 'en kuglepen. Du ledte efter en lighter.', 'en kvittering fra 2019. Alt er væk.'];
+/* [lunge][nr]: hvad man finder ved at trykke. 1 = venstre, 2 = højre */
+const FUND = { 1: ['Fundet i venstre lunge: to fisk. De deler huslejen.', 'De er flyttet ind uden kontrakt.', 'Den ene følger efter den anden. Ingen ved hvorfor.', 'Ingen ved, hvad de spiser. Spørg ikke.'], 2: ['Fundet i højre lunge: en fisk. Den bor der.', 'Han hedder Bjarne. Han var der før dig.', 'Bjarne er ikke sur. Han ser bare sådan ud.', 'Bjarne har bedt om ro. Igen.'] };
 const kort = (ind, o = {}) => `<${o.til ? 'button' : 'div'} class="kort ${o.k || ''}" data-r="${o.r || 26}" ${o.til ? `data-til="${o.til}"` : ''}>${ind}</${o.til ? 'button' : 'div'}>`;
+/* hver bruger får sine egne, præcise tal. De trækkes én gang, gemmes kun på telefonen og sendes ingen steder. Skridt er ikke med her */
+const TAL = (() => { const nok = (n, a, b) => Number.isInteger(n) && n >= a && n <= b, J_ = [1200000, 2900000], B_ = [300000, 599999];
+  const traek = ([a, b]) => { for (;;) { const n = a + Math.floor(crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296 * (b - a + 1)); if (!/0$|00|(\d)\1\1/.test(n)) return n; } };
+  let t = null; try { t = JSON.parse(localStorage.getItem('sa-roeget')); } catch {} if (!nok(t?.j, ...J_) || !nok(t?.b, ...B_)) { t = { j: traek(J_), b: traek(B_) }; try { localStorage.setItem('sa-roeget', JSON.stringify(t)); } catch {} }
+  const p = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.'); return { j: p(t.j), b: p(t.b), sek: Math.round(31536000 / t.j) }; })();
 const stempel = t => `<span class="stp" data-r="6">${t}</span>`;
 const pille = (t, a) => `<button class="pille" data-r="15" data-a="${a}">${t}</button>`;
 const sek = (t, h = '') => `<div class="sek"><h2>${t}</h2>${h}</div>`;
 const raek = (i, n, o = {}) => `<${o.til ? `button data-til="${o.til}"` : 'div'} class="raek">${i ? T.ik(i) : ''}<span class="n">${n}</span>${o.v ? `<span class="v">${o.v}</span>` : ''}${o.til ? T.pil(n) : ''}</${o.til ? 'button' : 'div'}>`;
 const maaling = (i, n, tal, enh, graf, s, til, note = '') => kort(`<span class="top">${T.ik(i, 24)}<b>${n}</b>${s ? stempel(s) : ''}${T.pil(n)}</span><span class="bund"><span class="tal"><b>${tal}</b> <i>${enh}</i>${note ? `<em>${note}</em>` : ''}</span>${graf}</span>`, { til, k: 'maal' });
 const minisoejler = () => T.svg(82, 52, EKS.map((v, i) => i === 6 ? T.soejle(1 + i * 11.4, 50 - v / 205, 9.4, v / 205, 'ms' + i) : T.blaek(`M${2.3 + i * 11.4} 50L${2.3 + i * 11.4} ${52 - v / 205}Q${2.6 + i * 11.4} ${50.5 - v / 205} ${5.7 + i * 11.4} ${50.5 - v / 205}Q${8.8 + i * 11.4} ${50.5 - v / 205} ${9.1 + i * 11.4} ${52 - v / 205}L${9.1 + i * 11.4} 50L${2.3 + i * 11.4} 50`, 'mk' + i, 1, .15)).join(''));
-const loegn = k => { const [n, t, e, u, i] = L[k]; return maaling(i, n, t, e, T.motiv(k, 120 * lille(), 88, 7), 'opdigtet', 'l-' + k, u); };
+const loegn = k => { const [n, t, e, u, i] = L[k]; return maaling(i, n, t, e, T.motiv(k, 120 * lille(), 88, 7), '', 'l-' + k, u); };
 const top = (n, h = '') => `<header class="nav"><button class="rund" data-r="22" data-a="tilbage" aria-label="Tilbage">${T.ik('tilbage')}</button><b>${n}</b>${h}</header>`;
 
 const stral = () => T.svg(64, 64, [200, 236, 272, 308, 344, 164].map((g, i) => { const a = g * Math.PI / 180, q = 25.6, z = 30.5; return T.blaek(`M${32 + Math.cos(a) * q} ${32 + Math.sin(a) * q}L${32 + Math.cos(a) * z} ${32 + Math.sin(a) * z}`, 'st' + i); }).join('') + `<g transform="translate(10 10)">${T.spor('lille', 44)}</g>`, 'pf').replace('<svg ', '<svg data-liv="hoved" ');
@@ -34,7 +40,7 @@ const S = {
     (st.luk ? '' : kort(`<div class="sh"><span>Status for sandhed</span><button class="luk" data-r="12" data-a="luk" aria-label="Luk">${T.ik('kryds', 22)}</button></div><b>Én ting er målt.</b><p>Resten har vi fundet på.</p>${pille('Se den ægte ting', 'skridt')}`, { k: 'status' })) +
     sek('Fastgjort', `<button class="link" data-a="rediger">Rediger</button>`) +
     (st.eks ? maaling('sko', 'Skridt', '6.890', 'skridt', minisoejler(), 'eksempel', 'skridt') : maaling('sko', 'Skridt', 'Ingen data', '', T.mg('ingen', lille()), '', 'skridt', 'En browser kan ikke se dine ben.')) +
-    maaling('lunge', 'Røget', '2.000.000', 'j0ints', T.smaa(), 'opdigtet', 'roeget', 'Også mens du sov.').replace('maal', 'maal stor') +
+    maaling('lunge', 'Røget', TAL.j, 'j0ints', T.smaa(), '', 'roeget', 'Også mens du sov.').replace('maal', 'maal stor') +
     ['soevn', 'puls', 'lomme'].map(loegn).join('') +
     kort(raek('hjerte', 'Vis alle målinger', { til: 'maalinger' })) +
     sek('Dagens indsigt') + kort(`${T.svg(66, 66, T.spor('sko', 66))}<div><b>Ugens rapport er klar</b><p>Den er på én linje.</p>${pille('Fint', 'fint')}</div>`, { k: 'ind' }),
@@ -43,17 +49,17 @@ const S = {
     sek('Om skridt') + kort(`<p>Det eneste her, der er målt. Telefonen tæller selv. Vi kan ikke rette tallet, og det kan du heller ikke.</p>`, { k: 'tekst' }) +
     sek('Næste baggrund', stempel('snart')) + kort(`${vej()}<b>Fortov</b><p>Kommer ved 50.000 skridt i alt. Bagefter Omvej, Sålen og To millioner.</p>`, { k: 'tekst' }) +
     sek('Valg') + kort(raek('', 'Point for skridt', { v: 'Snart' }) + raek('', 'Datakilde', { v: 'Dine ben' }), { k: 'liste u' }),
-  roeget: () => top('Røget') + `<button class="lunger" data-liv="lunger" data-a="host" aria-label="Tryk på lungerne">${lunger()}</button><p class="fund" role="status">Tryk på dem.</p>` +
-    kort(`<div class="rt"><b>2.000.000</b><i>j0ints</i>${stempel('opdigtet')}</div><div class="rt"><b>400.000</b><i>bong hits</i></div><div class="rt"><b>1</b><i>pibe. Den var ikke din.</i></div>`, { k: 'liste u' }) + `<p class="fod">Det er én hvert 16. sekund i et helt år. Også mens du sov.</p>` +
+  roeget: () => top('Røget') + `<button class="lunger" data-liv="lunger" data-a="host" aria-label="Tryk på lungerne">${lunger()}</button><p class="fund" role="status">Tryk på dem.</p><div class="midt">${pille('Rens dem', 'rens')}</div>` +
+    kort(`<div class="rt"><b>${TAL.j}</b><i>j0ints</i></div><div class="rt"><b>${TAL.b}</b><i>bong hits</i></div><div class="rt"><b>1</b><i>pibe. Den var ikke din.</i></div>`, { k: 'liste u' }) + `<p class="fod">Det er én hvert ${TAL.sek}. sekund i et helt år. Også mens du sov.</p>` +
     sek('Siden i går') + kort(`<span class="bund"><span class="tal"><b>+0</b><em>Vi tæller ikke. Vi har aldrig talt.</em></span>${T.mg('roeget', lille())}</span>`, { k: 'maal lav' }) +
-    sek(ikke() + ' røget', stempel('opdigtet')) + kort(['Crack', 'Heroin', 'Meth'].map(n => raek('', n, { v: '<strong data-nul>0</strong>' })).join(''), { k: 'liste u' }) + `<p class="fod">I år. Det skal også siges.</p>` +
+    sek(ikke() + ' røget') + kort(['Crack', 'Heroin', 'Meth'].map(n => raek('', n, { v: '<strong data-nul>0</strong>' })).join(''), { k: 'liste u' }) + `<p class="fod">I år. Det skal også siges.</p>` +
     kort(`${T.svg(96, 96, T.spor('medalje', 96)).replace('<svg ', '<svg data-liv="medalje" ')}<h3>Diplom</h3><p>For ikke at have røget crack, heroin eller meth i år.</p><p>Tre ud af tre. Din mor har fået besked.</p>${T.svg(120, 26, T.blaek('M4 18C12 2 18 4 14 16C12 24 22 20 28 10C32 4 34 16 40 14C48 10 50 6 54 14C58 20 66 8 74 12C84 18 96 12 116 9', 'uskrift')).replace('<svg ', '<svg data-skriv ')}`, { k: 'dipl' }) + `<p class="fod">Vi har ikke tjekket. Vi er bare stolte.</p>` +
     `<p class="slut">Kilde: en fra parallelklassen.<br>Giver 0 XP. For altid.</p>`,
   maalinger: () => mini('Målinger') + `<h1>Målinger</h1><p class="under">Målt med øjemål.</p><div class="skilt">${T.motiv('tendens', 90, 92, 5)}</div>` + liste(''),
   laege: () => mini('Læge') + `<h1>Læge</h1><div class="kontor">${LAEGE.tegn(st.vendt)}</div>` + kort(`<b>${st.vendt ? 'Anden vurdering' : 'Lægen har set på det'}</b><p>${st.vendt ? 'Den er tom. Det er et godt tegn.' : 'Har kigget på tallene. Har lagt dem tilbage.'}</p>`, { k: 'tekst' }) +
     `<button class="bred" data-r="24" data-a="vend">${st.vendt ? 'Vend papiret igen' : 'Få en anden vurdering'}</button>` + sek('Journal') + kort(raek('', 'Seneste besøg', { v: 'Aldrig' }) + raek('', 'Recept', { v: 'Gå en tur' }) + raek('', 'Næste tid', { v: 'Nej' }), { k: 'liste u' }) + `<p class="fod midt">Intet sendes. Der er ingen læge.</p>`,
 };
-for (const k in L) S['l-' + k] = () => { const [n, t, e, u] = L[k]; return top(n) + seg() + `<div class="stort"><b>${t}</b> <i>${e}</i>${stempel('opdigtet')}</div><div class="dato">${u}</div><button class="graf stor" data-liv="${k}" data-a="rok" aria-label="Tryk på tegningen">${['', 1, 2].map(v => T.motiv(k, Math.min(320, bredde() - 60), 250, 0, v)).join('')}</button>` + sek('Om ' + n.toLowerCase()) + kort(`<p>${{ D: 'Tallet er det samme i dag.', U: OM[k], M: 'Også det samme på en måned.', '6 MD.': 'Et halvt år senere: det samme.', 'Å': 'Vi kigger på det igen næste år. Det er det samme.' }[st.seg]}</p>`, { k: 'tekst' }); };
+for (const k in L) S['l-' + k] = () => { const [n, t, e, u] = L[k]; return top(n) + seg() + `<div class="stort"><b>${t}</b> <i>${e}</i></div><div class="dato">${u}</div><button class="graf stor" data-liv="${k}" data-a="rok" aria-label="Tryk på tegningen">${['', 1, 2].map(v => T.motiv(k, Math.min(320, bredde() - 60), 250, 0, v)).join('')}</button>` + sek('Om ' + n.toLowerCase()) + kort(`<p>${{ D: 'Tallet er det samme i dag.', U: OM[k], M: 'Også det samme på en måned.', '6 MD.': 'Et halvt år senere: det samme.', 'Å': 'Vi kigger på det igen næste år. Det er det samme.' }[st.seg]}</p>`, { k: 'tekst' }); };
 const lille = () => bredde() < 350 ? .875 : 1;
 const bredde = () => $('.tlf').clientWidth;
 const seg = () => `<div class="seg" data-r="14.5">${['D', 'U', 'M', '6 MD.', 'Å'].map(x => `<button data-seg="${x}" aria-pressed="${st.seg === x}">${x}</button>`).join('')}</div>`;
@@ -90,9 +96,12 @@ const mellem = (a, b) => Math.round(a + Math.random() * (b - a));
 let dukke = null, forrige = '', forrigeFane = 'oversigt';
 const UNDER = 'M4 18C12 2 18 4 14 16C12 24 22 20 28 10C32 4 34 16 40 14C48 10 50 6 54 14C58 20 66 8 74 12C84 18 96 12 116 9';
 const land = e => { if (e.hasAttribute('data-streg')) { const [a, b] = IKKE.map(d => T.punkter(d)[0]), s = (p, f, n) => `<path d="${TUSCH.streg(p.slice(0, Math.max(4, Math.round(p.length * f))), n, { haand: .4 })}"/>`; LIV.faser(e, ['', '', s(a, .3, 'ikke0'), s(a, .7, 'ikke0'), ...Array(8).fill(s(a, 1, 'ikke0')), s(a, 1, 'ikke0') + s(b, .4, 'ikke1'), s(a, 1, 'ikke0') + s(b, .8, 'ikke1'), e.fuld]); LIV.spil(e.parentNode, [[0, 1, -2], [0, 0, 1], [0, 0]], { vent: 2 }); LIV.spil(e.parentNode.parentNode, [[0, 2], [0, -1]], { vent: 13 }); } else if (e.hasAttribute('data-nul')) { LIV.spil(e, [[0, -8], [0, -8], [0, 3, 0, 1.05, .95], [0, -2], [0, 1]], { vent: 2 + 4 * $$('[data-nul]', e.closest('.kort')).indexOf(e) }); } else if (e.hasAttribute('data-skriv')) { const p = T.punkter(UNDER)[0]; LIV.faser(e, [...Array.from({ length: 11 }, (_, i) => `<path d="${TUSCH.streg(p.slice(0, Math.max(4, Math.round(p.length * (i + 1) / 12))), 'uskrift0', { haand: .8 })}"/>`), e.fuld ??= e.innerHTML]); } else if (e.dataset.liv === 'medalje') LIV.egen(e); else LIV.spil(e, LIV.LAND, { om: '50% 100%' }); };
+setTimeout(VAESKE.varm, 900);
 const liven = (ny, navn) => {
   const skift = navn !== forrige, stor = $('.graf.stor', ny); forrige = navn;
-  dukke = navn === 'laege' ? LAEGE.start($('.kontor', ny), st.vendt) : null; if (LIV.RO.matches) return;
+  dukke = navn === 'laege' ? LAEGE.start($('.kontor', ny), st.vendt) : null;
+  if (navn === 'roeget') VAESKE.paa($('.lunger', ny), s => { const f = $('.side:not(.ud) .fund'); if (f) f.textContent = s === 'ren' ? 'Helt rene. Fiskene blev.' : 'Det holdt i tre sekunder.'; });
+  if (LIV.RO.matches) return;
   leve(ny, navn, skift); const alle = $$('[data-liv],[data-skriv],[data-streg],[data-nul]', ny).filter(e => !e.parentNode.closest('.graf.stor')), set = new Set();
   const oeje = new IntersectionObserver(l => l.forEach(q => { const e = q.target; q.isIntersecting ? set.add(e) : set.delete(e); if (q.isIntersecting && skift && !e.dataset.set) { e.dataset.set = 1; land(e); } }), { root: ny, threshold: .7, rootMargin: '0px 0px -84px' }); alle.forEach(e => oeje.observe(e));
   if (navn === 'skridt' && st.eks) $$('.sj', ny).forEach((g, i) => LIV.faser(g, [.06, .4, .8, 1.07, .97, 1].map(f => SOEJ[i](f)), Math.floor(i * (SOEJ.length > 8 ? .5 : 1))) || (g.innerHTML = SOEJ[i](.06)));
@@ -102,7 +111,7 @@ const liven = (ny, navn) => {
   let n = mellem(28, 40); if (alle.length) LIV.paa(() => { if (!ny.isConnected) { oeje.disconnect(); return false; } if (--n > 0) return; n = mellem(stor ? 44 : 34, stor ? 80 : 62); const v = [...set].filter(e => e.dataset.liv && !LIV.optaget(e)); if (!v.length) return; const e = v[mellem(0, v.length - 1)], q = Math.random(); if (stor && q < .2) return retTal($('.stort b', ny)); if ((stor || e.matches('button')) && q < .75 && DELE.en(e, e.dataset.liv)) return; LIV.egen(e); });
 };
 /* appen prøver et bedre tal, streger det ud og går tilbage til løgnen. Aldrig på skridt */
-const retTal = b => { if (!b || LIV.RO.matches || b.dataset.i || !b.closest('.s-roeget .rt,.side[class*=" s-l-"] .stort')) return; const t = b.textContent, n = t === 'Ja' ? 'Nej' : t.replace(/\d(?=\D*$)/, d => (+d + 1) % 10); if (n === t) return; b.dataset.i = 1; const w = b.offsetWidth, h = b.offsetHeight, p = T.punkter(`M2 ${h * .66}Q${w * .5} ${h * .46} ${w + 12} ${h * .4}`)[0], q = f => TUSCH.streg(p.slice(0, Math.max(4, Math.round(p.length * f))), 'rettet', { haand: .6 }), s = f => `<svg class="ud" width="${w + 14}" height="${h}" aria-hidden="true"><path fill="#fff" stroke="#fff" stroke-width="5" d="${q(f)}"/><path d="${q(f)}"/></svg>`;
+const retTal = b => { if (!b || LIV.RO.matches || b.dataset.i || !b.closest('.s-roeget .rt,.side[class*=" s-l-"] .stort')) return; const t = b.textContent, n = t === 'Ja' ? 'Nej' : /^\d{1,3}(\.\d{3})+$/.test(t) ? String(+t.replace(/\./g, '') + 1).replace(/\B(?=(\d{3})+$)/g, '.') : t.replace(/\d(?=\D*$)/, d => (+d + 1) % 10); if (n === t) return; b.dataset.i = 1; const w = b.offsetWidth, h = b.offsetHeight, p = T.punkter(`M2 ${h * .66}Q${w * .5} ${h * .46} ${w + 12} ${h * .4}`)[0], q = f => TUSCH.streg(p.slice(0, Math.max(4, Math.round(p.length * f))), 'rettet', { haand: .6 }), s = f => `<svg class="ud" width="${w + 14}" height="${h}" aria-hidden="true"><path fill="#fff" stroke="#fff" stroke-width="5" d="${q(f)}"/><path d="${q(f)}"/></svg>`;
   let i = 0; LIV.paa(() => { if (!b.isConnected) return false; if (i === 0) b.textContent = n; if (i === 5) b.insertAdjacentHTML('beforeend', s(.5)); if (i === 6) { $('.ud', b).remove(); b.insertAdjacentHTML('beforeend', s(1)); } if (i === 11) { b.textContent = t; delete b.dataset.i; LIV.spil(b, [[0, -3], [0, 1]]); stempl($('.stp', b.parentNode)); return false; } i++; }); };
 const stempl = e => LIV.spil(e, [[0, -3, -7, 1.06, 1.06], [0, 1, 2, .97, .97], [0, 0, -1]]);
 let valgt = 'U', aktiv = 'oversigt', foerste = true;
@@ -164,7 +173,8 @@ const A = {
   plus: () => dialog('Tilføj skridt?', 'Du kan ikke taste skridt. Du skal gå dem.'), rediger: () => dialog('Rediger', 'Du kan flytte rundt på det. Det bliver ikke sandere.'), fint: e => { e.lastChild.textContent = 'Godt'; },
   rok: e => { e.classList.remove('rok'); void e.offsetWidth; e.classList.add('rok'); LIV.egen(e); DELE.leg(e, e.dataset.liv); if (e.dataset.liv === 'puls' && !LIV.RO.matches) slagAar(e.closest('.side')); },
   vend: e => { st.vendt = !st.vendt; const v = st.vendt, k = $('.side:not(.ud) .tekst'), [b, p, n] = LTEKST[+v]; dukke.vend(v, () => { $('b', k).textContent = b; $('p', k).textContent = p; e.lastChild.textContent = n; LIV.spil(k, [[0, 2], [0, -1]]); }); },
-  host: e => { LIV.egen(e); DELE.leg(e, 'lunger'); DELE.fund(e, st.fund); if (st.fund % 3 === 2) roeg(e); $('.side:not(.ud) .fund').textContent = 'Fundet i ' + ([2, 3].includes(st.fund % FUND.length) ? 'venstre' : 'højre') + ' lunge: ' + FUND[st.fund++ % FUND.length]; },
+  rens: () => { if (VAESKE.rens()) $('.side:not(.ud) .fund').textContent = 'Vi skifter vandet.'; },
+  host: e => { LIV.egen(e); DELE.leg(e, 'lunger'); const k = VAESKE.side; if (++st.fund % 3 === 0) roeg(e); $('.side:not(.ud) .fund').textContent = FUND[k][st['fund' + k] = ((st['fund' + k] ?? -1) + 1) % 4]; },
 };
 $('.tlf').addEventListener('click', e => {
   const b = e.target.closest('[data-a],[data-til],[data-fane],[data-seg]'); if (!b) return;
