@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "id": "bunden",
+ "navn": "BUNDEN",
+ "oeje": 1.5,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "aande",
+    "min": 0.78,
+    "max": 1,
+    "periode": 9
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "engang",
+    "efter": [
+     20,
+     40
+    ],
+    "op": 0.25,
+    "hold": 6,
+    "ned": 1.2
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.5
+  }
+ },
+ "lapper": [],
+ "start": [
+  {
+   "yaw": 0
+  },
+  {
+   "yaw": 354
+  },
+  {
+   "yaw": 6,
+   "pitch": 6
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "dyb",
+   "ev": -0.45,
+   "l1": 1,
+   "l2": 1
+  }
+ ],
+ "tekst": "bunden"
+}

@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "nattevagt",
+ "navn": "NATTEVAGT",
+ "oeje": 1.58,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 0.2923,
+   "program": {
+    "type": "flimmer",
+    "min": 0.85,
+    "max": 1,
+    "hz": 1.5
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "skjult"
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.5
+  }
+ },
+ "lapper": [],
+ "start": [
+  {
+   "yaw": 0
+  },
+  {
+   "yaw": 354
+  },
+  {
+   "yaw": 7
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "sen",
+   "ev": -0.4,
+   "l1": 1,
+   "l2": 0.85
+  }
+ ],
+ "skjult": {
+  "yaw": 180,
+  "vinkel": 100,
+  "efter": [
+   9,
+   13
+  ],
+  "trin": 1
+ },
+ "tekst": "nattevagt"
+}

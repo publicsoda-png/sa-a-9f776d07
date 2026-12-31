@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "id": "traphouse",
+ "navn": "TRAPHOUSE",
+ "oeje": 1.15,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "aande",
+    "min": 0.7,
+    "max": 1,
+    "periode": 7
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 1.027,
+   "program": {
+    "type": "skjult"
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.0397
+  }
+ },
+ "lapper": [],
+ "start": [
+  {
+   "yaw": 0
+  },
+  {
+   "yaw": 352
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "sen",
+   "ev": -0.5,
+   "l1": 1,
+   "l2": 0.8
+  }
+ ],
+ "skjult": {
+  "yaw": 180,
+  "vinkel": 100,
+  "efter": [
+   10,
+   14
+  ],
+  "trin": 1
+ },
+ "tekst": "traphouse"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "id": "baggaarden",
+ "navn": "BAGGÅRDEN",
+ "oeje": 1.6,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "forbi",
+    "periode": [
+     25,
+     45
+    ],
+    "varighed": 4
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "skjult"
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.5
+  }
+ },
+ "lapper": [],
+ "start": [
+  {
+   "yaw": 0,
+   "pitch": -10
+  },
+  {
+   "yaw": 8,
+   "pitch": -10
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "sen",
+   "ev": -0.5,
+   "l1": 0.8,
+   "l2": 0.8
+  }
+ ],
+ "skjult": {
+  "yaw": 180,
+  "vinkel": 100,
+  "efter": [
+   10,
+   14
+  ],
+  "trin": 1
+ },
+ "tekst": "baggaarden"
+}

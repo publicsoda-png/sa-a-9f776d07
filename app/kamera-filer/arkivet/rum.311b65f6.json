@@ -1,0 +1,95 @@
+{
+ "v": 1,
+ "id": "arkivet",
+ "navn": "ARKIVET",
+ "oeje": 1.45,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 1.5,
+   "program": {
+    "type": "aande",
+    "min": 0.82,
+    "max": 1,
+    "periode": 5
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 0.3196,
+   "program": {
+    "type": "engang",
+    "efter": [
+     25,
+     45
+    ],
+    "op": 0.12,
+    "fra": 1,
+    "til": 0
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.5
+  }
+ },
+ "lapper": [
+  {
+   "navn": "troeje-12",
+   "yaw": 180,
+   "pitch": -2,
+   "fov": 34,
+   "px": 1024,
+   "kant": 4,
+   "tilstand": 1
+  },
+  {
+   "navn": "troeje-6",
+   "yaw": 180,
+   "pitch": -6,
+   "fov": 60,
+   "px": 1024,
+   "kant": 4,
+   "tilstand": 2
+  }
+ ],
+ "start": [
+  {
+   "yaw": 0
+  },
+  {
+   "yaw": 4
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "sen",
+   "ev": -0.5,
+   "l1": 1,
+   "l2": 1
+  }
+ ],
+ "skjult": {
+  "yaw": 180,
+  "vinkel": 100,
+  "efter": [
+   10,
+   14
+  ],
+  "trin": 2
+ },
+ "tekst": "arkivet"
+}

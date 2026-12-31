@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "id": "sidste-nummer",
+ "navn": "SIDSTE NUMMER",
+ "oeje": 1.45,
+ "kurve": "g22",
+ "lag": {
+  "f": {
+   "px": 256
+  },
+  "b": {
+   "px": 2048
+  },
+  "l1": {
+   "px": 1024,
+   "skala": 0.0635,
+   "program": {
+    "type": "flimmer",
+    "min": 0.55,
+    "max": 1,
+    "hz": 2
+   }
+  },
+  "l2": {
+   "px": 1024,
+   "skala": 0.7369,
+   "program": {
+    "type": "skjult"
+   }
+  },
+  "x": {
+   "px": 1024,
+   "skala": 1.5
+  }
+ },
+ "lapper": [],
+ "start": [
+  {
+   "yaw": 0,
+   "pitch": -8
+  },
+  {
+   "yaw": 8,
+   "pitch": -10
+  }
+ ],
+ "stemninger": [
+  {
+   "id": "grund",
+   "ev": 0,
+   "l1": 1,
+   "l2": 1
+  },
+  {
+   "id": "sen",
+   "ev": -0.5,
+   "l1": 1,
+   "l2": 0.8
+  }
+ ],
+ "skjult": {
+  "yaw": 180,
+  "vinkel": 100,
+  "efter": [
+   10,
+   14
+  ],
+  "trin": 1
+ },
+ "tekst": "sidste-nummer"
+}
