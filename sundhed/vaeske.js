@@ -55,7 +55,7 @@ const VAESKE = (() => {
     if (S.t % 4 === 0) flader(); FISK.skub(S, S.fisk, S.tyk * (1 - Math.min(1, (S.stille || 0) / 90) * .9)); roert.fill(0);
     for (let i = 0; i < n; i++) {
       vy[i] += (na[i] > 15 ? .3 : 1) * G * DT; // inde i massen bærer væsken sig selv, så den ikke trykkes sammen
-      if (tom && r[i] && S.tal[r[i]] > PYT) { const b = rum[r[i]].bund, ex = b[0] - x[i], ey = b[1] - y[i], q = Math.hypot(ex, ey) + 6; vx[i] += (ex / q * 2600 - ey / q * 700) * DT * Math.min(1, 40 / q); vy[i] += ey / q * 2600 * DT * Math.min(1, 40 / q); }
+      if (tom && r[i]) { const b = rum[r[i]].bund, ex = b[0] - x[i], ey = b[1] - y[i], q = Math.hypot(ex, ey) + 6; vx[i] += (ex / q * 2600 - ey / q * 700) * DT * Math.min(1, 40 / q); vy[i] += ey / q * 2600 * DT * Math.min(1, 40 / q); }
       const f = Math.hypot(vx[i], vy[i]); const m = r[i] ? LOFT : 175; if (f > m) { vx[i] *= m / f; vy[i] *= m / f; } // sejt i røret, så strålen hænger sammen
       px[i] = x[i] + vx[i] * DT; py[i] = y[i] + vy[i] * DT; hold(i);
     }
@@ -79,7 +79,7 @@ const VAESKE = (() => {
     for (let i = n - 1; i >= 0; i--) {
       vx[i] = (vx[i] + dx[i]) * sejt; vy[i] = (vy[i] + dy[i]) * sejt; x[i] = px[i]; y[i] = py[i]; if (r[i] && y[i] < S.fl[r[i]] + 14) { const f = Math.abs(vx[i]) + Math.abs(vy[i]); if (f > hurtigst) hurtigst = f; }
       if (!r[i]) for (const k of [1, 2]) if (sdf(k, x[i], y[i]) > 1) { S.tal[0]--; S.tal[k]++; r[i] = k; vx[i] += k === 1 ? -45 : 45; break; }
-      if (tom) { const b = rum[r[i]].bund; if (!r[i] || S.tal[r[i]] > PYT && Math.hypot(x[i] - b[0], y[i] - b[1]) < 9) ud(i); }
+      if (tom) { const b = rum[r[i]].bund; if (!r[i] || Math.hypot(x[i] - b[0], y[i] - b[1]) < 9 + Math.max(0, S.t - 90) * .3) ud(i); /* afløbet bliver større, så en fisk ikke kan ligge i vejen for de sidste dråber */ }
     }
     /* luftbobler: stiger, glider langs væggen og brister i overfladen */
     for (const b of [...S.bobler]) { b.v = Math.min(95, b.v + 5); b.y -= b.v * DT; b.x += Math.sin(b.t += .16) * .35; const d = sdf(b.rum, b.x, b.y); if (d < b.r + 2) { const gx = sdf(b.rum, b.x + 1, b.y) - sdf(b.rum, b.x - 1, b.y); b.x += (gx || .5) * 1.2; b.y += b.v * DT * .6; b.liv -= 2; } let o = 0; for (let i = 0; i < n; i += 2) if (r[i] === b.rum && y[i] < b.y - b.r && y[i] > b.y - b.r - 7 && Math.abs(x[i] - b.x) < b.r) o++; if (--b.liv < 0 || o < 2 && b.liv < 230) { S.bobler.splice(S.bobler.indexOf(b), 1); stoed(b.x, b.y, b.r * 2.4, 0, -60, b.rum); } }
@@ -122,7 +122,7 @@ const VAESKE = (() => {
       for (S.rest = (S.rest || 0) + fart; S.rest >= 1; S.rest--) if (mangler > 0) { mangler--; const k = S.givet[1] / S.maal[1] <= S.givet[2] / S.maal[2] ? 1 : 2, side = k === 1 ? -1 : 1; S.givet[k]++; ind(160 + side * (9 + Math.random() * 3 + 1.5 * Math.sin(S.t / 9)), 34 + Math.random() * 5, side * -8, 150, 0); }
       if (mangler <= 0 && (S.tal[0] < 6 || ++S.efter > 200)) { S.tilstand = 'fuld'; S.t = 0; for (const f of S.fisk) f.naeste = Math.min(f.naeste, 60 + f.gaet * 30); }
     } else if (S.tilstand === 'fuld') { if (S.t === 30) fra(1, 7); if (S.t === 100) fra(2, 8.5); }
-    else if (S.tilstand === 'rens' && (!S.tal[0] && S.tal[1] <= PYT && S.tal[2] <= PYT || S.t > 420)) { S.tilstand = 'ren'; S.t = 0; S.sig?.('ren'); }
+    else if (S.tilstand === 'rens' && !S.n) { S.tilstand = 'ren'; S.t = 0; S.sig?.('ren'); }
     else if (S.tilstand === 'ren' && S.t > 130) { S.tilstand = 'fyld'; S.t = S.efter = 0; for (const k of [1, 2]) S.givet[k] = S.tal[k]; S.sig?.('igen'); }
     trin();
   };
